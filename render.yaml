@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: julco
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: PUBLIC_MODE
+        value: "true"
+      - key: STUDY_SUBSCRIPTION_ONLY
+        value: "false"
+      - key: OLLAMA_ENABLED
+        value: "false"
+      - key: AI_LIMIT_PER_VISITOR
+        value: "30"
+      - key: AI_LIMIT_TOTAL
+        value: "600"
+      - key: DEEPSEEK_API_KEY
+        sync: false

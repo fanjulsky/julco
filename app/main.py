@@ -1770,3 +1770,14 @@ app.mount(
     StaticFiles(directory=str(settings.data_dir / "sibi_covers"), check_dir=False),
     name="covers",
 )
+
+
+# --- Mode publik (deploy internet): pengaman + info kuota ---
+from app.public_guard import public_guard as _public_guard, usage as _public_usage  # noqa: E402
+
+app.middleware("http")(_public_guard)
+
+
+@app.get("/api/public-usage", include_in_schema=False)
+def public_usage() -> dict:
+    return _public_usage()

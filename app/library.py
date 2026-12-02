@@ -965,9 +965,24 @@ def list_books() -> dict:
         book["text_pages"] = len(pages_with_text)
         book["covered_pages"] = len(pages_with_text & covered_pages.get(book["file"], set()))
         book["complete"] = bool(pages_with_text) and book["covered_pages"] == book["text_pages"]
-        book["pdf_ready"] = (settings.data_dir / "sibi_pdf" / str(book["file"])).exists()
+        book["pdf_ready"] = (settings.data_dir / "sibi_pdf" / str(book["file"])).exists() or bool(_official_pdf_url(str(book["file"])))
     books.sort(key=lambda b: (str(b.get("class") or ""), str(b.get("title") or "")))
     return {"books": books, "others": others}
+
+
+_PDF_URLS: dict[str, str] | None = None
+
+
+def _official_pdf_url(file_name: str) -> str:
+    """URL PDF resmi dari katalog SIBI, untuk server yang tidak menyimpan PDF lokal."""
+    global _PDF_URLS
+    if _PDF_URLS is None:
+        path = settings.data_dir / "sibi_pdf_urls.json"
+        try:
+            _PDF_URLS = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        except json.JSONDecodeError:
+            _PDF_URLS = {}
+    return str(_PDF_URLS.get(file_name) or "")
 
 
 @router.get("/books/file/{file_name}")
@@ -985,6 +1000,11 @@ def book_pdf(file_name: str) -> FileResponse:
         raise HTTPException(404, "Buku tidak ditemukan")
     pdf_path = settings.data_dir / "sibi_pdf" / safe
     if not pdf_path.exists():
+        official = _official_pdf_url(safe)
+        if official:
+            # Versi server tidak menyimpan 1,2 GB PDF: arahkan ke file resmi SIBI/Kemendikdasmen.
+            from fastapi.responses import RedirectResponse
+            return RedirectResponse(official, status_code=307)
         raise HTTPException(404, "File PDF tidak ada di server")
     # inline: buku dibaca di dalam JUL.CO (pembaca PDF.js), bukan diunduh browser.
     return FileResponse(pdf_path, media_type="application/pdf", filename=safe, content_disposition_type="inline")

@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/uploads/
+data/exports/
+data/free-study/
+data/tutor-memory/
