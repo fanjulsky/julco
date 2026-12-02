@@ -1,0 +1,3557 @@
+{
+  "id": "kurikulum-ai",
+  "judul": "Master Kurikulum AI — Arsitektur Belajar Lengkap",
+  "versi": "1.2",
+  "tanggal": "2026-11-17",
+  "penulis": "@Fanjulskyy",
+  "jenis_konten": "jalur_pribadi",
+  "catatan_konten": "Bukan konten SIBI. Semua materi menautkan ke sumber eksternal.",
+  "estimasi": {
+    "total_minggu": 125,
+    "jam_per_minggu": {
+      "min": 12,
+      "maks": 15,
+      "target": 14
+    },
+    "total_jam": {
+      "min": 1500,
+      "maks": 1875
+    },
+    "mode_padat": {
+      "jam_per_minggu": {
+        "min": 6,
+        "maks": 8
+      },
+      "perkiraan_durasi_tahun": 3.6
+    }
+  },
+  "target_kompetensi": [
+    {
+      "id": "ml-engineer",
+      "judul": "AI/ML Engineer",
+      "cakupan": "Matematika AI, ML, deep learning, training, fine-tuning, evaluasi model"
+    },
+    {
+      "id": "ai-engineer",
+      "judul": "AI Engineer",
+      "cakupan": "Aplikasi LLM, RAG, agents, MCP, automation, deployment"
+    },
+    {
+      "id": "software-engineer",
+      "judul": "Software Engineer",
+      "cakupan": "Python, API, web, database, testing, cloud, arsitektur sistem"
+    },
+    {
+      "id": "research-literacy",
+      "judul": "AI Research Literacy",
+      "cakupan": "Membaca dan mereproduksi paper, benchmarking, mengikuti riset terbaru"
+    }
+  ],
+  "aturan_umum": [
+    "Mulai dengan tes diagnostik. Kalau sudah menguasai satu topik, lulus ujiannya dan langsung lanjut.",
+    "Sumber berperan 'pendalaman' boleh ditunda sampai sumber utama selesai.",
+    "Materi bertanda baru=true adalah tambahan dari kurikulum awal.",
+    "Fase 1 dan 2 berjalan paralel. Fase 6 dan 7 juga paralel.",
+    "Setiap selesai satu fase, lakukan checkpoint 30 menit untuk mengevaluasi ulang rencana."
+  ],
+  "penilaian": {
+    "skor_lulus_min": 85,
+    "skor_maks": 100,
+    "implementasi_mandiri_min": 21,
+    "tidak_boleh_ada_komponen_nol": true,
+    "rubrik": [
+      {
+        "id": "teori",
+        "judul": "Pemahaman teori",
+        "bobot": 20,
+        "diuji": "Menjelaskan konsep dan alasan teknis tanpa catatan"
+      },
+      {
+        "id": "pemecahan_masalah",
+        "judul": "Pemecahan masalah",
+        "bobot": 20,
+        "diuji": "Soal baru, bukan mengulang contoh"
+      },
+      {
+        "id": "implementasi",
+        "judul": "Implementasi mandiri",
+        "bobot": 30,
+        "diuji": "Membangun fungsi, model, atau sistem dari spesifikasi"
+      },
+      {
+        "id": "debugging_evaluasi",
+        "judul": "Debugging dan evaluasi",
+        "bobot": 20,
+        "diuji": "Menemukan kesalahan, menguji, membandingkan hasil"
+      },
+      {
+        "id": "dokumentasi",
+        "judul": "Dokumentasi",
+        "bobot": 10,
+        "diuji": "Menjelaskan keputusan, batasan, dan hasil eksperimen"
+      }
+    ],
+    "tes_tambahan": [
+      {
+        "id": "recall",
+        "judul": "Recall test",
+        "deskripsi": "Jelaskan ulang materi setelah jeda tertentu",
+        "jadwal_hari": [
+          1,
+          7,
+          30
+        ]
+      },
+      {
+        "id": "transfer",
+        "judul": "Transfer test",
+        "deskripsi": "Kerjakan masalah baru di konteks berbeda"
+      },
+      {
+        "id": "blind_coding",
+        "judul": "Blind coding",
+        "deskripsi": "Selesaikan tugas tanpa melihat solusi dan tanpa AI menulis kode",
+        "ai_boleh_menulis_kode": false
+      },
+      {
+        "id": "project_defense",
+        "judul": "Project defense",
+        "deskripsi": "AI atau orang lain bertindak sebagai penguji dan menanyakan alasan setiap keputusan"
+      },
+      {
+        "id": "feedback_eksternal",
+        "judul": "Feedback eksternal",
+        "deskripsi": "Minta review dari orang lain (teman, komunitas, Kaggle, reviewer open source)",
+        "frekuensi": "min_1_per_fase"
+      }
+    ],
+    "aturan_remedial": "Kalau gagal, perbaiki subtopik yang lemah lalu ulangi dengan soal baru. Jangan menghafal kunci jawaban.",
+    "tes_diagnostik": {
+      "versi_tambah": "1.1",
+      "kapan": "Sebelum mulai setiap fase",
+      "komponen": [
+        "teori",
+        "pemecahan_masalah"
+      ],
+      "jumlah_soal_per_modul": 3,
+      "skor_skip_modul": 85,
+      "aturan": "Modul dengan skor diagnostik minimal 85 ditandai lulus sementara. Tetap ikut ujian fase penuh, termasuk implementasi mandiri."
+    },
+    "bank_soal": {
+      "versi_tambah": "1.1",
+      "aturan": [
+        "contoh_soal di setiap fase adalah acuan gaya dan tingkat kesulitan, bukan soal ujian final.",
+        "AI membuat soal baru dengan bentuk serupa untuk setiap ujian dan remedial. Soal yang sama tidak dipakai dua kali.",
+        "Penilaian AI wajib mengikuti rubrik dan memberi alasan per komponen."
+      ],
+      "template_prompt_generate": "Kamu penguji untuk Fase {nomor}: {judul}. Buat {jumlah} soal baru untuk komponen '{komponen}' dengan tingkat kesulitan setara contoh berikut: {contoh}. Soal harus menguji: {materi}. Jangan sertakan jawaban. Bahasa Indonesia.",
+      "template_prompt_nilai": "Nilai jawaban berikut untuk komponen '{komponen}' (bobot {bobot}) memakai rubrik: {diuji}. Beri skor 0–{bobot}, alasan singkat, dan subtopik yang perlu diperbaiki. Jawaban: {jawaban}"
+    }
+  },
+  "jadwal_mingguan": {
+    "target_jam": 14,
+    "pembagian": [
+      {
+        "id": "teori",
+        "kegiatan": "Teori dan kursus",
+        "jam": 3
+      },
+      {
+        "id": "coding",
+        "kegiatan": "Coding dan proyek fase",
+        "jam": 5
+      },
+      {
+        "id": "build_track",
+        "kegiatan": "Build track",
+        "jam": 1
+      },
+      {
+        "id": "matematika",
+        "kegiatan": "Matematika atau eksperimen",
+        "jam": 2
+      },
+      {
+        "id": "evaluasi",
+        "kegiatan": "Kuis, evaluasi, dan paper",
+        "jam": 2
+      },
+      {
+        "id": "review",
+        "kegiatan": "Review dan dokumentasi",
+        "jam": 1
+      }
+    ],
+    "mode_padat": {
+      "pemicu": [
+        "UTS",
+        "UAS",
+        "minggu praktikum padat"
+      ],
+      "jam": {
+        "min": 6,
+        "maks": 8
+      },
+      "pertahankan": [
+        "coding",
+        "teori"
+      ],
+      "tunda": [
+        "build_track",
+        "paper"
+      ]
+    }
+  },
+  "tutor_ai": {
+    "mode_default": "socratic",
+    "instruksi_socratic": "Jangan langsung beri jawaban. Tanya balik sampai pelajar menemukan sendiri.",
+    "alat_rangkum": "NotebookLM untuk merangkum materi berbahasa Inggris ke bahasa Indonesia, lalu selalu cocokkan dengan sumber aslinya."
+  },
+  "fase": [
+    {
+      "id": "f0",
+      "nomor": 0,
+      "judul": "AI literacy dan computational thinking",
+      "minggu": {
+        "mulai": 1,
+        "selesai": 2
+      },
+      "paralel_dengan": [],
+      "prasyarat": [],
+      "tujuan": "Punya peta konsep AI yang benar sebelum masuk teknis, supaya istilah di fase berikutnya tidak membingungkan.",
+      "modul": [
+        {
+          "id": "0.1",
+          "judul": "AI, ML, DL, generative AI, LLM",
+          "materi": [
+            "Perbedaan AI, ML, deep learning, generative AI, dan LLM"
+          ]
+        },
+        {
+          "id": "0.2",
+          "judul": "Konsep dasar LLM",
+          "materi": [
+            "Tokens",
+            "Context window",
+            "Temperature",
+            "Prompting",
+            "Halusinasi"
+          ]
+        },
+        {
+          "id": "0.3",
+          "judul": "Siklus hidup model",
+          "materi": [
+            "Training vs inference vs fine-tuning vs RAG"
+          ]
+        },
+        {
+          "id": "0.4",
+          "judul": "Agents dan risiko AI",
+          "materi": [
+            "Dasar agents",
+            "Tools",
+            "Automation",
+            "Batasan dan risiko AI"
+          ]
+        },
+        {
+          "id": "0.5",
+          "judul": "Computational thinking",
+          "materi": [
+            "Decomposition",
+            "Abstraction",
+            "Pattern recognition",
+            "Algorithms"
+          ]
+        }
+      ],
+      "sumber": [
+        {
+          "id": "openai-academy",
+          "judul": "OpenAI Academy — AI Foundations, Applied AI Foundations, Agents and Workflows",
+          "url": "https://openai.com/academy/",
+          "peran": "utama",
+          "urutan": 1,
+          "gratis": true,
+          "catatan": "Ada sertifikat"
+        },
+        {
+          "id": "claude-academy",
+          "judul": "Claude Academy — Claude 101, AI Fluency: Framework & Foundations, AI Capabilities and Limitations",
+          "url": "https://academy.claude.com/",
+          "peran": "utama",
+          "urutan": 2
+        },
+        {
+          "id": "google-intro-ml",
+          "judul": "Google — Introduction to Machine Learning",
+          "url": "https://developers.google.com/machine-learning/intro-to-ml",
+          "peran": "utama",
+          "urutan": 3,
+          "gratis": true,
+          "catatan": "Konsep ML singkat, tanpa coding"
+        }
+      ],
+      "latihan": [],
+      "proyek": [
+        {
+          "id": "f0-p1",
+          "judul": "Peta konsep AI",
+          "deskripsi": "Peta konsep AI → ML → DL → Generative AI → LLM, lengkap dengan contoh pemakaian dan batasannya.",
+          "wajib": true
+        }
+      ],
+      "syarat_lulus": [
+        "Bisa menjelaskan semua konsep fase ini tanpa catatan",
+        "Skor minimal 85% di ujian konsep"
+      ],
+      "ujian": {
+        "contoh_soal": [
+          {
+            "komponen": "teori",
+            "soal": "Jelaskan beda training, fine-tuning, inference, dan RAG. Kapan chatbot kampus lebih cocok pakai RAG daripada fine-tuning?"
+          },
+          {
+            "komponen": "pemecahan_masalah",
+            "soal": "Model menjawab 'UAS tanggal 12 Januari' padahal informasi itu tidak ada di dokumen. Jelaskan kenapa ini bisa terjadi dan dua cara menguranginya."
+          },
+          {
+            "komponen": "implementasi",
+            "soal": "Tulis prompt untuk merangkum PDF materi kuliah jadi 5 poin, lalu ubah supaya output selalu berbentuk JSON dengan field yang lu tentukan."
+          },
+          {
+            "komponen": "debugging_evaluasi",
+            "soal": "Jalankan prompt yang sama 5 kali dengan temperature 0 dan 5 kali dengan temperature 1. Catat perbedaannya dan jelaskan penyebabnya."
+          },
+          {
+            "komponen": "dokumentasi",
+            "soal": "Tulis satu paragraf batasan dan risiko pemakaian AI tutor untuk siswa SMA."
+          }
+        ]
+      }
+    },
+    {
+      "id": "f1",
+      "nomor": 1,
+      "judul": "Computer science, Python, web dan backend",
+      "minggu": {
+        "mulai": 3,
+        "selesai": 17
+      },
+      "paralel_dengan": [
+        "f2"
+      ],
+      "prasyarat": [
+        "f0"
+      ],
+      "tujuan": "Membangun kemampuan software engineering yang dipakai di semua fase setelahnya.",
+      "modul": [
+        {
+          "id": "1.1",
+          "judul": "Dasar Python",
+          "materi": [
+            "Variables",
+            "Data types",
+            "Operators",
+            "Input/output"
+          ]
+        },
+        {
+          "id": "1.2",
+          "judul": "Alur program",
+          "materi": [
+            "Conditionals",
+            "Loops",
+            "Functions",
+            "Scope"
+          ]
+        },
+        {
+          "id": "1.3",
+          "judul": "Koleksi data",
+          "materi": [
+            "Lists",
+            "Tuples",
+            "Sets",
+            "Dictionaries"
+          ]
+        },
+        {
+          "id": "1.4",
+          "judul": "File dan modul",
+          "materi": [
+            "File I/O",
+            "Exceptions",
+            "Modules",
+            "Packages"
+          ]
+        },
+        {
+          "id": "1.5",
+          "judul": "Tools developer",
+          "materi": [
+            "Git",
+            "GitHub",
+            "Terminal",
+            "Linux",
+            "Virtual environments"
+          ]
+        },
+        {
+          "id": "1.6",
+          "judul": "Web API",
+          "materi": [
+            "HTTP",
+            "REST API",
+            "JSON",
+            "Environment variables"
+          ]
+        },
+        {
+          "id": "1.7",
+          "judul": "OOP",
+          "materi": [
+            "Classes",
+            "Inheritance",
+            "Composition"
+          ]
+        },
+        {
+          "id": "1.8",
+          "judul": "Algoritma",
+          "materi": [
+            "Data structures",
+            "Recursion",
+            "Algorithms",
+            "Big-O"
+          ]
+        },
+        {
+          "id": "1.9",
+          "judul": "Kualitas kode",
+          "materi": [
+            "Unit testing",
+            "Logging",
+            "Type hints",
+            "Debugging"
+          ]
+        },
+        {
+          "id": "1.10",
+          "judul": "Database",
+          "materi": [
+            "SQL",
+            "Database dasar"
+          ]
+        },
+        {
+          "id": "1.11",
+          "judul": "NumPy, pandas, dan visualisasi data",
+          "materi": [
+            "NumPy array, broadcasting, vektorisasi",
+            "pandas: DataFrame, filter, groupby, merge, data hilang",
+            "Visualisasi dengan matplotlib",
+            "Eksplorasi data (EDA) sederhana"
+          ],
+          "baru": true,
+          "versi_tambah": "1.1"
+        },
+        {
+          "id": "1.12",
+          "judul": "Concurrency dan async Python",
+          "materi": [
+            "Threads vs processes",
+            "asyncio",
+            "Memanggil banyak API sekaligus"
+          ],
+          "baru": true
+        },
+        {
+          "id": "1.13",
+          "judul": "Backend API",
+          "materi": [
+            "FastAPI",
+            "Pydantic"
+          ],
+          "baru": true
+        },
+        {
+          "id": "1.14",
+          "judul": "Web dasar",
+          "materi": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React untuk antarmuka aplikasi AI"
+          ],
+          "baru": true
+        },
+        {
+          "id": "1.15",
+          "judul": "Dasar sistem komputer",
+          "materi": [
+            "Proses, thread, dan scheduling di OS",
+            "Memori: stack, heap, virtual memory, cache CPU",
+            "Floating point dan presisi (fp32, fp16, bf16)",
+            "Jaringan: TCP/IP, DNS, HTTP di bawah kap mesin, latency"
+          ],
+          "catatan": "Bekal untuk Fase 7F (GPU programming) dan CS336.",
+          "baru": true,
+          "versi_tambah": "1.1"
+        }
+      ],
+      "sumber": [
+        {
+          "id": "cs50p",
+          "judul": "CS50P — Harvard",
+          "url": "https://cs50.harvard.edu/python/",
+          "peran": "utama",
+          "urutan": 1,
+          "gratis": true,
+          "catatan": "Python dari nol sampai testing dan OOP"
+        },
+        {
+          "id": "cs50x",
+          "judul": "CS50x — Harvard",
+          "url": "https://cs50.harvard.edu/x/",
+          "peran": "utama",
+          "urutan": 2,
+          "gratis": true,
+          "catatan": "Algoritma, memori, data structures, dasar web"
+        },
+        {
+          "id": "missing-semester",
+          "judul": "The Missing Semester — MIT",
+          "url": "https://missing.csail.mit.edu/",
+          "peran": "utama",
+          "urutan": 3,
+          "gratis": true,
+          "catatan": "Terminal, shell, Git, debugging"
+        },
+        {
+          "id": "cs50-sql",
+          "judul": "CS50 SQL",
+          "url": "https://cs50.harvard.edu/sql/",
+          "peran": "utama",
+          "urutan": 4,
+          "gratis": true
+        },
+        {
+          "id": "python-asyncio",
+          "judul": "Python asyncio docs",
+          "url": "https://docs.python.org/3/library/asyncio.html",
+          "peran": "utama",
+          "urutan": 5,
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "fastapi-tutorial",
+          "judul": "FastAPI Tutorial — User Guide",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "peran": "utama",
+          "urutan": 6,
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "odin-project",
+          "judul": "The Odin Project — Foundations",
+          "url": "https://www.theodinproject.com/",
+          "peran": "utama",
+          "urutan": 7,
+          "gratis": true,
+          "baru": true,
+          "catatan": "HTML, CSS, JavaScript. Lanjutkan ke bagian React dari jalur Full Stack JavaScript."
+        },
+        {
+          "id": "kaggle-learn",
+          "judul": "Kaggle Learn — Python, pandas, SQL",
+          "url": "https://www.kaggle.com/learn",
+          "peran": "latihan",
+          "gratis": true
+        },
+        {
+          "id": "numpy-basics",
+          "judul": "NumPy: the absolute basics for beginners",
+          "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+          "peran": "utama",
+          "urutan": 8,
+          "gratis": true,
+          "baru": true,
+          "versi_tambah": "1.1"
+        },
+        {
+          "id": "pandas-10min",
+          "judul": "10 minutes to pandas",
+          "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+          "peran": "utama",
+          "urutan": 9,
+          "gratis": true,
+          "baru": true,
+          "versi_tambah": "1.1"
+        },
+        {
+          "id": "mckinney-pda",
+          "judul": "Python for Data Analysis, 3E — Wes McKinney",
+          "url": "https://wesmckinney.com/book/",
+          "peran": "pendamping",
+          "gratis": true,
+          "catatan": "Versi HTML gratis (open access)",
+          "baru": true,
+          "versi_tambah": "1.1"
+        },
+        {
+          "id": "matplotlib-tutorials",
+          "judul": "Matplotlib Tutorials",
+          "url": "https://matplotlib.org/stable/tutorials/index.html",
+          "peran": "utama",
+          "urutan": 10,
+          "gratis": true,
+          "baru": true,
+          "versi_tambah": "1.1"
+        },
+        {
+          "id": "ostep",
+          "judul": "Operating Systems: Three Easy Pieces — Arpaci-Dusseau",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+          "peran": "utama",
+          "urutan": 11,
+          "gratis": true,
+          "catatan": "Baca bagian virtualization dan concurrency",
+          "baru": true,
+          "versi_tambah": "1.1"
+        },
+        {
+          "id": "floating-point-guide",
+          "judul": "The Floating-Point Guide",
+          "url": "https://floating-point-gui.de/",
+          "peran": "utama",
+          "urutan": 12,
+          "gratis": true,
+          "baru": true,
+          "versi_tambah": "1.1"
+        },
+        {
+          "id": "hpbn",
+          "judul": "High Performance Browser Networking — Ilya Grigorik",
+          "url": "https://hpbn.co/",
+          "peran": "pendalaman",
+          "gratis": true,
+          "catatan": "Bab TCP, TLS, dan HTTP",
+          "baru": true,
+          "versi_tambah": "1.1"
+        }
+      ],
+      "latihan": [
+        "Kaggle Learn untuk Python, pandas, dan SQL"
+      ],
+      "proyek": [
+        {
+          "id": "f1-p1",
+          "judul": "Aplikasi data async",
+          "deskripsi": "Aplikasi Python yang mengambil data dari beberapa API secara async, memvalidasi dengan Pydantic, menyimpan ke database, mengolahnya dengan pandas, menyediakan endpoint FastAPI, dan punya halaman web sederhana untuk menampilkan laporan beserta grafiknya.",
+          "wajib": true
+        }
+      ],
+      "syarat_lulus": [
+        "Bisa membangun ulang aplikasi kecil dari spesifikasi tertulis tanpa copy-paste kode AI",
+        "Ada unit tests, README, dan repository GitHub",
+        "Bisa menjelaskan apa yang terjadi di memori dan jaringan saat program memanggil API"
+      ],
+      "catatan": "Urutan modul v1.1: Git (1.5) dan Web API (1.6) selesai sekitar minggu 8, tepat saat build track mulai.",
+      "ujian": {
+        "contoh_soal": [
+          {
+            "komponen": "teori",
+            "soal": "Jelaskan beda list dan set, lalu kompleksitas Big-O untuk mengecek apakah sebuah elemen ada di masing-masing."
+          },
+          {
+            "komponen": "pemecahan_masalah",
+            "soal": "Kamu harus memanggil 50 API yang masing-masing butuh 1 detik. Bandingkan waktu total versi sinkron, threads, dan asyncio, lalu pilih satu dengan alasannya."
+          },
+          {
+            "komponen": "implementasi",
+            "soal": "Dari spesifikasi: endpoint FastAPI POST /nilai yang menerima nama dan skor (0–100), validasi dengan Pydantic, simpan ke SQLite, dan GET /nilai/rata-rata. Sertakan unit test."
+          },
+          {
+            "komponen": "debugging_evaluasi",
+            "soal": "Sebuah fungsi kadang gagal dengan KeyError saat membaca JSON dari API. Temukan penyebabnya, perbaiki, dan tambahkan test yang mencegahnya muncul lagi."
+          },
+          {
+            "komponen": "dokumentasi",
+            "soal": "Tulis README: cara install, menjalankan aplikasi, menjalankan test, dan keputusan desain utama."
+          }
+        ]
+      }
+    },
+    {
+      "id": "f2",
+      "nomor": 2,
+      "judul": "Matematika untuk AI",
+      "minggu": {
+        "mulai": 3,
+        "selesai": 23
+      },
+      "paralel_dengan": [
+        "f1"
+      ],
+      "prasyarat": [
+        "f0"
+      ],
+      "tujuan": "Fondasi terpenting untuk paham model, bukan sekadar memakai library. Matrix calculus dan information theory adalah bahasa yang dipakai langsung di backprop dan loss function LLM.",
+      "modul": [
+        {
+          "id": "2A",
+          "judul": "Aljabar linear",
+          "materi": [
+            "Vektor",
+            "Matriks",
+            "Dot product",
+            "Transformasi",
+            "Ruang vektor",
+            "Eigenvalue",
+            "SVD"
+          ]
+        },
+        {
+          "id": "2B",
+          "judul": "Kalkulus dan optimisasi",
+          "materi": [
+            "Limit",
+            "Turunan",
+            "Chain rule",
+            "Turunan parsial",
+            "Gradien",
+            "Jacobian",
+            "Gradient descent",
+            "Convexity",
+            "Regularization"
+          ]
+        },
+        {
+          "id": "2C",
+          "judul": "Matrix calculus",
+          "materi": [
+            "Turunan terhadap vektor dan matriks",
+            "Jacobian berlapis",
+            "Dasar backprop"
+          ],
+          "baru": true
+        },
+        {
+          "id": "2D",
+          "judul": "Probabilitas dan statistika",
+          "materi": [
+            "Bayes",
+            "Distribusi",
+            "Ekspektasi",
+            "Varians",
+            "Sampling",
+            "Estimasi",
+            "MLE",
+            "Uji hipotesis",
+            "Regresi",
+            "Bias–variance"
+          ]
+        },
+        {
+          "id": "2E",
+          "judul": "Information theory",
+          "materi": [
+            "Entropy",
+            "Cross-entropy",
+            "KL divergence",
+            "Mutual information",
+            "Perplexity"
+          ],
+          "baru": true
+        },
+        {
+          "id": "2F",
+          "judul": "Matematika diskrit",
+          "materi": [
+            "Logika",
+            "Himpunan",
+            "Kombinatorika",
+            "Graf",
+            "Rekursi"
+          ]
+        },
+        {
+          "id": "2G",
+          "judul": "Statistika eksperimen dan A/B testing",
+          "materi": [
+            "Desain A/B test dan randomisasi",
+            "Power analysis dan sample size",
+            "Confidence interval dan bootstrap",
+            "Multiple comparisons",
+            "Bahaya mengintip hasil (peeking)",
+            "Guardrail metrics"
+          ],
+          "catatan": "Mirip desain eksperimen di Teknik Industri, tapi untuk fitur produk digital dan model ML.",
+          "baru": true,
+          "versi_tambah": "1.1"
+        }
+      ],
+      "sumber": [
+        {
+          "id": "3b1b",
+          "judul": "3Blue1Brown — Essence of Linear Algebra dan Essence of Calculus",
+          "url": "https://www.3blue1brown.com/",
+          "peran": "utama",
+          "urutan": 1,
+          "gratis": true,
+          "catatan": "Intuisi visual dulu"
+        },
+        {
+          "id": "mit-1806sc",
+          "judul": "MIT 18.06SC Linear Algebra — Gilbert Strang",
+          "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
+          "peran": "utama",
+          "urutan": 2,
+          "gratis": true,
+          "catatan": "Lengkap dengan soal dan ujian"
+        },
+        {
+          "id": "khan-math",
+          "judul": "Khan Academy — kalkulus multivariabel dan statistika",
+          "url": "https://www.khanacademy.org/math",
+          "peran": "utama",
+          "urutan": 3,
+          "gratis": true,
+          "catatan": "Untuk menambal yang bolong"
+        },
+        {
+          "id": "stat110",
+          "judul": "Harvard Stat 110: Probability",
+          "url": "https://stat110.hsites.harvard.edu/",
+          "peran": "utama",
+          "urutan": 4,
+          "gratis": true,
+          "catatan": "Kerjakan setelah kalkulus siap. Buku Blitzstein & Hwang gratis di probabilitybook.net (http://probabilitybook.net/)."
+        },
+        {
+          "id": "mml-book",
+          "judul": "Mathematics for Machine Learning — Deisenroth, Faisal, Ong",
+          "url": "https://mml-book.com/",
+          "peran": "utama",
+          "urutan": 5,
+          "gratis": true,
+          "baru": true,
+          "catatan": "PDF gratis, menjembatani matematika ke ML"
+        },
+        {
+          "id": "matrix-calculus",
+          "judul": "The Matrix Calculus You Need For Deep Learning — Parr & Howard",
+          "url": "https://explained.ai/matrix-calculus/",
+          "peran": "utama",
+          "urutan": 6,
+          "gratis": true,
+          "baru": true,
+          "catatan": "Cukup kalkulus 1 sebagai bekal"
+        },
+        {
+          "id": "visual-info-theory",
+          "judul": "Visual Information Theory — Chris Olah",
+          "url": "https://colah.github.io/posts/2015-09-Visual-Information/",
+          "peran": "utama",
+          "urutan": 7,
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "evan-miller-ab",
+          "judul": "How Not To Run an A/B Test — Evan Miller",
+          "url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html",
+          "peran": "utama",
+          "urutan": 8,
+          "gratis": true,
+          "baru": true,
+          "versi_tambah": "1.1"
+        },
+        {
+          "id": "kohavi-toce",
+          "judul": "Trustworthy Online Controlled Experiments — Kohavi, Tang, Xu",
+          "url": "https://experimentguide.com/",
+          "peran": "pendalaman",
+          "gratis": false,
+          "baru": true,
+          "versi_tambah": "1.1"
+        }
+      ],
+      "latihan": [
+        "Implementasikan perkalian matriks, regresi linear, dan gradient descent di NumPy",
+        "Turunkan gradien loss sendiri",
+        "Hitung cross-entropy dan KL divergence secara manual, lalu cocokkan dengan hasil PyTorch",
+        "Simulasikan A/B test di Python: hitung sample size, jalankan bootstrap, lalu lihat bagaimana mengintip hasil lebih awal menaikkan false positive"
+      ],
+      "proyek": [],
+      "syarat_lulus": [
+        "Bisa menurunkan gradien regresi linear dan softmax cross-entropy",
+        "Bisa menghitung probabilitas bersyarat",
+        "Bisa menjelaskan kenapa minimisasi cross-entropy sama dengan maximum likelihood",
+        "Bisa menghitung sample size A/B test dan menjelaskan kenapa mengintip hasil lebih awal menaikkan false positive"
+      ],
+      "ujian": {
+        "contoh_soal": [
+          {
+            "komponen": "teori",
+            "soal": "Jelaskan kenapa minimisasi cross-entropy sama dengan maximum likelihood untuk klasifikasi."
+          },
+          {
+            "komponen": "pemecahan_masalah",
+            "soal": "Fitur baru menaikkan konversi dari 10% ke 11% dengan 500 user per grup. Apakah ini signifikan? Berapa sample size per grup untuk power 80%?"
+          },
+          {
+            "komponen": "implementasi",
+            "soal": "Implementasikan gradient descent untuk regresi linear di NumPy dan tunjukkan loss turun setiap iterasi."
+          },
+          {
+            "komponen": "debugging_evaluasi",
+            "soal": "Hitung KL divergence dua distribusi secara manual, lalu cocokkan dengan PyTorch. Kalau ada selisih, jelaskan dari mana asalnya."
+          },
+          {
+            "komponen": "dokumentasi",
+            "soal": "Jelaskan intuisi SVD ke teman yang belum belajar aljabar linear, maksimal satu halaman."
+          }
+        ]
+      }
+    },
+    {
+      "id": "f3",
+      "nomor": 3,
+      "judul": "AI klasik dan machine learning",
+      "minggu": {
+        "mulai": 24,
+        "selesai": 35
+      },
+      "paralel_dengan": [],
+      "prasyarat": [
+        "f1",
+        "f2"
+      ],
+      "tujuan": "Dasar algoritma klasik dan disiplin eksperimen ML yang dipakai sampai akhir program.",
+      "modul": [
+        {
+          "id": "3A.1",
+          "judul": "Search",
+          "materi": [
+            "BFS",
+            "DFS",
+            "A*",
+            "Heuristics"
+          ]
+        },
+        {
+          "id": "3A.2",
+          "judul": "Constraint satisfaction dan planning",
+          "materi": [
+            "Constraint satisfaction",
+            "Planning"
+          ]
+        },
+        {
+          "id": "3A.3",
+          "judul": "Knowledge representation",
+          "materi": [
+            "Knowledge representation",
+            "Logic",
+            "Inference"
+          ]
+        },
+        {
+          "id": "3A.4",
+          "judul": "Probabilistic reasoning",
+          "materi": [
+            "Probabilistic reasoning",
+            "Bayesian networks"
+          ]
+        },
+        {
+          "id": "3A.5",
+          "judul": "MDP dan pengantar RL",
+          "materi": [
+            "Markov decision process",
+            "Pengantar reinforcement learning"
+          ]
+        },
+        {
+          "id": "3B.1",
+          "judul": "Jenis pembelajaran",
+          "materi": [
+            "Supervised vs unsupervised learning"
+          ]
+        },
+        {
+          "id": "3B.2",
+          "judul": "Model klasik",
+          "materi": [
+            "Linear regression",
+            "Logistic regression",
+            "Decision trees",
+            "Random forest",
+            "Gradient boosting"
+          ]
+        },
+        {
+          "id": "3B.3",
+          "judul": "Model klasik lanjutan",
+          "materi": [
+            "KNN",
+            "SVM",
+            "Naive Bayes",
+            "K-means",
+            "PCA"
+          ]
+        },
+        {
+          "id": "3B.4",
+          "judul": "Pipeline data",
+          "materi": [
+            "Feature engineering",
+            "Preprocessing",
+            "Train/validation/test split",
+            "Cross-validation"
+          ]
+        },
+        {
+          "id": "3B.5",
+          "judul": "Masalah generalisasi",
+          "materi": [
+            "Overfitting",
+            "Underfitting",
+            "Data leakage"
+          ]
+        },
+        {
+          "id": "3B.6",
+          "judul": "Metrik",
+          "materi": [
+            "Accuracy",
+            "Precision",
+            "Recall",
+            "F1",
+            "ROC-AUC",
+            "MAE",
+            "RMSE"
+          ]
+        },
+        {
+          "id": "3B.7",
+          "judul": "Pemilihan model",
+          "materi": [
+            "Interpretability",
+            "Fairness",
+            "Model selection"
+          ]
+        }
+      ],
+      "sumber": [
+        {
+          "id": "google-mlcc",
+          "judul": "Google Machine Learning Crash Course",
+          "url": "https://developers.google.com/machine-learning/crash-course?hl=id",
+          "peran": "utama",
+          "urutan": 1,
+          "gratis": true,
+          "catatan": "Tersedia dalam bahasa Indonesia, mencakup modul LLM dan ML produksi"
+        },
+        {
+          "id": "ng-ml-spec",
+          "judul": "Machine Learning Specialization — Andrew Ng",
+          "url": "https://www.deeplearning.ai/courses/machine-learning-specialization/",
+          "peran": "utama",
+          "urutan": 2,
+          "catatan": "Tiga kursus, pendalaman terstruktur"
+        },
+        {
+          "id": "cs50-ai",
+          "judul": "CS50 AI with Python",
+          "url": "https://cs50.harvard.edu/ai/",
+          "peran": "utama",
+          "urutan": 3,
+          "gratis": true,
+          "catatan": "AI klasik: search, logic, probabilitas, optimisasi. Butuh CS50x atau pengalaman Python dulu."
+        },
+        {
+          "id": "google-ml-advanced",
+          "judul": "Google ML — kursus lanjutan",
+          "url": "https://developers.google.com/machine-learning/practica/",
+          "peran": "utama",
+          "urutan": 4,
+          "gratis": true,
+          "catatan": "Decision forests, clustering, recommendation systems"
+        },
+        {
+          "id": "geron-homl",
+          "judul": "Hands-On Machine Learning with Scikit-Learn and PyTorch — Aurélien Géron (2025)",
+          "url": "https://ageron.github.io/",
+          "peran": "pendamping",
+          "gratis": false,
+          "catatan": "Bagian pertama untuk fase ini, bagian kedua untuk Fase 4. Notebook gratis."
+        }
+      ],
+      "latihan": [],
+      "proyek": [
+        {
+          "id": "f3-p1",
+          "judul": "Sistem prediksi",
+          "deskripsi": "Sistem prediksi dari dataset publik. Bandingkan minimal tiga algoritma, lakukan hyperparameter tuning dan analisis error, lalu tulis laporan eksperimen.",
+          "wajib": true
+        },
+        {
+          "id": "f3-p2",
+          "judul": "Kompetisi Kaggle",
+          "deskripsi": "Ikut satu kompetisi Kaggle sebagai uji transfer.",
+          "wajib": true
+        }
+      ],
+      "syarat_lulus": [
+        "Bisa memilih metrik yang tepat",
+        "Bisa menghindari data leakage",
+        "Bisa menjelaskan kenapa satu model lebih cocok dari yang lain"
+      ],
+      "ujian": {
+        "contoh_soal": [
+          {
+            "komponen": "teori",
+            "soal": "Jelaskan bias–variance tradeoff dan hubungannya dengan overfitting pada decision tree tunggal dibanding random forest."
+          },
+          {
+            "komponen": "pemecahan_masalah",
+            "soal": "Dataset deteksi fraud hanya berisi 1% data positif dan modelnya punya akurasi 99%. Apakah modelnya bagus? Metrik apa yang seharusnya dipakai?"
+          },
+          {
+            "komponen": "implementasi",
+            "soal": "Bangun pipeline scikit-learn (preprocessing + model) dengan cross-validation, lalu bandingkan 3 algoritma pada dataset publik."
+          },
+          {
+            "komponen": "debugging_evaluasi",
+            "soal": "Skor validasi 0,98 tapi di data baru 0,62. Cari kemungkinan data leakage di pipeline yang diberikan."
+          },
+          {
+            "komponen": "dokumentasi",
+            "soal": "Tulis laporan eksperimen: tujuan, data, metode, hasil, analisis error, dan keterbatasan."
+          }
+        ]
+      }
+    },
+    {
+      "id": "f4",
+      "nomor": 4,
+      "judul": "Deep learning",
+      "minggu": {
+        "mulai": 36,
+        "selesai": 49
+      },
+      "paralel_dengan": [],
+      "prasyarat": [
+        "f3"
+      ],
+      "tujuan": "Membangun neural network dari dalam: dari backprop manual sampai training di GPU. Self-supervised dan contrastive learning adalah dasar embedding model, CLIP, dan RAG modern.",
+      "modul": [
+        {
+          "id": "4.1",
+          "judul": "Neural network dasar",
+          "materi": [
+            "Perceptron",
+            "MLP",
+            "Activation functions"
+          ]
+        },
+        {
+          "id": "4.2",
+          "judul": "Backpropagation",
+          "materi": [
+            "Forward propagation",
+            "Computational graph",
+            "Backpropagation"
+          ]
+        },
+        {
+          "id": "4.3",
+          "judul": "Optimisasi",
+          "materi": [
+            "Loss functions",
+            "SGD",
+            "Adam",
+            "Learning rate schedule"
+          ]
+        },
+        {
+          "id": "4.4",
+          "judul": "Stabilitas training",
+          "materi": [
+            "Initialization",
+            "Normalization",
+            "Dropout",
+            "Regularization"
+          ]
+        },
+        {
+          "id": "4.5",
+          "judul": "Tensor dan GPU",
+          "materi": [
+            "Tensors",
+            "Automatic differentiation",
+            "Training di GPU"
+          ]
+        },
+        {
+          "id": "4.6",
+          "judul": "Arsitektur",
+          "materi": [
+            "CNN",
+            "RNN",
+            "LSTM",
+            "GRU",
+            "Attention"
+          ]
+        },
+        {
+          "id": "4.7",
+          "judul": "Training loop",
+          "materi": [
+            "Training loop",
+            "Checkpoint",
+            "Debugging gradien"
+          ]
+        },
+        {
+          "id": "4.8",
+          "judul": "Transfer learning",
+          "materi": [
+            "Transfer learning",
+            "Data augmentation"
+          ]
+        },
+        {
+          "id": "4.9",
+          "judul": "Eksperimen",
+          "materi": [
+            "Experiment tracking",
+            "Reproducibility"
+          ]
+        },
+        {
+          "id": "4.10",
+          "judul": "Self-supervised learning",
+          "materi": [
+            "Pretext task",
+            "Masked modeling"
+          ],
+          "baru": true
+        },
+        {
+          "id": "4.11",
+          "judul": "Contrastive learning",
+          "materi": [
+            "InfoNCE loss",
+            "SimCLR",
+            "CLIP",
+            "Cara melatih embedding model"
+          ],
+          "baru": true
+        }
+      ],
+      "sumber": [
+        {
+          "id": "karpathy-z2h",
+          "judul": "Neural Networks: Zero to Hero — Andrej Karpathy",
+          "url": "https://karpathy.ai/zero-to-hero.html",
+          "peran": "utama",
+          "urutan": 1,
+          "gratis": true,
+          "catatan": "Wajib. Dari micrograd dan backprop sampai GPT."
+        },
+        {
+          "id": "fastai",
+          "judul": "Practical Deep Learning for Coders — fast.ai",
+          "url": "https://course.fast.ai/",
+          "peran": "utama",
+          "urutan": 2,
+          "gratis": true,
+          "catatan": "Pendekatan top-down lewat proyek nyata"
+        },
+        {
+          "id": "pytorch-basics",
+          "judul": "PyTorch — Learn the Basics",
+          "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+          "peran": "utama",
+          "urutan": 3,
+          "gratis": true
+        },
+        {
+          "id": "d2l",
+          "judul": "Dive into Deep Learning",
+          "url": "https://d2l.ai/",
+          "peran": "pendamping",
+          "gratis": true,
+          "catatan": "Setiap konsep datang dengan matematika dan kode yang bisa dijalankan"
+        },
+        {
+          "id": "udl",
+          "judul": "Understanding Deep Learning — Simon Prince",
+          "url": "https://udlbook.github.io/udlbook/",
+          "peran": "pendamping",
+          "gratis": true,
+          "catatan": "Lebih teoretis, padat dan jelas"
+        },
+        {
+          "id": "weng-ssl",
+          "judul": "Self-Supervised Representation Learning — Lilian Weng",
+          "url": "https://lilianweng.github.io/posts/2019-11-10-self-supervised/",
+          "peran": "tambahan",
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "weng-contrastive",
+          "judul": "Contrastive Representation Learning — Lilian Weng",
+          "url": "https://lilianweng.github.io/posts/2021-05-31-contrastive/",
+          "peran": "tambahan",
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "paper-simclr",
+          "judul": "Paper: SimCLR (2020)",
+          "url": "https://arxiv.org/abs/2002.05709",
+          "peran": "tambahan",
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "paper-clip",
+          "judul": "Paper: CLIP (2021)",
+          "url": "https://arxiv.org/abs/2103.00020",
+          "peran": "tambahan",
+          "gratis": true,
+          "baru": true
+        }
+      ],
+      "latihan": [],
+      "proyek": [
+        {
+          "id": "f4-p1",
+          "judul": "Neural network dari nol",
+          "deskripsi": "Neural network kecil di NumPy tanpa framework, lalu implementasi ulang di PyTorch. Latih model klasifikasi gambar dan bandingkan.",
+          "wajib": true
+        },
+        {
+          "id": "f4-p2",
+          "judul": "Encoder contrastive",
+          "deskripsi": "Latih encoder kecil dengan contrastive loss, lalu uji kualitas embedding-nya untuk pencarian gambar mirip.",
+          "wajib": false
+        }
+      ],
+      "syarat_lulus": [
+        "Bisa menjelaskan backprop",
+        "Bisa menulis training loop sendiri",
+        "Bisa mendiagnosis overfitting",
+        "Bisa menjalankan eksperimen hyperparameter yang bisa direproduksi"
+      ],
+      "ujian": {
+        "contoh_soal": [
+          {
+            "komponen": "teori",
+            "soal": "Jelaskan backpropagation pada MLP dua layer, termasuk peran chain rule."
+          },
+          {
+            "komponen": "pemecahan_masalah",
+            "soal": "Loss training terus turun tapi loss validasi naik setelah epoch 5. Usulkan 3 intervensi dan urutan mencobanya."
+          },
+          {
+            "komponen": "implementasi",
+            "soal": "Tulis MLP di NumPy dengan forward, backward, dan update bobot untuk klasifikasi MNIST tanpa framework."
+          },
+          {
+            "komponen": "debugging_evaluasi",
+            "soal": "Gradien di layer awal hampir nol. Diagnosis kemungkinan penyebabnya dan tunjukkan buktinya dari log gradien."
+          },
+          {
+            "komponen": "dokumentasi",
+            "soal": "Dokumentasikan eksperimen hyperparameter (seed, konfigurasi, hasil) supaya orang lain bisa mereproduksi."
+          }
+        ]
+      }
+    },
+    {
+      "id": "f5",
+      "nomor": 5,
+      "judul": "Generative AI, NLP, dan LLM",
+      "minggu": {
+        "mulai": 50,
+        "selesai": 68
+      },
+      "paralel_dengan": [],
+      "prasyarat": [
+        "f4"
+      ],
+      "tujuan": "Memahami teknologi di balik ChatGPT, Claude, Gemini, dan model open-source, sampai bisa membangun versi kecilnya sendiri. Durasi 19 minggu sudah termasuk 8 minggu modul arsitektur alternatif.",
+      "modul": [
+        {
+          "id": "5.1",
+          "judul": "NLP fundamentals",
+          "materi": [
+            "Text preprocessing",
+            "Tokenization (BPE)",
+            "Language modeling"
+          ]
+        },
+        {
+          "id": "5.2",
+          "judul": "Transformers",
+          "materi": [
+            "Attention",
+            "Self-attention",
+            "Multi-head attention",
+            "Positional encoding (RoPE)"
+          ]
+        },
+        {
+          "id": "5.3",
+          "judul": "Arsitektur LLM",
+          "materi": [
+            "Encoder",
+            "Decoder",
+            "Autoregressive model",
+            "Embeddings",
+            "GQA",
+            "MLA"
+          ]
+        },
+        {
+          "id": "5.4",
+          "judul": "Training",
+          "materi": [
+            "Pretraining",
+            "Dataset",
+            "Loss",
+            "Optimisasi",
+            "Scaling laws"
+          ]
+        },
+        {
+          "id": "5.4B",
+          "judul": "Data untuk LLM",
+          "materi": [
+            "Kurasi data pretraining",
+            "Filter kualitas (heuristik dan classifier)",
+            "Deduplikasi (exact dan MinHash)",
+            "Dekontaminasi benchmark",
+            "Synthetic data untuk SFT dan preferensi",
+            "Lisensi dan privasi data"
+          ],
+          "baru": true,
+          "versi_tambah": "1.1"
+        },
+        {
+          "id": "5.5",
+          "judul": "Adaptasi model",
+          "materi": [
+            "SFT",
+            "PEFT",
+            "LoRA",
+            "QLoRA",
+            "Distillation"
+          ]
+        },
+        {
+          "id": "5.6",
+          "judul": "Alignment",
+          "materi": [
+            "Preference learning",
+            "RLHF",
+            "DPO",
+            "Reward model"
+          ]
+        },
+        {
+          "id": "5.7",
+          "judul": "Inference",
+          "materi": [
+            "Sampling",
+            "Decoding",
+            "KV cache",
+            "Batching",
+            "Quantization"
+          ]
+        },
+        {
+          "id": "5.8",
+          "judul": "Reasoning",
+          "materi": [
+            "Reasoning model",
+            "Verifier",
+            "Test-time compute",
+            "RL dengan reward terverifikasi"
+          ]
+        },
+        {
+          "id": "5.9",
+          "judul": "Evaluasi LLM",
+          "materi": [
+            "Perplexity",
+            "Benchmark dan kontaminasinya",
+            "LLM-as-judge",
+            "Human eval",
+            "Signifikansi statistik",
+            "Membuat benchmark sendiri"
+          ],
+          "diperluas": true
+        },
+        {
+          "id": "5.10",
+          "judul": "Multimodal",
+          "materi": [
+            "Vision-language model",
+            "Speech",
+            "Image/audio generation",
+            "Diffusion"
+          ]
+        },
+        {
+          "id": "5.3B",
+          "judul": "Arsitektur alternatif LLM",
+          "materi": [
+            "MoE",
+            "SSM/Mamba",
+            "Linear attention",
+            "Hybrid",
+            "Diffusion LM"
+          ],
+          "baru": true,
+          "versi_isi": "1.2",
+          "durasi_minggu": 8,
+          "jam_per_minggu": {
+            "min": 10,
+            "maks": 12
+          },
+          "minggu_program": {
+            "mulai": 61,
+            "selesai": 68
+          },
+          "prasyarat_modul": [
+            "5.3",
+            "5.7",
+            "5.10"
+          ],
+          "prasyarat": [
+            "Sudah membangun GPT kecil dari nol (Karpathy, Let's build GPT) dan paham setiap barisnya",
+            "Bisa menulis training loop PyTorch sendiri, termasuk mengukur waktu dan memori GPU",
+            "Paham RNN dan LSTM di level konsep (Fase 4)",
+            "Aljabar linear: perkalian matriks, eigenvalue, dan rekurensi linear",
+            "Paham kompleksitas attention O(n²) dan cara kerja KV cache (modul 5.7)"
+          ],
+          "target": [
+            "Bisa menjelaskan masalah apa yang diselesaikan tiap arsitektur, dan apa yang dikorbankan",
+            "Bisa mengimplementasikan versi mini MoE, SSM, dan linear attention dari nol di PyTorch",
+            "Bisa menjalankan eksperimen terkontrol yang membandingkan arsitektur-arsitektur itu dengan Transformer pada data dan budget yang sama"
+          ],
+          "catatan": "Semua arsitektur alternatif adalah jawaban atas kelemahan Transformer biasa. Dipelajari di akhir Fase 5 setelah 5.7 (inference/KV cache) dan 5.10 (multimodal/diffusion) selesai.",
+          "alur": {
+            "keterangan": "Urutan mengikuti ketergantungan konsep. Setelah Tahap 1, MoE dan SSM bisa dipelajari terpisah, tapi hybrid butuh keduanya. Linear attention setelah SSM karena satu keluarga. Diffusion LM jalur sendiri karena yang diganti cara generasinya, bukan layer-nya.",
+            "ketergantungan": {
+              "5.3B.2": [
+                "5.3B.1"
+              ],
+              "5.3B.3": [
+                "5.3B.1"
+              ],
+              "5.3B.4": [
+                "5.3B.3"
+              ],
+              "5.3B.5": [
+                "5.3B.2",
+                "5.3B.3",
+                "5.3B.4"
+              ],
+              "5.3B.6": [
+                "5.3B.1"
+              ],
+              "5.3B.P": [
+                "5.3B.5",
+                "5.3B.6"
+              ]
+            }
+          },
+          "tahap": [
+            {
+              "id": "5.3B.1",
+              "nomor": 1,
+              "judul": "Kenapa Transformer perlu alternatif",
+              "minggu": {
+                "mulai": 1,
+                "selesai": 1
+              },
+              "tujuan": "Mengukur sendiri dua kelemahan Transformer dense, supaya setiap arsitektur berikutnya punya masalah yang jelas untuk dipecahkan.",
+              "materi": [
+                "Biaya attention O(n²) terhadap panjang konteks, untuk compute dan memori",
+                "Ukuran KV cache saat inference, dan kenapa itu membatasi konteks panjang",
+                "Compute per token pada model dense: semua parameter aktif untuk setiap token",
+                "Perbaikan yang masih di dalam keluarga Transformer: GQA, MLA, sliding window attention"
+              ],
+              "sumber": [
+                {
+                  "id": "raschka-arch-comparison",
+                  "judul": "The Big LLM Architecture Comparison — Sebastian Raschka",
+                  "url": "https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison",
+                  "urutan": 1,
+                  "catatan": "Peta perubahan arsitektur dari GPT-2 sampai model open-weight terbaru; terus diperbarui"
+                },
+                {
+                  "id": "raschka-arch-gallery",
+                  "judul": "LLM Architecture Gallery — Raschka",
+                  "url": "https://sebastianraschka.com/llm-architecture-gallery/",
+                  "urutan": 2,
+                  "catatan": "Diagram satu halaman per model, untuk referensi cepat"
+                }
+              ],
+              "paper": [],
+              "latihan": [
+                "Pakai GPT kecil buatan sendiri dari Fase 5. Ukur waktu dan memori GPU untuk konteks 256, 512, 1024, 2048, dan 4096 token, lalu plot hasilnya.",
+                "Hitung ukuran KV cache secara manual untuk model kecil itu, lalu cocokkan dengan hasil ukur."
+              ]
+            },
+            {
+              "id": "5.3B.2",
+              "nomor": 2,
+              "judul": "Mixture of Experts",
+              "minggu": {
+                "mulai": 2,
+                "selesai": 3
+              },
+              "tujuan": "MoE dipelajari duluan karena paling banyak dipakai di model besar sekarang, dan bagian lain Transformer-nya tidak berubah: hanya FFN yang diganti.",
+              "materi": [
+                "Dense FFN vs sparse expert layer: total parameter vs parameter aktif",
+                "Router/gating: top-k routing, noisy top-k, softmax gate",
+                "Load balancing: auxiliary loss, expert capacity, token dropping, expert collapse",
+                "Fine-grained experts dan shared experts (desain DeepSeekMoE)",
+                "Masalah sistem: kebutuhan memori, expert parallelism, biaya komunikasi"
+              ],
+              "sumber": [
+                {
+                  "id": "grootendorst-moe",
+                  "judul": "A Visual Guide to Mixture of Experts — Maarten Grootendorst",
+                  "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts",
+                  "urutan": 1,
+                  "catatan": "Intuisi visual, mulai di sini"
+                },
+                {
+                  "id": "hf-moe-explained",
+                  "judul": "Mixture of Experts Explained — Hugging Face",
+                  "url": "https://huggingface.co/blog/moe",
+                  "urutan": 2,
+                  "catatan": "Sejarah, training, dan trade-off saat serving"
+                },
+                {
+                  "id": "cs336-l4-moe",
+                  "judul": "Stanford CS336 Spring 2026, Lecture 4: Attention Alternatives — bagian MoE",
+                  "url": "https://cs336.stanford.edu/",
+                  "urutan": 3
+                },
+                {
+                  "id": "makemoe",
+                  "judul": "makeMoE — implementasi MoE dari nol (gaya makemore Karpathy)",
+                  "url": "https://huggingface.co/blog/AviSoori1x/makemoe-from-scratch",
+                  "urutan": 4,
+                  "catatan": "Lanjut ke bagian 2: expert capacity (https://huggingface.co/blog/AviSoori1x/makemoe2). Repo: https://github.com/AviSoori1x/makeMoE"
+                }
+              ],
+              "paper": [
+                {
+                  "judul": "Outrageously Large Neural Networks: The Sparsely-Gated MoE Layer",
+                  "keterangan": "Shazeer dkk., 2017",
+                  "url": "https://arxiv.org/abs/1701.06538"
+                },
+                {
+                  "judul": "Switch Transformers",
+                  "keterangan": "Fedus dkk., 2021",
+                  "url": "https://arxiv.org/abs/2101.03961",
+                  "catatan": "Routing top-1, stabilitas training"
+                },
+                {
+                  "judul": "Mixtral of Experts",
+                  "keterangan": "Mistral AI, 2024",
+                  "url": "https://arxiv.org/abs/2401.04088"
+                },
+                {
+                  "judul": "DeepSeekMoE",
+                  "keterangan": "2024",
+                  "url": "https://arxiv.org/abs/2401.06066",
+                  "catatan": "Fine-grained dan shared experts"
+                },
+                {
+                  "judul": "DeepSeek-V3 Technical Report",
+                  "keterangan": "2024",
+                  "url": "https://arxiv.org/abs/2412.19437",
+                  "catatan": "MoE skala besar di produksi"
+                }
+              ],
+              "latihan": [
+                "Ganti FFN di GPT kecil dengan layer MoE (8 expert, top-2) yang ditulis sendiri.",
+                "Catat penggunaan tiap expert selama training. Training ulang tanpa auxiliary loss, lalu tunjukkan expert collapse terjadi.",
+                "Bandingkan loss MoE vs dense pada compute per token yang sama."
+              ]
+            },
+            {
+              "id": "5.3B.3",
+              "nomor": 3,
+              "judul": "State Space Models dan Mamba",
+              "minggu": {
+                "mulai": 4,
+                "selesai": 5
+              },
+              "tujuan": "Tahap paling berat secara matematika, jadi diberi dua minggu penuh. Nyambung langsung ke Simulasi Sistem dan Robotika, karena state space adalah konsep yang sama dengan di teori kontrol.",
+              "materi": [
+                "Model state space kontinu: h'(t) = Ah(t) + Bx(t), y(t) = Ch(t)",
+                "Diskretisasi (zero-order hold) dan dua cara menghitung: mode rekuren dan mode konvolusi",
+                "S4: kenapa struktur matriks A penting untuk memori jangka panjang (HiPPO)",
+                "Mamba: parameter selektif (bergantung pada input), parallel scan, desain yang sadar hardware",
+                "Mamba-2: state space duality, hubungan matematis antara SSM dan attention",
+                "Kelemahan: recall persis dari konteks jauh (associative recall)"
+              ],
+              "sumber": [
+                {
+                  "id": "grootendorst-mamba",
+                  "judul": "A Visual Guide to Mamba and State Space Models — Grootendorst",
+                  "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mamba-and-state",
+                  "urutan": 1,
+                  "catatan": "Intuisi visual dari masalah Transformer sampai Mamba"
+                },
+                {
+                  "id": "annotated-s4",
+                  "judul": "The Annotated S4 — Sasha Rush dkk.",
+                  "url": "https://srush.github.io/annotated-s4/",
+                  "urutan": 2,
+                  "catatan": "Paper S4 dibedah baris per baris bersama kodenya (JAX)"
+                },
+                {
+                  "id": "mamba-minimal",
+                  "judul": "mamba-minimal",
+                  "url": "https://github.com/johnma2006/mamba-minimal",
+                  "urutan": 3,
+                  "catatan": "Mamba dalam satu file PyTorch, output setara implementasi resmi. Baca sampai paham setiap baris."
+                },
+                {
+                  "id": "mamba-py",
+                  "judul": "mamba.py",
+                  "url": "https://github.com/alxndrTL/mamba.py",
+                  "urutan": 4,
+                  "catatan": "Mamba di PyTorch dengan parallel scan, ada contoh training"
+                },
+                {
+                  "id": "ssd-blog",
+                  "judul": "State Space Duality (Mamba-2) Part I–IV — Tri Dao dan Albert Gu",
+                  "url": "https://tridao.me/blog/2024/mamba2-part1-model/",
+                  "urutan": 5,
+                  "catatan": "Seri blog dari penulis aslinya"
+                }
+              ],
+              "paper": [
+                {
+                  "judul": "Efficiently Modeling Long Sequences with Structured State Spaces (S4)",
+                  "keterangan": "Gu dkk., 2021",
+                  "url": "https://arxiv.org/abs/2111.00396"
+                },
+                {
+                  "judul": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+                  "keterangan": "Gu & Dao, 2023",
+                  "url": "https://arxiv.org/abs/2312.00752"
+                },
+                {
+                  "judul": "Transformers are SSMs (Mamba-2)",
+                  "keterangan": "Dao & Gu, 2024",
+                  "url": "https://arxiv.org/abs/2405.21060"
+                }
+              ],
+              "latihan": [
+                "Implementasikan SSM diskret di NumPy, lalu buktikan mode rekuren dan mode konvolusi menghasilkan output yang sama.",
+                "Tulis ulang selective scan dari mamba-minimal tanpa melihat kodenya, lalu cocokkan outputnya.",
+                "Uji GPT kecil vs Mamba kecil pada tugas associative recall sintetis, dan catat di mana Mamba kalah."
+              ]
+            },
+            {
+              "id": "5.3B.4",
+              "nomor": 4,
+              "judul": "Linear attention dan RWKV",
+              "minggu": {
+                "mulai": 6,
+                "selesai": 6
+              },
+              "tujuan": "Setelah SSM, linear attention lebih gampang dipahami karena keduanya keluarga yang sama: model rekuren dengan state berukuran tetap.",
+              "materi": [
+                "Trik kernel: mengganti softmax(QKᵀ)V dengan φ(Q)(φ(K)ᵀV), lalu memanfaatkan sifat asosiatif perkalian matriks",
+                "Linear attention sebagai RNN dengan state berupa matriks",
+                "Gating dan decay: GLA, RetNet, RWKV",
+                "Delta rule: DeltaNet dan Gated DeltaNet, cara state mengedit memori, bukan cuma menumpuk",
+                "Trade-off utama: recall vs throughput"
+              ],
+              "sumber": [
+                {
+                  "id": "cs336-l4-linear",
+                  "judul": "Stanford CS336 Spring 2026, Lecture 4: Attention Alternatives — bagian linear attention",
+                  "url": "https://cs336.stanford.edu/",
+                  "urutan": 1
+                },
+                {
+                  "id": "fla",
+                  "judul": "flash-linear-attention",
+                  "url": "https://github.com/fla-org/flash-linear-attention",
+                  "urutan": 2,
+                  "catatan": "Implementasi Triton/PyTorch untuk GLA, RetNet, RWKV, DeltaNet, Mamba, dan lainnya. Referensi kode, bukan untuk dihafal."
+                }
+              ],
+              "paper": [
+                {
+                  "judul": "Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention",
+                  "keterangan": "Katharopoulos dkk., 2020",
+                  "url": "https://arxiv.org/abs/2006.16236",
+                  "catatan": "Titik awal"
+                },
+                {
+                  "judul": "RWKV: Reinventing RNNs for the Transformer Era",
+                  "keterangan": "Peng dkk., 2023",
+                  "url": "https://arxiv.org/abs/2305.13048"
+                },
+                {
+                  "judul": "Gated Linear Attention Transformers with Hardware-Efficient Training",
+                  "keterangan": "2023",
+                  "url": "https://arxiv.org/abs/2312.06635"
+                },
+                {
+                  "judul": "Gated Delta Networks: Improving Mamba2 with Delta Rule",
+                  "keterangan": "2024",
+                  "url": "https://arxiv.org/abs/2412.06464"
+                }
+              ],
+              "latihan": [
+                "Implementasikan linear attention kausal dalam dua mode (paralel dan rekuren) dan pastikan hasilnya sama.",
+                "Tambahkan decay gate sederhana, lalu ulangi tes associative recall dari Tahap 3 dan bandingkan."
+              ]
+            },
+            {
+              "id": "5.3B.5",
+              "nomor": 5,
+              "judul": "Model hybrid",
+              "minggu": {
+                "mulai": 7,
+                "selesai": 7
+              },
+              "porsi": "paruh pertama minggu 7",
+              "tujuan": "Menggabungkan semua tahap sebelumnya. Polanya: sebagian besar layer pakai mekanisme linear yang murah, beberapa layer pakai full attention untuk recall persis, dan FFN-nya MoE.",
+              "materi": [
+                "Rasio layer: berapa layer linear/SSM untuk setiap satu layer attention, dan kenapa",
+                "Contoh nyata: Jamba (Mamba + attention + MoE), Qwen3-Next (Gated DeltaNet dan gated attention rasio 3:1, plus MoE), Kimi Linear (Kimi Delta Attention + MLA)",
+                "Dampak ke inference: ukuran KV cache dan throughput pada konteks panjang"
+              ],
+              "sumber": [
+                {
+                  "id": "gallery-gated-attention",
+                  "judul": "Gated attention — LLM Architecture Gallery (Raschka)",
+                  "url": "https://sebastianraschka.com/llm-architecture-gallery/gated-attention/",
+                  "urutan": 1,
+                  "catatan": "Membahas susunan layer Qwen3-Next"
+                }
+              ],
+              "paper": [
+                {
+                  "judul": "Jamba: A Hybrid Transformer-Mamba Language Model",
+                  "keterangan": "AI21, 2024",
+                  "url": "https://arxiv.org/abs/2403.19887"
+                },
+                {
+                  "judul": "Kimi Linear: An Expressive, Efficient Attention Architecture",
+                  "keterangan": "Moonshot AI, 2025",
+                  "url": "https://arxiv.org/abs/2510.26692"
+                }
+              ],
+              "latihan": [
+                "Buat model hybrid kecil: 3 layer Mamba atau linear attention dan 1 layer attention, diulang. Bandingkan dengan model murni dari Tahap 3 dan 4 pada tes associative recall."
+              ]
+            },
+            {
+              "id": "5.3B.6",
+              "nomor": 6,
+              "judul": "Diffusion language models",
+              "minggu": {
+                "mulai": 7,
+                "selesai": 7
+              },
+              "porsi": "paruh kedua minggu 7",
+              "tujuan": "Bukan soal mengganti layer, tapi mengganti cara menghasilkan teks. Jaringannya tetap Transformer; yang berubah tujuan training dan cara sampling-nya.",
+              "prasyarat_tambahan": "Dasar diffusion untuk gambar minimal di level konsep, dari modul 5.10 (Multimodal). Kalau belum kuat, baca Unit 1 HF Diffusion Course dulu.",
+              "prasyarat_modul": [
+                "5.10"
+              ],
+              "materi": [
+                "Autoregressive vs masked diffusion: menebak token berikutnya vs mengisi token yang di-mask secara bertahap",
+                "Objective masked diffusion dan hubungannya dengan loss masked language model (BERT)",
+                "Sampling: jumlah langkah, remasking, generasi per blok (semi-autoregressive)",
+                "Trade-off: kecepatan generasi paralel vs kualitas, dan kelebihan untuk editing teks"
+              ],
+              "sumber": [
+                {
+                  "id": "hf-diffusion-unit1",
+                  "judul": "HF Diffusion Course — Unit 1 (bekal konsep diffusion)",
+                  "url": "https://huggingface.co/learn/diffusion-course",
+                  "urutan": 0,
+                  "catatan": "Opsional, kalau dasar diffusion dari 5.10 belum kuat"
+                },
+                {
+                  "id": "mdlm",
+                  "judul": "Simple and Effective Masked Diffusion Language Models (MDLM) — Sahoo dkk., NeurIPS 2024",
+                  "url": "https://arxiv.org/abs/2406.07524",
+                  "urutan": 1,
+                  "catatan": "Mulai dari sini. Halaman proyek dengan blog dan video: https://s-sahoo.com/mdlm. Kode: https://github.com/kuleshov-group/mdlm"
+                },
+                {
+                  "id": "llada",
+                  "judul": "Large Language Diffusion Models (LLaDA) — 2025",
+                  "url": "https://arxiv.org/abs/2502.09992",
+                  "urutan": 2,
+                  "catatan": "Diffusion LM 8B dilatih dari nol. Halaman proyek: https://ml-gsai.github.io/LLaDA-demo/"
+                },
+                {
+                  "id": "mercury",
+                  "judul": "Mercury: Ultra-Fast Language Models Based on Diffusion — Inception Labs, 2025",
+                  "url": "https://arxiv.org/abs/2506.17298",
+                  "urutan": 3,
+                  "catatan": "Diffusion LM skala komersial"
+                },
+                {
+                  "id": "gemini-diffusion",
+                  "judul": "Gemini Diffusion — Google DeepMind",
+                  "url": "https://deepmind.google/models/gemini-diffusion/",
+                  "urutan": 4,
+                  "catatan": "Halaman model eksperimental"
+                }
+              ],
+              "paper": [],
+              "latihan": [
+                "Latih masked diffusion LM berukuran karakter (dataset sama dengan GPT kecil), lalu bandingkan kualitas dan kecepatan sampling pada 8, 32, dan 128 langkah."
+              ]
+            }
+          ],
+          "proyek": {
+            "id": "5.3B.P",
+            "judul": "Arena Arsitektur Mini",
+            "minggu": {
+              "mulai": 8,
+              "selesai": 8
+            },
+            "deskripsi": "Empat model kecil dilatih dengan data, jumlah parameter, dan budget compute yang sama, lalu dibandingkan secara jujur.",
+            "spesifikasi": [
+              "Model: (1) Transformer dense, (2) Transformer + MoE, (3) Mamba atau linear attention, (4) hybrid",
+              "Ukuran: 10–20 juta parameter aktif per model, supaya bisa dilatih di GPU tunggal atau Google Colab",
+              "Data: satu dataset teks berlisensi terbuka, tokenizer yang sama untuk semua model",
+              "Semua layer inti ditulis sendiri. Library seperti flash-linear-attention hanya untuk mengecek hasil."
+            ],
+            "metrik": [
+              {
+                "metrik": "Validation loss",
+                "cara_ukur": "Pada jumlah token training yang sama"
+              },
+              {
+                "metrik": "Kecepatan inference",
+                "cara_ukur": "Token per detik saat generasi"
+              },
+              {
+                "metrik": "Memori vs panjang konteks",
+                "cara_ukur": "Memori GPU pada konteks 512 sampai 8.192 token"
+              },
+              {
+                "metrik": "Associative recall",
+                "cara_ukur": "Akurasi pada tugas recall sintetis"
+              }
+            ],
+            "deliverable": [
+              "Repository GitHub",
+              "Grafik untuk setiap metrik",
+              "Laporan 3–5 halaman yang menjelaskan kenapa hasilnya begitu",
+              "Bagian keterbatasan (hasil di skala kecil belum tentu berlaku di model besar)"
+            ]
+          },
+          "syarat_lulus": [
+            "Rubrik kurikulum utama: minimal 85/100, implementasi mandiri minimal 21/30, tidak ada komponen bernilai nol",
+            "Bisa menjelaskan tanpa catatan masalah apa yang diselesaikan MoE, SSM, linear attention, hybrid, dan diffusion LM, serta apa yang dikorbankan masing-masing",
+            "Bisa menurunkan diskretisasi SSM dan membuktikan kesetaraan mode rekuren dan konvolusi",
+            "Bisa menunjukkan expert collapse dan memperbaikinya dengan load balancing",
+            "Arena Arsitektur Mini selesai dan hasilnya bisa direproduksi dari repo",
+            "Lolos project defense: menjawab pertanyaan penguji tentang setiap keputusan desain di proyek"
+          ],
+          "jadwal_mingguan": {
+            "jam": 12,
+            "pembagian": [
+              {
+                "kegiatan": "Baca atau video",
+                "jam": 3
+              },
+              {
+                "kegiatan": "Coding",
+                "jam": 6
+              },
+              {
+                "kegiatan": "Baca paper",
+                "jam": 2
+              },
+              {
+                "kegiatan": "Catatan dan ringkasan",
+                "jam": 1
+              }
+            ],
+            "minggu": [
+              {
+                "minggu": 1,
+                "fokus": "Tahap 1: masalah Transformer",
+                "output": "Grafik waktu dan memori vs panjang konteks"
+              },
+              {
+                "minggu": 2,
+                "fokus": "Tahap 2: MoE, konsep dan paper",
+                "output": "Layer MoE top-2 berjalan di GPT kecil"
+              },
+              {
+                "minggu": 3,
+                "fokus": "Tahap 2: load balancing",
+                "output": "Demo expert collapse dan perbaikannya"
+              },
+              {
+                "minggu": 4,
+                "fokus": "Tahap 3: SSM dan S4",
+                "output": "SSM NumPy, mode rekuren = mode konvolusi"
+              },
+              {
+                "minggu": 5,
+                "fokus": "Tahap 3: Mamba dan Mamba-2",
+                "output": "Selective scan ditulis ulang sendiri"
+              },
+              {
+                "minggu": 6,
+                "fokus": "Tahap 4: linear attention, RWKV, DeltaNet",
+                "output": "Linear attention dua mode + tes recall"
+              },
+              {
+                "minggu": 7,
+                "fokus": "Tahap 5 dan 6: hybrid dan diffusion LM",
+                "output": "Model hybrid kecil dan diffusion LM karakter"
+              },
+              {
+                "minggu": 8,
+                "fokus": "Proyek akhir",
+                "output": "Arena Arsitektur Mini, laporan, project defense"
+              }
+            ],
+            "catatan": "Kalau minggu kuliah sedang padat, geser jadwalnya, jangan dipadatkan. Tahap 3 paling sering butuh waktu tambahan."
+          },
+          "ujian": {
+            "contoh_soal": [
+              {
+                "komponen": "teori",
+                "soal": "Jelaskan masalah apa yang diselesaikan MoE, SSM, dan linear attention, dan apa yang dikorbankan masing-masing."
+              },
+              {
+                "komponen": "pemecahan_masalah",
+                "soal": "Sebuah model punya 8 expert FFN masing-masing 50 juta parameter, router top-2, dan 200 juta parameter non-expert. Hitung total parameter dan parameter aktif per token, lalu jelaskan dampaknya ke memori saat serving."
+              },
+              {
+                "komponen": "implementasi",
+                "soal": "Implementasikan SSM diskret dengan zero-order hold, lalu buktikan mode rekuren dan mode konvolusi memberi output yang sama."
+              },
+              {
+                "komponen": "debugging_evaluasi",
+                "soal": "Selama training MoE, 2 dari 8 expert menerima 90% token. Diagnosis penyebabnya, perbaiki, dan tunjukkan grafik penggunaan expert sebelum dan sesudah."
+              },
+              {
+                "komponen": "dokumentasi",
+                "soal": "Tulis bagian keterbatasan laporan Arena Arsitektur Mini: kenapa hasil di 10–20 juta parameter belum tentu berlaku di model besar."
+              }
+            ]
+          }
+        }
+      ],
+      "sumber": [
+        {
+          "id": "hf-llm-course",
+          "judul": "Hugging Face LLM Course",
+          "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+          "peran": "utama",
+          "urutan": 1,
+          "gratis": true,
+          "catatan": "Transformers, tokenizers, datasets, fine-tuning, sampai reasoning model"
+        },
+        {
+          "id": "cs224n",
+          "judul": "Stanford CS224N",
+          "url": "https://web.stanford.edu/class/cs224n/",
+          "peran": "utama",
+          "urutan": 2,
+          "gratis": true,
+          "catatan": "NLP dan LLM dengan matematika, teori, dan implementasi PyTorch"
+        },
+        {
+          "id": "karpathy-gpt",
+          "judul": "Karpathy — Let's build GPT",
+          "url": "https://karpathy.ai/zero-to-hero.html",
+          "peran": "utama",
+          "urutan": 3,
+          "gratis": true,
+          "catatan": "Bagian akhir seri Zero to Hero"
+        },
+        {
+          "id": "llms-from-scratch",
+          "judul": "LLMs-from-scratch — Sebastian Raschka",
+          "url": "https://github.com/rasbt/LLMs-from-scratch",
+          "peran": "utama",
+          "urutan": 4,
+          "gratis": true,
+          "catatan": "Kode gratis untuk buku Build a Large Language Model (From Scratch)"
+        },
+        {
+          "id": "cs336",
+          "judul": "Stanford CS336 — Language Modeling from Scratch",
+          "url": "https://cs336.stanford.edu/",
+          "peran": "pendalaman",
+          "gratis": true,
+          "catatan": "Berat. Masuk setelah kuat di PyTorch dan sistem komputer."
+        },
+        {
+          "id": "hf-eval-guidebook",
+          "judul": "The LLM Evaluation Guidebook — Hugging Face",
+          "url": "https://huggingface.co/OpenEvals",
+          "peran": "utama",
+          "gratis": true,
+          "baru": true,
+          "catatan": "Untuk modul 5.9"
+        },
+        {
+          "id": "fineweb-blog",
+          "judul": "FineWeb: decanting the web for the finest text data at scale — Hugging Face",
+          "url": "https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1",
+          "peran": "utama",
+          "gratis": true,
+          "catatan": "Untuk modul 5.4B. Lanjutkan dengan bagian data di CS336.",
+          "baru": true,
+          "versi_tambah": "1.1"
+        }
+      ],
+      "latihan": [],
+      "proyek": [
+        {
+          "id": "f5-p1",
+          "judul": "Tokenizer dan Transformer kecil",
+          "deskripsi": "Tokenizer BPE sederhana dan Transformer kecil, dilatih di dataset teks yang izinnya jelas, sudah difilter dan dideduplikasi.",
+          "wajib": true
+        },
+        {
+          "id": "f5-p2",
+          "judul": "Fine-tuning LoRA dan benchmark sendiri",
+          "deskripsi": "Fine-tuning LoRA pada model pretrained kecil, lalu buat benchmark evaluasi sendiri (minimal 100 soal) untuk mengukur hasilnya.",
+          "wajib": true
+        }
+      ],
+      "syarat_lulus": [
+        "Bisa menjelaskan alur teks → token → embedding → attention → logits → sampling",
+        "Bisa membedakan pretraining, fine-tuning, dan inference secara teknis",
+        "Lulus Modul 5.3B"
+      ],
+      "ujian": {
+        "contoh_soal": [
+          {
+            "komponen": "teori",
+            "soal": "Jelaskan alur teks → token → embedding → attention → logits → sampling."
+          },
+          {
+            "komponen": "pemecahan_masalah",
+            "soal": "Jelaskan kenapa KV cache mempercepat inference, lalu hitung memori KV cache untuk konfigurasi model yang diberikan."
+          },
+          {
+            "komponen": "implementasi",
+            "soal": "Implementasikan self-attention satu head dengan causal mask di PyTorch."
+          },
+          {
+            "komponen": "debugging_evaluasi",
+            "soal": "Model hasil fine-tuning LoRA skornya naik di benchmark tapi jelek saat dipakai. Periksa kemungkinan kontaminasi benchmark atau overfitting pada format."
+          },
+          {
+            "komponen": "dokumentasi",
+            "soal": "Tulis kartu benchmark: tujuan, cara membuat soal, cara penilaian, dan keterbatasan."
+          }
+        ]
+      },
+      "catatan": "Modul 5.3B dikerjakan di akhir Fase 5 (minggu 61–68), setelah 5.1–5.10 selesai, karena butuh KV cache (5.7) dan dasar diffusion (5.10)."
+    },
+    {
+      "id": "f6",
+      "nomor": 6,
+      "judul": "AI engineering, agents, dan automation",
+      "minggu": {
+        "mulai": 69,
+        "selesai": 87
+      },
+      "paralel_dengan": [
+        "f7"
+      ],
+      "prasyarat": [
+        "f5"
+      ],
+      "tujuan": "Membangun aplikasi di atas model: RAG, agents, MCP, automation. Semua prinsipnya harus bisa diimplementasikan dengan Python murni.",
+      "catatan": "Sudah biasa pakai n8n, Hermes Agent, dan TypingMind, jadi bagian automation boleh langsung ujian dan lewati yang sudah dikuasai.",
+      "modul": [
+        {
+          "id": "6.1",
+          "judul": "LLM API",
+          "materi": [
+            "OpenAI",
+            "Claude",
+            "Gemini",
+            "SDK",
+            "Autentikasi",
+            "Error handling",
+            "Rate limit",
+            "Biaya token"
+          ]
+        },
+        {
+          "id": "6.2",
+          "judul": "Structured AI",
+          "materi": [
+            "Structured output",
+            "Function calling",
+            "Validasi schema"
+          ]
+        },
+        {
+          "id": "6.3",
+          "judul": "Information retrieval",
+          "materi": [
+            "Inverted index",
+            "TF-IDF",
+            "BM25",
+            "ANN search (HNSW)",
+            "nDCG",
+            "MRR",
+            "recall@k"
+          ],
+          "baru": true
+        },
+        {
+          "id": "6.4",
+          "judul": "RAG",
+          "materi": [
+            "Chunking",
+            "Embeddings",
+            "Vector database",
+            "Hybrid search",
+            "Reranking",
+            "Evaluasi RAG"
+          ]
+        },
+        {
+          "id": "6.5",
+          "judul": "Agents",
+          "materi": [
+            "Agent loop",
+            "Tool use",
+            "Planning",
+            "State",
+            "Memory"
+          ]
+        },
+        {
+          "id": "6.6",
+          "judul": "MCP",
+          "materi": [
+            "MCP client dan server",
+            "Tools",
+            "Resources",
+            "Prompts",
+            "Permission"
+          ]
+        },
+        {
+          "id": "6.7",
+          "judul": "Orchestration",
+          "materi": [
+            "LangGraph",
+            "State machine",
+            "Multi-agent",
+            "Handoff"
+          ]
+        },
+        {
+          "id": "6.8",
+          "judul": "Automation",
+          "materi": [
+            "n8n",
+            "Webhooks",
+            "Queue",
+            "Event-driven workflow"
+          ],
+          "boleh_langsung_ujian": true
+        },
+        {
+          "id": "6.9",
+          "judul": "AI coding",
+          "materi": [
+            "Claude Code",
+            "Codex",
+            "Coding agents",
+            "Skills"
+          ]
+        },
+        {
+          "id": "6.10",
+          "judul": "Computer use",
+          "materi": [
+            "Browser automation",
+            "GUI",
+            "Sandboxing",
+            "Approval"
+          ]
+        },
+        {
+          "id": "6.11",
+          "judul": "Reliability",
+          "materi": [
+            "Evals",
+            "Guardrails",
+            "Retry",
+            "Observability",
+            "Human oversight"
+          ]
+        },
+        {
+          "id": "6.12",
+          "judul": "Keamanan dasar",
+          "materi": [
+            "Prompt injection",
+            "Kebocoran data",
+            "Excessive agency"
+          ]
+        },
+        {
+          "id": "6.13",
+          "judul": "Context engineering dan optimasi biaya",
+          "materi": [
+            "Menyusun konteks: system prompt, hasil retrieval, memory, hasil tool",
+            "Kompresi dan ringkasan konteks untuk tugas panjang",
+            "Prompt caching dan context caching",
+            "Model routing dan cascading (model murah dulu, mahal kalau perlu)",
+            "Batch API",
+            "Anggaran token dan biaya per fitur"
+          ],
+          "baru": true,
+          "versi_tambah": "1.1"
+        }
+      ],
+      "sumber": [
+        {
+          "id": "claude-academy-build",
+          "judul": "Claude Academy — Building with the Claude API, Introduction to Model Context Protocol, Claude Code in Action, Introduction to Agent Skills",
+          "url": "https://academy.claude.com/",
+          "peran": "utama",
+          "urutan": 1
+        },
+        {
+          "id": "openai-academy-build",
+          "judul": "OpenAI Academy — Building with AI dan jalur Codex",
+          "url": "https://openai.com/academy/",
+          "peran": "utama",
+          "urutan": 2
+        },
+        {
+          "id": "gemini-docs",
+          "judul": "Gemini API docs",
+          "url": "https://ai.google.dev/gemini-api/docs",
+          "peran": "utama",
+          "urutan": 3,
+          "gratis": true,
+          "catatan": "Multimodal input, structured output, function calling"
+        },
+        {
+          "id": "gemini-cookbook",
+          "judul": "Gemini API Cookbook",
+          "url": "https://github.com/google-gemini/cookbook",
+          "peran": "utama",
+          "urutan": 3,
+          "gratis": true
+        },
+        {
+          "id": "mcp-docs",
+          "judul": "Model Context Protocol — dokumentasi dan spesifikasi resmi",
+          "url": "https://modelcontextprotocol.io/",
+          "peran": "utama",
+          "urutan": 4,
+          "gratis": true
+        },
+        {
+          "id": "hf-agents-course",
+          "judul": "Hugging Face AI Agents Course",
+          "url": "https://huggingface.co/learn/agents-course",
+          "peran": "utama",
+          "urutan": 5,
+          "gratis": true,
+          "catatan": "Dasar agents, smolagents, LlamaIndex, LangGraph, observability dan evaluasi"
+        },
+        {
+          "id": "langchain-academy",
+          "judul": "LangChain Academy — Introduction to LangGraph, lalu LangSmith",
+          "url": "https://academy.langchain.com/",
+          "peran": "utama",
+          "urutan": 6,
+          "gratis": true
+        },
+        {
+          "id": "n8n-academy",
+          "judul": "n8n Academy — QS101 Quickstart, lalu N8N101 dan seterusnya",
+          "url": "https://learn.n8n.io/",
+          "peran": "utama",
+          "urutan": 7,
+          "gratis": true
+        },
+        {
+          "id": "iir-book",
+          "judul": "Introduction to Information Retrieval — Manning, Raghavan, Schütze (bab 1–8)",
+          "url": "https://nlp.stanford.edu/IR-book/",
+          "peran": "utama",
+          "gratis": true,
+          "baru": true,
+          "catatan": "Untuk modul 6.3: indexing, scoring, evaluasi"
+        },
+        {
+          "id": "owasp-llm",
+          "judul": "OWASP Top 10 for LLM Applications dan panduan secure MCP server",
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "peran": "utama",
+          "gratis": true,
+          "catatan": "Untuk modul 6.12"
+        },
+        {
+          "id": "anthropic-context-eng",
+          "judul": "Effective context engineering for AI agents — Anthropic (2025)",
+          "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+          "peran": "utama",
+          "gratis": true,
+          "baru": true,
+          "versi_tambah": "1.1"
+        },
+        {
+          "id": "claude-prompt-caching",
+          "judul": "Prompt caching — Claude Platform Docs",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+          "peran": "utama",
+          "gratis": true,
+          "baru": true,
+          "versi_tambah": "1.1"
+        },
+        {
+          "id": "deepseek-context-cache",
+          "judul": "Context Caching — DeepSeek API Docs",
+          "url": "https://api-docs.deepseek.com/guides/kv_cache",
+          "peran": "utama",
+          "gratis": true,
+          "catatan": "Langsung kepakai di JUL.CO",
+          "baru": true,
+          "versi_tambah": "1.1"
+        }
+      ],
+      "latihan": [],
+      "proyek": [
+        {
+          "id": "f6-p1",
+          "judul": "AI Research Agent",
+          "deskripsi": "Agent yang menerima pertanyaan, mencari dan membaca dokumen, mengutip sumber, memanggil tools lewat MCP server buatan sendiri, menyimpan state, dan menghasilkan laporan. Wajib ada: log semua tool call, penolakan perintah tanpa izin, pengecekan kualitas jawaban, dan persetujuan manusia untuk aksi berisiko. Retrieval dievaluasi dengan recall@k dan nDCG. Sertakan laporan biaya per pertanyaan dan cache hit rate, sebelum dan sesudah optimasi.",
+          "wajib": true
+        }
+      ],
+      "syarat_lulus": [
+        "Agent lolos tes akurasi jawaban",
+        "Agent lolos tes kualitas sumber",
+        "Agent lolos tes batas izin",
+        "Agent lolos tes prompt injection",
+        "Agent lolos tes ketahanan error",
+        "Agent lolos tes latency dan penggunaan token",
+        "Biaya per tugas terukur, dan bisa diturunkan lewat caching atau routing tanpa menurunkan akurasi"
+      ],
+      "ujian": {
+        "contoh_soal": [
+          {
+            "komponen": "teori",
+            "soal": "Jelaskan beda BM25 dan dense retrieval, dan kapan hybrid search lebih baik."
+          },
+          {
+            "komponen": "pemecahan_masalah",
+            "soal": "Agent lu kadang menjalankan perintah yang tertulis di dokumen yang dibacanya. Rancang pertahanan berlapis terhadap prompt injection."
+          },
+          {
+            "komponen": "implementasi",
+            "soal": "Bangun MCP server dengan satu tool baca file dan satu tool tulis file yang butuh persetujuan manusia."
+          },
+          {
+            "komponen": "debugging_evaluasi",
+            "soal": "RAG menjawab benar tapi mengutip sumber yang salah. Ukur recall@k dan temukan di tahap mana masalahnya."
+          },
+          {
+            "komponen": "dokumentasi",
+            "soal": "Tulis laporan biaya: biaya per pertanyaan sebelum dan sesudah prompt caching, lengkap dengan cache hit rate."
+          }
+        ]
+      }
+    },
+    {
+      "id": "f7",
+      "nomor": 7,
+      "judul": "ML engineering, MLOps, dan infrastruktur",
+      "minggu": {
+        "mulai": 69,
+        "selesai": 93
+      },
+      "paralel_dengan": [
+        "f6"
+      ],
+      "prasyarat": [
+        "f5"
+      ],
+      "tujuan": "Memastikan model dan pipeline datanya bisa dilatih, diuji, dikirim, dan dirawat. Cloud, GPU programming, dan edge deployment membedakan ML engineer dari orang yang cuma bisa training di notebook.",
+      "modul": [
+        {
+          "id": "7A",
+          "judul": "Data dan eksperimen",
+          "materi": [
+            "Desain dataset",
+            "Labeling",
+            "Cleaning",
+            "Lineage",
+            "Versioning",
+            "Experiment tracking",
+            "Hyperparameter search",
+            "Ablation"
+          ]
+        },
+        {
+          "id": "7B",
+          "judul": "Fine-tuning",
+          "materi": [
+            "LoRA",
+            "QLoRA",
+            "PEFT",
+            "Compression",
+            "Quantization",
+            "Distillation"
+          ]
+        },
+        {
+          "id": "7C",
+          "judul": "Serving",
+          "materi": [
+            "Model serving",
+            "Batching",
+            "Optimisasi inference",
+            "Docker"
+          ]
+        },
+        {
+          "id": "7D",
+          "judul": "CI/CD dan monitoring",
+          "materi": [
+            "Model registry",
+            "Validasi dataset",
+            "Data drift",
+            "Concept drift",
+            "Retraining",
+            "Rollback"
+          ]
+        },
+        {
+          "id": "7E",
+          "judul": "Cloud dan Kubernetes",
+          "materi": [
+            "Satu cloud provider (compute, storage, IAM, biaya)",
+            "Container orchestration",
+            "Deploy model ke cloud"
+          ],
+          "baru": true
+        },
+        {
+          "id": "7F",
+          "judul": "GPU programming",
+          "materi": [
+            "Arsitektur GPU",
+            "Memory hierarchy",
+            "Profiling",
+            "Kernel CUDA dan Triton",
+            "FlashAttention"
+          ],
+          "baru": true
+        },
+        {
+          "id": "7G",
+          "judul": "Distributed training",
+          "materi": [
+            "Data parallelism",
+            "Tensor parallelism",
+            "Pipeline parallelism",
+            "ZeRO/FSDP",
+            "Gradient accumulation"
+          ],
+          "baru": true
+        },
+        {
+          "id": "7H",
+          "judul": "Edge deployment",
+          "materi": [
+            "ONNX",
+            "llama.cpp dan format GGUF",
+            "Quantization untuk perangkat kecil"
+          ],
+          "baru": true
+        },
+        {
+          "id": "7J",
+          "judul": "Data engineering dan system design",
+          "materi": [
+            "ETL dan ELT",
+            "Batch vs streaming",
+            "Orkestrasi pipeline (Prefect atau Airflow)",
+            "Data warehouse vs data lake",
+            "Message queue (Redis, Kafka)",
+            "Caching, load balancing, rate limiting",
+            "Scaling dan konsistensi data"
+          ],
+          "baru": true,
+          "versi_tambah": "1.1"
+        },
+        {
+          "id": "7I",
+          "judul": "Governance",
+          "materi": [
+            "Model card",
+            "Data governance",
+            "Privasi",
+            "Reproducibility"
+          ]
+        }
+      ],
+      "sumber": [
+        {
+          "id": "made-with-ml",
+          "judul": "Made With ML — MLOps Course (Goku Mohandas)",
+          "url": "https://madewithml.com/courses/mlops/",
+          "peran": "utama",
+          "urutan": 1,
+          "gratis": true,
+          "catatan": "Desain sampai produksi, testing, dan monitoring"
+        },
+        {
+          "id": "fsdl-2022",
+          "judul": "Full Stack Deep Learning 2022",
+          "url": "https://fullstackdeeplearning.com/course/2022/",
+          "peran": "utama",
+          "urutan": 2,
+          "gratis": true,
+          "catatan": "Deployment, infrastruktur, data management, continual learning"
+        },
+        {
+          "id": "pytorch-tutorials",
+          "judul": "PyTorch Tutorials",
+          "url": "https://pytorch.org/tutorials/",
+          "peran": "utama",
+          "urutan": 3,
+          "gratis": true,
+          "catatan": "Pendalaman training, profiling, dan optimisasi"
+        },
+        {
+          "id": "docker-get-started",
+          "judul": "Docker — Get Started",
+          "url": "https://docs.docker.com/get-started/",
+          "peran": "utama",
+          "urutan": 4,
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "k8s-basics",
+          "judul": "Kubernetes Basics",
+          "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+          "peran": "utama",
+          "urutan": 4,
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "gpu-mode",
+          "judul": "GPU MODE Lectures",
+          "url": "https://github.com/gpu-mode/lectures",
+          "peran": "utama",
+          "urutan": 5,
+          "gratis": true,
+          "baru": true,
+          "catatan": "Mulai dari 15 lecture pertama"
+        },
+        {
+          "id": "ultrascale-playbook",
+          "judul": "The Ultra-Scale Playbook — Hugging Face",
+          "url": "https://huggingface.co/spaces/nanotron/ultrascale-playbook",
+          "peran": "utama",
+          "urutan": 6,
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "llama-cpp",
+          "judul": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "peran": "utama",
+          "urutan": 7,
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "onnx-runtime",
+          "judul": "ONNX Runtime",
+          "url": "https://onnxruntime.ai/",
+          "peran": "utama",
+          "urutan": 7,
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "gcp-skills-boost",
+          "judul": "Google Cloud Skills Boost — jalur ML",
+          "url": "https://www.cloudskillsboost.google/",
+          "peran": "utama",
+          "catatan": "Pilih satu cloud saja dan kuasai sampai bisa deploy model sendiri"
+        },
+        {
+          "id": "de-zoomcamp",
+          "judul": "Data Engineering Zoomcamp — DataTalksClub",
+          "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+          "peran": "utama",
+          "gratis": true,
+          "catatan": "Kursus gratis 9 minggu",
+          "baru": true,
+          "versi_tambah": "1.1"
+        },
+        {
+          "id": "system-design-primer",
+          "judul": "The System Design Primer",
+          "url": "https://github.com/donnemartin/system-design-primer",
+          "peran": "utama",
+          "gratis": true,
+          "baru": true,
+          "versi_tambah": "1.1"
+        },
+        {
+          "id": "ddia",
+          "judul": "Designing Data-Intensive Applications — Martin Kleppmann",
+          "url": "https://dataintensive.net/",
+          "peran": "pendamping",
+          "gratis": false,
+          "baru": true,
+          "versi_tambah": "1.1"
+        }
+      ],
+      "latihan": [],
+      "proyek": [
+        {
+          "id": "f7-p1",
+          "judul": "Pipeline ML end-to-end",
+          "deskripsi": "Pipeline data → preprocessing → training → evaluasi → model registry → serving API → monitoring → retraining, dengan orkestrasi terjadwal (Prefect atau Airflow), di-deploy ke cloud dengan Docker.",
+          "wajib": true
+        },
+        {
+          "id": "f7-p2",
+          "judul": "Kernel Triton",
+          "deskripsi": "Tulis satu kernel Triton (misalnya fused softmax) dan bandingkan kecepatannya dengan PyTorch.",
+          "wajib": false
+        },
+        {
+          "id": "f7-p3",
+          "judul": "Model di perangkat edge",
+          "deskripsi": "Jalankan versi quantized model di laptop atau Raspberry Pi lewat llama.cpp atau ONNX.",
+          "wajib": false
+        }
+      ],
+      "syarat_lulus": [
+        "Bisa mereproduksi hasil training",
+        "Bisa melacak versi dataset dan model",
+        "Bisa deploy dengan rollback",
+        "Bisa mendeteksi penurunan kualitas",
+        "Bisa menjelaskan bottleneck GPU sebuah training run dari hasil profiling"
+      ],
+      "catatan": "7F (GPU programming) butuh modul 1.15 (dasar sistem komputer).",
+      "ujian": {
+        "contoh_soal": [
+          {
+            "komponen": "teori",
+            "soal": "Jelaskan beda data drift dan concept drift dengan contoh dari sistem prediksi permintaan."
+          },
+          {
+            "komponen": "pemecahan_masalah",
+            "soal": "Rancang sistem yang melatih ulang model setiap minggu dari data penjualan harian, termasuk antrean, penjadwalan, dan rollback."
+          },
+          {
+            "komponen": "implementasi",
+            "soal": "Bungkus model jadi API dengan Docker, lalu tambahkan health check dan endpoint metrik."
+          },
+          {
+            "komponen": "debugging_evaluasi",
+            "soal": "Dari hasil profiling yang diberikan, tentukan apakah training ini terhambat di data loading, memori, atau compute."
+          },
+          {
+            "komponen": "dokumentasi",
+            "soal": "Tulis model card: data, metrik, batasan, risiko, dan cara rollback."
+          }
+        ]
+      }
+    },
+    {
+      "id": "f8",
+      "nomor": 8,
+      "judul": "Spesialisasi, keamanan, dan riset",
+      "minggu": {
+        "mulai": 94,
+        "selesai": 109
+      },
+      "paralel_dengan": [],
+      "prasyarat": [
+        "f6",
+        "f7"
+      ],
+      "tujuan": "Paham gambaran besar dan implementasi dasar semua cabang penting di luar LLM, lalu dalam di satu cabang.",
+      "catatan": "Robotics dan operations research + ML nyambung dengan mata kuliah Robotika, PPIC, dan Simulasi Sistem.",
+      "aturan_cabang": {
+        "mendalam": 1,
+        "proyek_mini": 2
+      },
+      "modul": [
+        {
+          "id": "8.1",
+          "judul": "Computer vision",
+          "materi": [
+            "CNN",
+            "Vision Transformer",
+            "Detection",
+            "Segmentation",
+            "VLM"
+          ],
+          "sumber_ids": [
+            "cs231n"
+          ]
+        },
+        {
+          "id": "8.2",
+          "judul": "Reinforcement learning",
+          "materi": [
+            "MDP",
+            "Bellman",
+            "Q-learning",
+            "Policy gradient",
+            "PPO"
+          ],
+          "sumber_ids": [
+            "hf-deep-rl"
+          ]
+        },
+        {
+          "id": "8.3",
+          "judul": "Multimodal",
+          "materi": [
+            "Vision-language",
+            "Speech",
+            "Audio",
+            "Evaluasi multimodal"
+          ],
+          "sumber_ids": [
+            "cs231n",
+            "hf-audio"
+          ]
+        },
+        {
+          "id": "8.4",
+          "judul": "Generative vision",
+          "materi": [
+            "VAE",
+            "GAN",
+            "Diffusion",
+            "Flow matching",
+            "Guidance"
+          ],
+          "sumber_ids": [
+            "hf-diffusion",
+            "fastai-part2"
+          ]
+        },
+        {
+          "id": "8.5",
+          "judul": "Time series",
+          "materi": [
+            "Forecasting",
+            "Anomaly detection",
+            "Validasi temporal"
+          ],
+          "sumber_ids": [
+            "kaggle-time-series"
+          ]
+        },
+        {
+          "id": "8.6",
+          "judul": "Recommendation systems",
+          "materi": [
+            "Candidate retrieval",
+            "Ranking",
+            "Collaborative filtering"
+          ],
+          "sumber_ids": [
+            "google-recsys"
+          ]
+        },
+        {
+          "id": "8.7",
+          "judul": "Explainable dan causal AI",
+          "materi": [
+            "SHAP",
+            "Counterfactual",
+            "Causal graph",
+            "Intervensi"
+          ],
+          "sumber_ids": [
+            "molnar-iml"
+          ]
+        },
+        {
+          "id": "8.8",
+          "judul": "Graph dan probabilistic ML",
+          "materi": [
+            "GNN",
+            "Graphical model",
+            "Uncertainty"
+          ],
+          "sumber_ids": [
+            "pyg"
+          ]
+        },
+        {
+          "id": "8.9",
+          "judul": "Mechanistic interpretability",
+          "materi": [
+            "Membedah circuit di Transformer",
+            "Induction heads",
+            "Probes",
+            "Steering vectors",
+            "SAE"
+          ],
+          "sumber_ids": [
+            "arena"
+          ],
+          "baru": true
+        },
+        {
+          "id": "8.10",
+          "judul": "Robotics dan embodied AI",
+          "materi": [
+            "Kinematika",
+            "Kontrol",
+            "ROS 2",
+            "Simulasi",
+            "Imitation learning",
+            "Policy dari data"
+          ],
+          "sumber_ids": [
+            "hf-robotics",
+            "modern-robotics",
+            "ros2-tutorials"
+          ],
+          "baru": true
+        },
+        {
+          "id": "8.11",
+          "judul": "Operations research + ML",
+          "materi": [
+            "Linear/integer programming",
+            "Constraint programming",
+            "Scheduling",
+            "ML untuk forecasting yang masuk ke model optimisasi"
+          ],
+          "sumber_ids": [
+            "or-tools"
+          ],
+          "baru": true
+        },
+        {
+          "id": "8.12",
+          "judul": "AI security dan safety",
+          "materi": [
+            "Prompt injection",
+            "Data leakage",
+            "Excessive agency",
+            "Red teaming"
+          ],
+          "sumber_ids": [
+            "owasp-genai",
+            "nist-ai-rmf"
+          ]
+        },
+        {
+          "id": "8.13",
+          "judul": "Regulasi",
+          "materi": [
+            "Perlindungan data pribadi",
+            "Klasifikasi risiko sistem AI"
+          ],
+          "sumber_ids": [
+            "uu-pdp",
+            "eu-ai-act"
+          ],
+          "baru": true
+        }
+      ],
+      "sumber": [
+        {
+          "id": "cs231n",
+          "judul": "Stanford CS231n",
+          "url": "https://cs231n.stanford.edu/",
+          "peran": "utama",
+          "gratis": true
+        },
+        {
+          "id": "hf-deep-rl",
+          "judul": "HF Deep RL Course",
+          "url": "https://huggingface.co/learn/deep-rl-course",
+          "peran": "utama",
+          "gratis": true
+        },
+        {
+          "id": "hf-audio",
+          "judul": "HF Audio Course",
+          "url": "https://huggingface.co/learn/audio-course",
+          "peran": "utama",
+          "gratis": true
+        },
+        {
+          "id": "hf-diffusion",
+          "judul": "HF Diffusion Course",
+          "url": "https://huggingface.co/learn/diffusion-course",
+          "peran": "utama",
+          "gratis": true
+        },
+        {
+          "id": "fastai-part2",
+          "judul": "fast.ai part 2",
+          "url": "https://course.fast.ai/",
+          "peran": "utama",
+          "gratis": true
+        },
+        {
+          "id": "kaggle-time-series",
+          "judul": "Kaggle Learn — Time Series",
+          "url": "https://www.kaggle.com/learn/time-series",
+          "peran": "utama",
+          "gratis": true
+        },
+        {
+          "id": "google-recsys",
+          "judul": "Google ML — Recommendation",
+          "url": "https://developers.google.com/machine-learning/recommendation",
+          "peran": "utama",
+          "gratis": true
+        },
+        {
+          "id": "molnar-iml",
+          "judul": "Interpretable Machine Learning — Molnar",
+          "url": "https://christophm.github.io/interpretable-ml-book/",
+          "peran": "utama",
+          "gratis": true
+        },
+        {
+          "id": "pyg",
+          "judul": "PyTorch Geometric",
+          "url": "https://pyg.org/",
+          "peran": "utama",
+          "gratis": true
+        },
+        {
+          "id": "arena",
+          "judul": "ARENA 3.0",
+          "url": "https://github.com/callummcdougall/ARENA_3.0",
+          "peran": "utama",
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "hf-robotics",
+          "judul": "HF Robotics Course (LeRobot)",
+          "url": "https://huggingface.co/learn/robotics-course",
+          "peran": "utama",
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "modern-robotics",
+          "judul": "Modern Robotics — Lynch & Park",
+          "url": "https://hades.mech.northwestern.edu/index.php/Modern_Robotics",
+          "peran": "utama",
+          "gratis": true,
+          "baru": true,
+          "catatan": "Preprint gratis"
+        },
+        {
+          "id": "ros2-tutorials",
+          "judul": "ROS 2 Tutorials",
+          "url": "https://docs.ros.org/en/jazzy/Tutorials.html",
+          "peran": "utama",
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "or-tools",
+          "judul": "Google OR-Tools",
+          "url": "https://developers.google.com/optimization",
+          "peran": "utama",
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "owasp-genai",
+          "judul": "OWASP GenAI Security",
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "peran": "utama",
+          "gratis": true
+        },
+        {
+          "id": "nist-ai-rmf",
+          "judul": "NIST AI RMF",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "peran": "utama",
+          "gratis": true
+        },
+        {
+          "id": "uu-pdp",
+          "judul": "UU No. 27 Tahun 2022 (PDP)",
+          "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+          "peran": "utama",
+          "gratis": true,
+          "baru": true
+        },
+        {
+          "id": "eu-ai-act",
+          "judul": "EU AI Act",
+          "url": "https://artificialintelligenceact.eu/",
+          "peran": "utama",
+          "gratis": true,
+          "baru": true
+        }
+      ],
+      "latihan": [],
+      "proyek": [
+        {
+          "id": "f8-p1",
+          "judul": "Mendalam: forecasting ke penjadwalan produksi",
+          "deskripsi": "Forecasting permintaan dengan ML, lalu hasilnya masuk ke model penjadwalan produksi OR-Tools. Bandingkan dengan jadwal tanpa forecasting.",
+          "wajib": true,
+          "jenis": "mendalam",
+          "modul_ids": [
+            "8.5",
+            "8.11"
+          ]
+        },
+        {
+          "id": "f8-p2",
+          "judul": "Mini 1: induction head",
+          "deskripsi": "Temukan induction head di Transformer kecil buatan sendiri (ARENA bab 1).",
+          "wajib": true,
+          "jenis": "mini",
+          "modul_ids": [
+            "8.9"
+          ]
+        },
+        {
+          "id": "f8-p3",
+          "judul": "Mini 2: policy robot lengan",
+          "deskripsi": "Latih policy robot lengan di simulasi dengan LeRobot.",
+          "wajib": true,
+          "jenis": "mini",
+          "modul_ids": [
+            "8.10"
+          ]
+        }
+      ],
+      "syarat_lulus": [
+        "Bisa memilih pendekatan yang sesuai masalah",
+        "Bisa menjalankan eksperimen terkontrol",
+        "Bisa mengomunikasikan keterbatasan hasil"
+      ],
+      "ujian": {
+        "contoh_soal": [
+          {
+            "komponen": "teori",
+            "soal": "Jelaskan bagaimana hasil forecasting masuk ke model penjadwalan produksi, dan apa risikonya kalau forecast bias."
+          },
+          {
+            "komponen": "pemecahan_masalah",
+            "soal": "Pilih pendekatan (ML, OR, atau gabungan) untuk masalah penjadwalan mesin yang diberikan dan jelaskan alasannya."
+          },
+          {
+            "komponen": "implementasi",
+            "soal": "Buat model integer programming sederhana di OR-Tools untuk 3 mesin dan 10 job."
+          },
+          {
+            "komponen": "debugging_evaluasi",
+            "soal": "Validasi forecasting lu bagus, tapi hasil di data bulan berikutnya jelek. Periksa apakah validasi temporalnya sudah benar."
+          },
+          {
+            "komponen": "dokumentasi",
+            "soal": "Tulis laporan keterbatasan hasil untuk pembaca non-teknis (manajer produksi)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9",
+      "nomor": 9,
+      "judul": "Capstone: sistem AI end-to-end",
+      "minggu": {
+        "mulai": 110,
+        "selesai": 125
+      },
+      "paralel_dengan": [],
+      "prasyarat": [
+        "f8"
+      ],
+      "tujuan": "Menggabungkan semua yang sudah dipelajari jadi sistem nyata. Kerjakan ketiga proyek, dengan Proyek B sebagai proyek utama yang paling dalam.",
+      "modul": [],
+      "sumber": [],
+      "latihan": [],
+      "proyek": [
+        {
+          "id": "f9-pB",
+          "kode": "B",
+          "judul": "Industrial Intelligence System",
+          "utama": true,
+          "wajib": true,
+          "fase_diuji": [
+            "f3",
+            "f4",
+            "f7",
+            "f8"
+          ],
+          "deskripsi": "Deteksi cacat produk dengan computer vision, prediksi kerusakan mesin dari data sensor, forecasting permintaan yang masuk ke penjadwalan produksi OR-Tools. Training pipeline, deployment ke cloud, monitoring drift, dan model quantized yang jalan di perangkat edge."
+        },
+        {
+          "id": "f9-pA",
+          "kode": "A",
+          "judul": "AI Learning Hub",
+          "utama": false,
+          "wajib": true,
+          "fase_diuji": [
+            "f1",
+            "f5",
+            "f6"
+          ],
+          "deskripsi": "Aplikasi belajar AI dengan RAG, tutor personal, kuis adaptif, rekomendasi materi, pelacakan kemampuan, dan evaluasi otomatis. Frontend React, backend FastAPI."
+        },
+        {
+          "id": "f9-pC",
+          "kode": "C",
+          "judul": "Multi-Agent Platform",
+          "utama": false,
+          "wajib": true,
+          "fase_diuji": [
+            "f6",
+            "f8"
+          ],
+          "deskripsi": "Beberapa agent yang terhubung lewat MCP, dengan shared state, izin per tool, evaluator, observability, approval workflow, dan pertahanan prompt injection."
+        }
+      ],
+      "deliverable_per_proyek": [
+        "Repository GitHub dengan kode, tests, dan CI",
+        "Dokumen arsitektur dengan diagram",
+        "Dataset atau sumber data yang sah dan terdokumentasi",
+        "Evaluasi terukur dengan angka, bukan klaim",
+        "Laporan keterbatasan dan risiko",
+        "Demo yang benar-benar berjalan (video dan link live)",
+        "Tulisan blog teknis yang menjelaskan keputusan desain"
+      ],
+      "syarat_lulus": [
+        "Lolos project defense untuk ketiga proyek: penguji menanyakan alasan setiap keputusan teknis, dan harus bisa menjawab tanpa membuka kode"
+      ],
+      "ujian": {
+        "contoh_soal": [
+          {
+            "komponen": "teori",
+            "soal": "Jelaskan arsitektur Proyek B dari sensor sampai dashboard tanpa membuka kode."
+          },
+          {
+            "komponen": "pemecahan_masalah",
+            "soal": "Penguji bertanya: kenapa memilih model ini, bukan yang lebih sederhana? Jawab dengan data evaluasi."
+          },
+          {
+            "komponen": "implementasi",
+            "soal": "Tambahkan fitur kecil yang diminta penguji ke salah satu proyek dalam waktu 2 jam."
+          },
+          {
+            "komponen": "debugging_evaluasi",
+            "soal": "Penguji merusak satu bagian pipeline. Temukan dan perbaiki masalahnya dari log dan monitoring."
+          },
+          {
+            "komponen": "dokumentasi",
+            "soal": "Tulis blog teknis yang menjelaskan tiga keputusan desain terpenting."
+          }
+        ]
+      }
+    }
+  ],
+  "jalur_pendukung": [
+    {
+      "id": "build-track",
+      "judul": "Build track",
+      "mulai_minggu": 8,
+      "frekuensi": "1 proyek kecil per 3 minggu",
+      "deskripsi": "Proyek kecil yang memakai LLM API dengan Python murni. Kompleksitasnya naik seiring fase.",
+      "contoh_proyek": [
+        "Chatbot dengan memori",
+        "Peringkas dokumen",
+        "Agent pemanggil tool",
+        "Pipeline otomatis yang tadinya dibangun di n8n"
+      ],
+      "prasyarat_modul": [
+        "1.5",
+        "1.6"
+      ],
+      "catatan": "Git (1.5) dan Web API (1.6) selesai dulu sebelum proyek build track pertama."
+    },
+    {
+      "id": "buku-inti",
+      "judul": "Buku inti",
+      "buku": [
+        {
+          "judul": "Python for Data Analysis, 3E — Wes McKinney",
+          "fase": [
+            "f1"
+          ],
+          "akses": "Gratis (HTML)",
+          "url": "https://wesmckinney.com/book/",
+          "versi_tambah": "1.1"
+        },
+        {
+          "judul": "Operating Systems: Three Easy Pieces — Arpaci-Dusseau",
+          "fase": [
+            "f1",
+            "f7"
+          ],
+          "akses": "Gratis",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+          "versi_tambah": "1.1"
+        },
+        {
+          "judul": "Mathematics for Machine Learning — Deisenroth, Faisal, Ong",
+          "fase": [
+            "f2"
+          ],
+          "akses": "PDF gratis",
+          "url": "https://mml-book.com/"
+        },
+        {
+          "judul": "Trustworthy Online Controlled Experiments — Kohavi, Tang, Xu",
+          "fase": [
+            "f2"
+          ],
+          "akses": "Berbayar",
+          "url": "https://experimentguide.com/",
+          "versi_tambah": "1.1"
+        },
+        {
+          "judul": "Hands-On Machine Learning with Scikit-Learn and PyTorch — Géron",
+          "fase": [
+            "f3",
+            "f4"
+          ],
+          "akses": "Berbayar, notebook gratis",
+          "url": "https://ageron.github.io/"
+        },
+        {
+          "judul": "Dive into Deep Learning — Zhang dkk.",
+          "fase": [
+            "f4"
+          ],
+          "akses": "Gratis",
+          "url": "https://d2l.ai/"
+        },
+        {
+          "judul": "Understanding Deep Learning — Prince",
+          "fase": [
+            "f4",
+            "f5"
+          ],
+          "akses": "Gratis",
+          "url": "https://udlbook.github.io/udlbook/"
+        },
+        {
+          "judul": "Build a Large Language Model (From Scratch) — Raschka",
+          "fase": [
+            "f5"
+          ],
+          "akses": "Buku berbayar, kode gratis",
+          "url": "https://github.com/rasbt/LLMs-from-scratch"
+        },
+        {
+          "judul": "Introduction to Information Retrieval — Manning dkk.",
+          "fase": [
+            "f6"
+          ],
+          "akses": "Gratis",
+          "url": "https://nlp.stanford.edu/IR-book/"
+        },
+        {
+          "judul": "AI Engineering — Chip Huyen",
+          "fase": [
+            "f6"
+          ],
+          "akses": "Berbayar",
+          "url": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/"
+        },
+        {
+          "judul": "Designing Machine Learning Systems — Chip Huyen",
+          "fase": [
+            "f7"
+          ],
+          "akses": "Berbayar (ringkasan gratis)",
+          "url": "https://github.com/chiphuyen/dmls-book"
+        },
+        {
+          "judul": "Designing Data-Intensive Applications — Kleppmann",
+          "fase": [
+            "f7"
+          ],
+          "akses": "Berbayar",
+          "url": "https://dataintensive.net/",
+          "versi_tambah": "1.1"
+        },
+        {
+          "judul": "Modern Robotics — Lynch & Park",
+          "fase": [
+            "f8"
+          ],
+          "akses": "Preprint gratis",
+          "url": "https://hades.mech.northwestern.edu/index.php/Modern_Robotics"
+        }
+      ]
+    },
+    {
+      "id": "rutinitas-paper",
+      "judul": "Rutinitas membaca paper",
+      "mulai_fase": "f4",
+      "metode": {
+        "judul": "How to Read a Paper — S. Keshav (tiga tahap)",
+        "url": "https://www.cs.princeton.edu/courses/archive/fall10/cos597B/papers/howtoread-keshav.pdf",
+        "tahap": [
+          "Sekilas 5–10 menit",
+          "Baca isi",
+          "Bedah sampai bisa merekonstruksi"
+        ]
+      },
+      "target": [
+        "1 paper per minggu, dicatat dalam ringkasan satu halaman",
+        "Reproduksi minimal satu paper per fase (versi skala kecil) dan publikasikan kodenya"
+      ],
+      "sumber_paper": [
+        {
+          "judul": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers"
+        },
+        {
+          "judul": "arXiv",
+          "url": "https://arxiv.org/"
+        }
+      ]
+    },
+    {
+      "id": "persiapan-karier",
+      "judul": "Persiapan karier",
+      "intensif_mulai_fase": "f6",
+      "kegiatan": [
+        {
+          "judul": "Machine Learning Interviews Book — Chip Huyen",
+          "url": "https://huyenchip.com/ml-interviews-book/",
+          "frekuensi": null,
+          "mulai_fase": "f6"
+        },
+        {
+          "judul": "Latihan soal algoritma untuk coding interview",
+          "frekuensi": "2–3 soal per minggu",
+          "mulai_fase": "f1"
+        },
+        {
+          "judul": "Latihan ML system design secara lisan",
+          "frekuensi": "1 kasus per 2 minggu",
+          "mulai_fase": "f6"
+        },
+        {
+          "judul": "Blog teknis dalam bahasa Inggris",
+          "frekuensi": "1 tulisan per proyek besar",
+          "mulai_fase": "f6"
+        },
+        {
+          "judul": "Kontribusi open source (mulai dari dokumentasi atau issue kecil)",
+          "frekuensi": null,
+          "mulai_fase": "f6"
+        },
+        {
+          "judul": "Kompetisi Kaggle",
+          "frekuensi": "minimal 2 selama program",
+          "mulai_fase": "f3"
+        }
+      ]
+    }
+  ],
+  "changelog": [
+    {
+      "versi": "1.0",
+      "tanggal": "2026-11-17",
+      "isi": "Versi awal dari PDF Master Kurikulum AI."
+    },
+    {
+      "versi": "1.1",
+      "tanggal": "2026-11-17",
+      "isi": [
+        "Fase 1: modul baru NumPy, pandas, dan visualisasi data (1.11)",
+        "Fase 1: modul baru dasar sistem komputer (1.15)",
+        "Fase 1: urutan modul diubah supaya Git dan Web API selesai sebelum build track mulai di minggu 8",
+        "Fase 2: blok baru statistika eksperimen dan A/B testing (2G)",
+        "Fase 5: modul baru data untuk LLM (5.4B)",
+        "Fase 6: modul baru context engineering dan optimasi biaya LLM (6.13)",
+        "Fase 7: blok baru data engineering dan system design (7J)",
+        "Penilaian: tes diagnostik, bank soal dengan 5 contoh soal per fase",
+        "Checkpoint evaluasi ulang di akhir setiap fase",
+        "Jadwal digeser: total 125 minggu"
+      ]
+    },
+    {
+      "versi": "1.2",
+      "tanggal": "2026-11-17",
+      "isi": [
+        "Modul 5.3B diisi lengkap: 6 tahap, sumber, paper inti, latihan, proyek Arena Arsitektur Mini, jadwal 8 minggu",
+        "Modul 5.3B dipindah ke akhir Fase 5 (minggu 61–68) karena butuh KV cache (5.7) dan dasar diffusion (5.10)",
+        "Prasyarat Tahap 6 (diffusion LM) diubah dari Fase 8 ke modul 5.10, karena Fase 8 baru dimulai setelah Fase 5"
+      ]
+    }
+  ],
+  "checkpoint_fase": {
+    "versi_tambah": "1.1",
+    "kapan": "Setiap selesai ujian fase",
+    "durasi_menit": 30,
+    "pertanyaan": [
+      "Berapa minggu fase ini sebenarnya dibanding rencana?",
+      "Berapa rata-rata jam belajar per minggu?",
+      "Subtopik apa yang paling lemah di ujian?",
+      "Apakah pilihan cabang Fase 8 dan proyek capstone masih cocok?",
+      "Perlu masuk Mode padat untuk fase berikutnya?",
+      "Apa yang diubah di jadwal sisa program?"
+    ],
+    "keluaran": "Catatan checkpoint dan jadwal sisa program yang diperbarui"
+  }
+}

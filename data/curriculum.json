@@ -1,0 +1,26 @@
+{
+  "subjects": [
+    {
+      "slug": "math",
+      "name": "Matematika",
+      "icon": "∑",
+      "color": "#8b7cf6",
+      "description": "Dari operasi dasar sampai kalkulus, dibangun lewat prasyarat yang jelas."
+    },
+    {
+      "slug": "physics",
+      "name": "Fisika",
+      "icon": "⚛",
+      "color": "#4aa7ff",
+      "description": "Memahami fenomena, model, satuan, lalu rumus dan penerapannya."
+    },
+    {
+      "slug": "chemistry",
+      "name": "Kimia",
+      "icon": "⌬",
+      "color": "#35c99a",
+      "description": "Dari partikel dan ikatan sampai stoikiometri, larutan, dan energi."
+    }
+  ],
+  "topics": []
+}

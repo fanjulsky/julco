@@ -1,0 +1,2191 @@
+{
+ "subject": "math",
+ "version": "2026-11-13",
+ "note": "Soal ditulis mengikuti cakupan bab buku SIBI (judul bab + subbab), bukan salinan soal buku. Field value = nilai kunci hasil hitung ulang.",
+ "items": [
+  {
+   "key": "sibi-math-k1-ayo-membilang-sampai-dengan-10#1",
+   "topic": "sibi-math-k1-ayo-membilang-sampai-dengan-10",
+   "prompt": "Bilangan yang tepat sebelum 8 adalah …",
+   "value": "7",
+   "options": [
+    "6",
+    "7",
+    "10",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "Urutan membilang: 6, 7, 8. Sebelum 8 adalah 7."
+  },
+  {
+   "key": "sibi-math-k1-ayo-membilang-sampai-dengan-10#2",
+   "topic": "sibi-math-k1-ayo-membilang-sampai-dengan-10",
+   "prompt": "Pasangan bilangan yang jumlahnya 10 adalah …",
+   "options": [
+    "3 dan 6",
+    "4 dan 6",
+    "2 dan 7",
+    "5 dan 6"
+   ],
+   "answer": 1,
+   "explanation": "4 + 6 = 10. Pasangan lain jumlahnya 9 atau 11."
+  },
+  {
+   "key": "sibi-math-k1-penjumlahan-sampai-dengan-10#1",
+   "topic": "sibi-math-k1-penjumlahan-sampai-dengan-10",
+   "prompt": "Ani punya 4 kelereng, lalu diberi 5 kelereng lagi. Banyak kelereng Ani sekarang …",
+   "value": "9",
+   "options": [
+    "9",
+    "1",
+    "8",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "4 + 5 = 9."
+  },
+  {
+   "key": "sibi-math-k1-penjumlahan-sampai-dengan-10#2",
+   "topic": "sibi-math-k1-penjumlahan-sampai-dengan-10",
+   "prompt": "3 + … = 10. Bilangan yang tepat adalah …",
+   "value": "7",
+   "options": [
+    "7",
+    "13",
+    "8",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "10 − 3 = 7, jadi 3 + 7 = 10."
+  },
+  {
+   "key": "sibi-math-k1-pengurangan-sampai-dengan-10#1",
+   "topic": "sibi-math-k1-pengurangan-sampai-dengan-10",
+   "prompt": "Ada 9 burung di dahan, lalu 4 burung terbang. Burung yang masih di dahan …",
+   "value": "5",
+   "options": [
+    "5",
+    "13",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "9 − 4 = 5."
+  },
+  {
+   "key": "sibi-math-k1-pengurangan-sampai-dengan-10#2",
+   "topic": "sibi-math-k1-pengurangan-sampai-dengan-10",
+   "prompt": "Jika 6 + 2 = 8, maka 8 − 2 = …",
+   "value": "6",
+   "options": [
+    "10",
+    "4",
+    "2",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "Pengurangan adalah kebalikan penjumlahan: 8 − 2 = 6."
+  },
+  {
+   "key": "sibi-mengenal-bentuk-bangun#1",
+   "topic": "sibi-mengenal-bentuk-bangun",
+   "prompt": "Benda berikut yang berbentuk bola adalah …",
+   "options": [
+    "kelereng",
+    "kaleng susu",
+    "buku",
+    "dadu"
+   ],
+   "answer": 0,
+   "explanation": "Kelereng bulat seperti bola. Dadu berbentuk kubus, kaleng berbentuk tabung, buku berbentuk balok."
+  },
+  {
+   "key": "sibi-mengenal-bentuk-bangun#2",
+   "topic": "sibi-mengenal-bentuk-bangun",
+   "prompt": "Kotak pensil, buku tebal, dan lemari sama-sama berbentuk …",
+   "options": [
+    "balok",
+    "kerucut",
+    "tabung",
+    "bola"
+   ],
+   "answer": 0,
+   "explanation": "Ketiganya punya sisi-sisi datar berbentuk persegi panjang, yaitu balok."
+  },
+  {
+   "key": "sibi-math-k1-ayo-membilang-sampai-dengan-20#1",
+   "topic": "sibi-math-k1-ayo-membilang-sampai-dengan-20",
+   "prompt": "Bilangan 17 terdiri atas …",
+   "options": [
+    "7 puluhan dan 1 satuan",
+    "1 puluhan dan 17 satuan",
+    "17 puluhan",
+    "1 puluhan dan 7 satuan"
+   ],
+   "answer": 3,
+   "explanation": "17 = 10 + 7, yaitu 1 puluhan dan 7 satuan."
+  },
+  {
+   "key": "sibi-math-k1-ayo-membilang-sampai-dengan-20#2",
+   "topic": "sibi-math-k1-ayo-membilang-sampai-dengan-20",
+   "prompt": "Urutan bilangan dari yang terkecil adalah …",
+   "options": [
+    "12, 15, 19",
+    "15, 12, 19",
+    "12, 19, 15",
+    "19, 15, 12"
+   ],
+   "answer": 0,
+   "explanation": "12 lebih kecil dari 15, dan 15 lebih kecil dari 19."
+  },
+  {
+   "key": "sibi-math-k1-penjumlahan-dan-pengurangan-sampai-dengan-20#1",
+   "topic": "sibi-math-k1-penjumlahan-dan-pengurangan-sampai-dengan-20",
+   "prompt": "8 + 7 = …",
+   "value": "15",
+   "options": [
+    "16",
+    "15",
+    "14",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "8 + 2 = 10, lalu ditambah 5 lagi menjadi 15."
+  },
+  {
+   "key": "sibi-math-k1-penjumlahan-dan-pengurangan-sampai-dengan-20#2",
+   "topic": "sibi-math-k1-penjumlahan-dan-pengurangan-sampai-dengan-20",
+   "prompt": "16 − 9 = …",
+   "value": "7",
+   "options": [
+    "25",
+    "8",
+    "7",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "16 − 6 = 10, lalu dikurangi 3 lagi menjadi 7."
+  },
+  {
+   "key": "sibi-math-k1-mengukur-panjang-benda#1",
+   "topic": "sibi-math-k1-mengukur-panjang-benda",
+   "prompt": "Panjang pensil 5 klip kertas dan panjang penghapus 2 klip kertas. Pensil lebih panjang … klip.",
+   "value": "3",
+   "options": [
+    "5",
+    "7",
+    "3",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "Selisihnya 5 − 2 = 3 klip."
+  },
+  {
+   "key": "sibi-math-k1-mengukur-panjang-benda#2",
+   "topic": "sibi-math-k1-mengukur-panjang-benda",
+   "prompt": "Tali A panjangnya 6 jengkal, tali B 9 jengkal, dan tali C 4 jengkal. Tali yang paling panjang adalah …",
+   "options": [
+    "tali C",
+    "tali B",
+    "ketiganya sama panjang",
+    "tali A"
+   ],
+   "answer": 1,
+   "explanation": "9 jengkal adalah yang terbanyak, jadi tali B paling panjang."
+  },
+  {
+   "key": "sibi-math-k1-mengenal-diagram#1",
+   "topic": "sibi-math-k1-mengenal-diagram",
+   "prompt": "Diagram gambar menunjukkan apel 5 gambar, jeruk 3 gambar, dan pisang 6 gambar. Buah yang paling banyak adalah …",
+   "options": [
+    "semuanya sama banyak",
+    "pisang",
+    "apel",
+    "jeruk"
+   ],
+   "answer": 1,
+   "explanation": "6 gambar adalah yang terbanyak, yaitu pisang."
+  },
+  {
+   "key": "sibi-math-k1-mengenal-diagram#2",
+   "topic": "sibi-math-k1-mengenal-diagram",
+   "prompt": "Diagram gambar menunjukkan 7 bola merah dan 4 bola biru. Selisih banyak bola merah dan bola biru adalah …",
+   "value": "3",
+   "options": [
+    "7",
+    "4",
+    "3",
+    "11"
+   ],
+   "answer": 2,
+   "explanation": "7 − 4 = 3."
+  },
+  {
+   "key": "sibi-math-k2-1-ayo-membilang-sampai-dengan-50#1",
+   "topic": "sibi-math-k2-1-ayo-membilang-sampai-dengan-50",
+   "prompt": "Angka 4 pada bilangan 47 menempati nilai tempat …",
+   "options": [
+    "ribuan",
+    "puluhan",
+    "ratusan",
+    "satuan"
+   ],
+   "answer": 1,
+   "explanation": "47 = 4 puluhan + 7 satuan."
+  },
+  {
+   "key": "sibi-math-k2-1-ayo-membilang-sampai-dengan-50#2",
+   "topic": "sibi-math-k2-1-ayo-membilang-sampai-dengan-50",
+   "prompt": "Bilangan yang lebih besar dari 38 adalah …",
+   "value": "41",
+   "options": [
+    "41",
+    "38",
+    "35",
+    "29"
+   ],
+   "answer": 0,
+   "explanation": "41 punya 4 puluhan, lebih banyak daripada 3 puluhan pada 38."
+  },
+  {
+   "key": "sibi-math-k2-2-penjumlahan-dan-pengurangan#1",
+   "topic": "sibi-math-k2-2-penjumlahan-dan-pengurangan",
+   "prompt": "27 + 15 = …",
+   "value": "42",
+   "options": [
+    "42",
+    "41",
+    "12",
+    "32"
+   ],
+   "answer": 0,
+   "explanation": "7 + 5 = 12 (tulis 2, simpan 1). 2 + 1 + 1 = 4. Hasilnya 42."
+  },
+  {
+   "key": "sibi-math-k2-2-penjumlahan-dan-pengurangan#2",
+   "topic": "sibi-math-k2-2-penjumlahan-dan-pengurangan",
+   "prompt": "43 − 18 = …",
+   "value": "25",
+   "options": [
+    "61",
+    "24",
+    "35",
+    "25"
+   ],
+   "answer": 3,
+   "explanation": "43 − 20 = 23, lalu ditambah 2 kembali menjadi 25."
+  },
+  {
+   "key": "sibi-math-k2-bentuk-di-sekitar-kita#1",
+   "topic": "sibi-math-k2-bentuk-di-sekitar-kita",
+   "prompt": "Bangun datar yang memiliki 3 sisi adalah …",
+   "options": [
+    "persegi",
+    "lingkaran",
+    "segitiga",
+    "persegi panjang"
+   ],
+   "answer": 2,
+   "explanation": "Segitiga punya 3 sisi dan 3 titik sudut."
+  },
+  {
+   "key": "sibi-math-k2-bentuk-di-sekitar-kita#2",
+   "topic": "sibi-math-k2-bentuk-di-sekitar-kita",
+   "prompt": "Bangun ruang yang semua sisinya berbentuk persegi adalah …",
+   "options": [
+    "kubus",
+    "tabung",
+    "kerucut",
+    "bola"
+   ],
+   "answer": 0,
+   "explanation": "Kubus punya 6 sisi yang semuanya persegi."
+  },
+  {
+   "key": "sibi-posisi-benda-dan-pola#1",
+   "topic": "sibi-posisi-benda-dan-pola",
+   "prompt": "Pola warna: merah, biru, biru, merah, biru, biru, merah, … Warna berikutnya adalah …",
+   "options": [
+    "merah",
+    "hijau",
+    "kuning",
+    "biru"
+   ],
+   "answer": 3,
+   "explanation": "Polanya berulang: merah, biru, biru. Setelah merah selalu biru."
+  },
+  {
+   "key": "sibi-posisi-benda-dan-pola#2",
+   "topic": "sibi-posisi-benda-dan-pola",
+   "prompt": "Pola bilangan: 2, 4, 6, 8, … Bilangan berikutnya adalah …",
+   "value": "10",
+   "options": [
+    "12",
+    "10",
+    "9",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "Setiap bilangan bertambah 2, jadi 8 + 2 = 10."
+  },
+  {
+   "key": "sibi-math-k2-5-pecahan#1",
+   "topic": "sibi-math-k2-5-pecahan",
+   "prompt": "Sebuah kue dipotong menjadi 2 bagian sama besar. Satu bagiannya disebut …",
+   "options": [
+    "sepertiga",
+    "setengah",
+    "seperempat",
+    "seperlima"
+   ],
+   "answer": 1,
+   "explanation": "Satu dari dua bagian yang sama besar adalah setengah (1/2)."
+  },
+  {
+   "key": "sibi-math-k2-5-pecahan#2",
+   "topic": "sibi-math-k2-5-pecahan",
+   "prompt": "Seperempat dari 8 kelereng adalah … kelereng.",
+   "value": "2",
+   "options": [
+    "2",
+    "1",
+    "6",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "8 kelereng dibagi menjadi 4 kelompok sama banyak: tiap kelompok 2."
+  },
+  {
+   "key": "sibi-math-k2-6-pengukuran#1",
+   "topic": "sibi-math-k2-6-pengukuran",
+   "prompt": "Jarum pendek menunjuk angka 3 dan jarum panjang menunjuk angka 12. Jam itu menunjukkan pukul …",
+   "options": [
+    "03.12",
+    "12.03",
+    "03.00",
+    "12.15"
+   ],
+   "answer": 2,
+   "explanation": "Jarum panjang di angka 12 berarti tepat, jarum pendek di angka 3 berarti pukul 3."
+  },
+  {
+   "key": "sibi-math-k2-6-pengukuran#2",
+   "topic": "sibi-math-k2-6-pengukuran",
+   "prompt": "Semangka lebih berat daripada melon, dan melon lebih berat daripada apel. Buah yang paling ringan adalah …",
+   "options": [
+    "melon",
+    "apel",
+    "ketiganya sama berat",
+    "semangka"
+   ],
+   "answer": 1,
+   "explanation": "Apel lebih ringan dari melon, dan melon lebih ringan dari semangka."
+  },
+  {
+   "key": "sibi-math-k2-ayo-membilang-sampai-dengan-100#1",
+   "topic": "sibi-math-k2-ayo-membilang-sampai-dengan-100",
+   "prompt": "Lambang bilangan 'tujuh puluh enam' adalah …",
+   "value": "76",
+   "options": [
+    "76",
+    "67",
+    "706",
+    "760"
+   ],
+   "answer": 0,
+   "explanation": "Tujuh puluh = 7 puluhan, enam = 6 satuan, ditulis 76."
+  },
+  {
+   "key": "sibi-math-k2-ayo-membilang-sampai-dengan-100#2",
+   "topic": "sibi-math-k2-ayo-membilang-sampai-dengan-100",
+   "prompt": "Bilangan terbesar di antara pilihan berikut adalah …",
+   "value": "91",
+   "options": [
+    "89",
+    "90",
+    "19",
+    "91"
+   ],
+   "answer": 3,
+   "explanation": "91 dan 90 sama-sama punya 9 puluhan; satuan 1 lebih besar dari 0."
+  },
+  {
+   "key": "sibi-math-k2-berbagai-diagram#1",
+   "topic": "sibi-math-k2-berbagai-diagram",
+   "prompt": "Pada diagram turus, satu ikat turus bernilai 5. Dua ikat ditambah 3 turus lepas menunjukkan bilangan …",
+   "value": "13",
+   "options": [
+    "23",
+    "13",
+    "10",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "2 × 5 + 3 = 13."
+  },
+  {
+   "key": "sibi-math-k2-berbagai-diagram#2",
+   "topic": "sibi-math-k2-berbagai-diagram",
+   "prompt": "Pada diagram gambar, 1 gambar mewakili 1 siswa. Sepak bola 8 gambar dan renang 5 gambar. Jumlah siswa seluruhnya …",
+   "value": "13",
+   "options": [
+    "3",
+    "13",
+    "12",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "8 + 5 = 13 siswa."
+  },
+  {
+   "key": "sibi-math-k3-bilangan-cacah-sampai-1-000#1",
+   "topic": "sibi-math-k3-bilangan-cacah-sampai-1-000",
+   "prompt": "Nilai angka 6 pada bilangan 568 adalah …",
+   "value": "60",
+   "options": [
+    "60",
+    "600",
+    "6",
+    "68"
+   ],
+   "answer": 0,
+   "explanation": "6 berada di tempat puluhan, jadi nilainya 60."
+  },
+  {
+   "key": "sibi-math-k3-bilangan-cacah-sampai-1-000#2",
+   "topic": "sibi-math-k3-bilangan-cacah-sampai-1-000",
+   "prompt": "345 + 278 = …",
+   "value": "623",
+   "options": [
+    "623",
+    "613",
+    "523",
+    "513"
+   ],
+   "answer": 0,
+   "explanation": "Satuan 5 + 8 = 13, puluhan 4 + 7 + 1 = 12, ratusan 3 + 2 + 1 = 6. Hasilnya 623."
+  },
+  {
+   "key": "sibi-math-k3-kalimat-matematika#1",
+   "topic": "sibi-math-k3-kalimat-matematika",
+   "prompt": "Kalimat matematika untuk '12 permen dibagikan sama banyak kepada 4 anak' adalah …",
+   "options": [
+    "12 ÷ 4 = 3",
+    "12 − 4 = 8",
+    "12 + 4 = 16",
+    "12 × 4 = 48"
+   ],
+   "answer": 0,
+   "explanation": "Membagikan sama banyak berarti pembagian: 12 ÷ 4 = 3."
+  },
+  {
+   "key": "sibi-math-k3-kalimat-matematika#2",
+   "topic": "sibi-math-k3-kalimat-matematika",
+   "prompt": "□ × 6 = 42. Bilangan yang tepat untuk mengisi kotak adalah …",
+   "value": "7",
+   "options": [
+    "8",
+    "6",
+    "7",
+    "36"
+   ],
+   "answer": 2,
+   "explanation": "42 ÷ 6 = 7, jadi 7 × 6 = 42."
+  },
+  {
+   "key": "sibi-math-k3-pengukuran-panjang-dan-berat#1",
+   "topic": "sibi-math-k3-pengukuran-panjang-dan-berat",
+   "prompt": "3 meter = … cm",
+   "value": "300",
+   "options": [
+    "300",
+    "3.000",
+    "3",
+    "30"
+   ],
+   "answer": 0,
+   "explanation": "1 m = 100 cm, jadi 3 m = 300 cm."
+  },
+  {
+   "key": "sibi-math-k3-pengukuran-panjang-dan-berat#2",
+   "topic": "sibi-math-k3-pengukuran-panjang-dan-berat",
+   "prompt": "2 kg = … gram",
+   "value": "2000",
+   "options": [
+    "20.000",
+    "20",
+    "200",
+    "2.000"
+   ],
+   "answer": 3,
+   "explanation": "1 kg = 1.000 gram, jadi 2 kg = 2.000 gram."
+  },
+  {
+   "key": "sibi-math-k3-unsur-unsur-bangun-datar#1",
+   "topic": "sibi-math-k3-unsur-unsur-bangun-datar",
+   "prompt": "Banyak sudut pada persegi panjang adalah …",
+   "value": "4",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "Persegi panjang punya 4 sisi dan 4 sudut siku-siku."
+  },
+  {
+   "key": "sibi-math-k3-unsur-unsur-bangun-datar#2",
+   "topic": "sibi-math-k3-unsur-unsur-bangun-datar",
+   "prompt": "Dua garis yang berpotongan dan membentuk sudut siku-siku disebut garis …",
+   "options": [
+    "berimpit",
+    "tegak lurus",
+    "sejajar",
+    "lengkung"
+   ],
+   "answer": 1,
+   "explanation": "Garis tegak lurus berpotongan membentuk sudut siku-siku."
+  },
+  {
+   "key": "sibi-math-k3-penyajian-data-dalam-tabel#1",
+   "topic": "sibi-math-k3-penyajian-data-dalam-tabel",
+   "prompt": "Tabel peminjaman buku: Senin 12 buku, Selasa 9 buku, Rabu 15 buku. Peminjaman paling sedikit terjadi pada hari …",
+   "options": [
+    "Senin",
+    "Senin dan Rabu",
+    "Rabu",
+    "Selasa"
+   ],
+   "answer": 3,
+   "explanation": "9 adalah bilangan terkecil, yaitu hari Selasa."
+  },
+  {
+   "key": "sibi-math-k3-penyajian-data-dalam-tabel#2",
+   "topic": "sibi-math-k3-penyajian-data-dalam-tabel",
+   "prompt": "Tabel peminjaman buku: Senin 12 buku, Selasa 9 buku, Rabu 15 buku. Jumlah buku yang dipinjam selama tiga hari itu …",
+   "value": "36",
+   "options": [
+    "35",
+    "36",
+    "24",
+    "27"
+   ],
+   "answer": 1,
+   "explanation": "12 + 9 + 15 = 36."
+  },
+  {
+   "key": "sibi-math-k4-bilangan-cacah-sampai-10-000#1",
+   "topic": "sibi-math-k4-bilangan-cacah-sampai-10-000",
+   "prompt": "Bilangan 7.305 dibaca …",
+   "options": [
+    "tujuh ribu tiga ratus lima puluh",
+    "tujuh ratus tiga puluh lima",
+    "tujuh ribu tiga ratus lima",
+    "tujuh ribu tiga puluh lima"
+   ],
+   "answer": 2,
+   "explanation": "7 ribuan, 3 ratusan, 0 puluhan, 5 satuan."
+  },
+  {
+   "key": "sibi-math-k4-bilangan-cacah-sampai-10-000#2",
+   "topic": "sibi-math-k4-bilangan-cacah-sampai-10-000",
+   "prompt": "4.000 + 600 + 20 + 9 = …",
+   "value": "4629",
+   "options": [
+    "4.692",
+    "4.629",
+    "4.269",
+    "46.209"
+   ],
+   "answer": 1,
+   "explanation": "4 ribuan, 6 ratusan, 2 puluhan, 9 satuan = 4.629."
+  },
+  {
+   "key": "sibi-math-k4-pecahan#1",
+   "topic": "sibi-math-k4-pecahan",
+   "prompt": "Pecahan yang senilai dengan 1/2 adalah …",
+   "value": "1/2",
+   "options": [
+    "1/4",
+    "2/3",
+    "3/5",
+    "3/6"
+   ],
+   "answer": 3,
+   "explanation": "3/6 disederhanakan (dibagi 3) menjadi 1/2."
+  },
+  {
+   "key": "sibi-math-k4-pecahan#2",
+   "topic": "sibi-math-k4-pecahan",
+   "prompt": "Bentuk desimal dari 3/10 adalah …",
+   "value": "3/10",
+   "options": [
+    "3,10",
+    "0,3",
+    "0,03",
+    "3,0"
+   ],
+   "answer": 1,
+   "explanation": "Tiga persepuluh ditulis 0,3."
+  },
+  {
+   "key": "sibi-math-k4-vi-pola-gambar-dan-pola-bilangan#1",
+   "topic": "sibi-math-k4-vi-pola-gambar-dan-pola-bilangan",
+   "prompt": "Pola bilangan: 3, 7, 11, 15, … Bilangan berikutnya adalah …",
+   "value": "19",
+   "options": [
+    "17",
+    "20",
+    "18",
+    "19"
+   ],
+   "answer": 3,
+   "explanation": "Setiap suku bertambah 4, jadi 15 + 4 = 19."
+  },
+  {
+   "key": "sibi-math-k4-vi-pola-gambar-dan-pola-bilangan#2",
+   "topic": "sibi-math-k4-vi-pola-gambar-dan-pola-bilangan",
+   "prompt": "Pola bilangan: 1, 3, 9, 27, … Aturan pola ini adalah …",
+   "options": [
+    "ditambah 6",
+    "ditambah 2",
+    "dikali 2",
+    "dikali 3"
+   ],
+   "answer": 3,
+   "explanation": "1 × 3 = 3, 3 × 3 = 9, 9 × 3 = 27."
+  },
+  {
+   "key": "sibi-math-k4-pengukuran-luas-dan-volume#1",
+   "topic": "sibi-math-k4-pengukuran-luas-dan-volume",
+   "prompt": "Persegi panjang berukuran 6 satuan × 4 satuan ditutupi persegi satuan tanpa celah. Luasnya … persegi satuan.",
+   "value": "24",
+   "options": [
+    "20",
+    "12",
+    "24",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "Ada 4 baris yang masing-masing berisi 6 persegi satuan: 6 × 4 = 24."
+  },
+  {
+   "key": "sibi-math-k4-pengukuran-luas-dan-volume#2",
+   "topic": "sibi-math-k4-pengukuran-luas-dan-volume",
+   "prompt": "Sebuah kotak tersusun dari 3 lapis kubus satuan, dan tiap lapis berisi 5 kubus. Volumenya … kubus satuan.",
+   "value": "15",
+   "options": [
+    "5",
+    "10",
+    "8",
+    "15"
+   ],
+   "answer": 3,
+   "explanation": "3 lapis × 5 kubus = 15 kubus satuan."
+  },
+  {
+   "key": "sibi-math-k4-bangun-datar#1",
+   "topic": "sibi-math-k4-bangun-datar",
+   "prompt": "Bangun datar yang memiliki empat sisi sama panjang dan empat sudut siku-siku adalah …",
+   "options": [
+    "persegi panjang",
+    "persegi",
+    "trapesium",
+    "belah ketupat"
+   ],
+   "answer": 1,
+   "explanation": "Belah ketupat sisinya sama panjang tetapi sudutnya tidak harus siku-siku; persegi memenuhi keduanya."
+  },
+  {
+   "key": "sibi-math-k4-bangun-datar#2",
+   "topic": "sibi-math-k4-bangun-datar",
+   "prompt": "Dua segitiga siku-siku yang sama persis digabung pada sisi miringnya. Bangun yang dapat terbentuk adalah …",
+   "options": [
+    "lingkaran",
+    "segi lima",
+    "persegi panjang",
+    "segi enam"
+   ],
+   "answer": 2,
+   "explanation": "Dua segitiga siku-siku yang kongruen dapat disusun menjadi persegi panjang."
+  },
+  {
+   "key": "sibi-math-k4-piktogram-dan-diagram-batang#1",
+   "topic": "sibi-math-k4-piktogram-dan-diagram-batang",
+   "prompt": "Pada piktogram, 1 gambar mewakili 5 siswa. Jika ada 4 gambar, banyak siswa adalah …",
+   "value": "20",
+   "options": [
+    "20",
+    "9",
+    "5",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "4 × 5 = 20 siswa."
+  },
+  {
+   "key": "sibi-math-k4-piktogram-dan-diagram-batang#2",
+   "topic": "sibi-math-k4-piktogram-dan-diagram-batang",
+   "prompt": "Diagram batang: kelas A 30 siswa, kelas B 25 siswa, kelas C 35 siswa. Selisih kelas terbanyak dan tersedikit adalah …",
+   "value": "10",
+   "options": [
+    "35",
+    "10",
+    "5",
+    "60"
+   ],
+   "answer": 1,
+   "explanation": "35 − 25 = 10."
+  },
+  {
+   "key": "sibi-math-k5-bilangan-cacah-sampai-100-000#1",
+   "topic": "sibi-math-k5-bilangan-cacah-sampai-100-000",
+   "prompt": "Angka 8 pada bilangan 48.215 menempati nilai tempat …",
+   "options": [
+    "ratusan",
+    "puluhan",
+    "ribuan",
+    "puluh ribuan"
+   ],
+   "answer": 2,
+   "explanation": "48.215: 4 puluh ribuan, 8 ribuan, 2 ratusan, 1 puluhan, 5 satuan."
+  },
+  {
+   "key": "sibi-math-k5-bilangan-cacah-sampai-100-000#2",
+   "topic": "sibi-math-k5-bilangan-cacah-sampai-100-000",
+   "prompt": "125 × 24 = …",
+   "value": "3000",
+   "options": [
+    "2.900",
+    "2.500",
+    "3.600",
+    "3.000"
+   ],
+   "answer": 3,
+   "explanation": "125 × 24 = 125 × 8 × 3 = 1.000 × 3 = 3.000."
+  },
+  {
+   "key": "sibi-math-k5-kpk-dan-fpb#1",
+   "topic": "sibi-math-k5-kpk-dan-fpb",
+   "prompt": "KPK dari 6 dan 8 adalah …",
+   "value": "24",
+   "options": [
+    "48",
+    "14",
+    "2",
+    "24"
+   ],
+   "answer": 3,
+   "explanation": "Kelipatan 6: 6, 12, 18, 24. Kelipatan 8: 8, 16, 24. Yang sama dan terkecil adalah 24."
+  },
+  {
+   "key": "sibi-math-k5-kpk-dan-fpb#2",
+   "topic": "sibi-math-k5-kpk-dan-fpb",
+   "prompt": "FPB dari 18 dan 24 adalah …",
+   "value": "6",
+   "options": [
+    "72",
+    "12",
+    "3",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "Faktor 18: 1, 2, 3, 6, 9, 18. Faktor 24: 1, 2, 3, 4, 6, 8, 12, 24. Yang sama dan terbesar adalah 6."
+  },
+  {
+   "key": "sibi-math-k5-bilangan-pecahan#1",
+   "topic": "sibi-math-k5-bilangan-pecahan",
+   "prompt": "1/2 + 1/3 = …",
+   "value": "5/6",
+   "options": [
+    "5/6",
+    "1/6",
+    "2/5",
+    "2/6"
+   ],
+   "answer": 0,
+   "explanation": "Samakan penyebut: 3/6 + 2/6 = 5/6."
+  },
+  {
+   "key": "sibi-math-k5-bilangan-pecahan#2",
+   "topic": "sibi-math-k5-bilangan-pecahan",
+   "prompt": "3/4 − 1/8 = …",
+   "value": "5/8",
+   "options": [
+    "5/8",
+    "7/8",
+    "1/4",
+    "2/4"
+   ],
+   "answer": 0,
+   "explanation": "3/4 = 6/8, jadi 6/8 − 1/8 = 5/8."
+  },
+  {
+   "key": "sibi-math-k5-keliling-bangun-datar#1",
+   "topic": "sibi-math-k5-keliling-bangun-datar",
+   "prompt": "Keliling persegi dengan panjang sisi 9 cm adalah … cm.",
+   "value": "36",
+   "options": [
+    "27",
+    "18",
+    "81",
+    "36"
+   ],
+   "answer": 3,
+   "explanation": "Keliling persegi = 4 × sisi = 4 × 9 = 36 cm."
+  },
+  {
+   "key": "sibi-math-k5-keliling-bangun-datar#2",
+   "topic": "sibi-math-k5-keliling-bangun-datar",
+   "prompt": "Keliling segitiga dengan panjang sisi 5 cm, 7 cm, dan 8 cm adalah … cm.",
+   "value": "20",
+   "options": [
+    "280",
+    "13",
+    "15",
+    "20"
+   ],
+   "answer": 3,
+   "explanation": "Keliling = jumlah semua sisi = 5 + 7 + 8 = 20 cm."
+  },
+  {
+   "key": "sibi-math-k5-luas-daerah-bangun-datar#1",
+   "topic": "sibi-math-k5-luas-daerah-bangun-datar",
+   "prompt": "Luas persegi panjang dengan panjang 12 cm dan lebar 5 cm adalah … cm².",
+   "value": "60",
+   "options": [
+    "17",
+    "34",
+    "120",
+    "60"
+   ],
+   "answer": 3,
+   "explanation": "Luas = panjang × lebar = 12 × 5 = 60 cm²."
+  },
+  {
+   "key": "sibi-math-k5-luas-daerah-bangun-datar#2",
+   "topic": "sibi-math-k5-luas-daerah-bangun-datar",
+   "prompt": "Luas segitiga dengan alas 10 cm dan tinggi 6 cm adalah … cm².",
+   "value": "30",
+   "options": [
+    "32",
+    "30",
+    "60",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "Luas = 1/2 × alas × tinggi = 1/2 × 10 × 6 = 30 cm²."
+  },
+  {
+   "key": "sibi-math-k5-sudut#1",
+   "topic": "sibi-math-k5-sudut",
+   "prompt": "Sudut yang besarnya 90° disebut sudut …",
+   "options": [
+    "lancip",
+    "lurus",
+    "tumpul",
+    "siku-siku"
+   ],
+   "answer": 3,
+   "explanation": "Lancip kurang dari 90°, siku-siku tepat 90°, tumpul antara 90° dan 180°."
+  },
+  {
+   "key": "sibi-math-k5-sudut#2",
+   "topic": "sibi-math-k5-sudut",
+   "prompt": "Sudut yang besarnya 135° termasuk sudut …",
+   "options": [
+    "lancip",
+    "lurus",
+    "siku-siku",
+    "tumpul"
+   ],
+   "answer": 3,
+   "explanation": "135° lebih dari 90° dan kurang dari 180°, jadi tumpul."
+  },
+  {
+   "key": "sibi-math-k5-membandingkan-ciri-ciri-bangun-datar#1",
+   "topic": "sibi-math-k5-membandingkan-ciri-ciri-bangun-datar",
+   "prompt": "Segitiga yang ketiga sisinya sama panjang disebut segitiga …",
+   "options": [
+    "siku-siku",
+    "sembarang",
+    "sama sisi",
+    "sama kaki"
+   ],
+   "answer": 2,
+   "explanation": "Sama sisi: tiga sisi sama panjang. Sama kaki: hanya dua sisi sama panjang."
+  },
+  {
+   "key": "sibi-math-k5-membandingkan-ciri-ciri-bangun-datar#2",
+   "topic": "sibi-math-k5-membandingkan-ciri-ciri-bangun-datar",
+   "prompt": "Segi empat yang memiliki tepat sepasang sisi sejajar adalah …",
+   "options": [
+    "belah ketupat",
+    "trapesium",
+    "persegi panjang",
+    "jajargenjang"
+   ],
+   "answer": 1,
+   "explanation": "Jajargenjang, persegi panjang, dan belah ketupat punya dua pasang sisi sejajar."
+  },
+  {
+   "key": "sibi-math-k5-data#1",
+   "topic": "sibi-math-k5-data",
+   "prompt": "Pada piktogram, 1 gambar mewakili 10 buku. Untuk menunjukkan 60 buku diperlukan … gambar.",
+   "value": "6",
+   "options": [
+    "60",
+    "10",
+    "600",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "60 ÷ 10 = 6 gambar."
+  },
+  {
+   "key": "sibi-math-k5-data#2",
+   "topic": "sibi-math-k5-data",
+   "prompt": "Data nilai ulangan: 7, 8, 8, 9, 8, 6. Nilai yang paling sering muncul adalah …",
+   "value": "8",
+   "options": [
+    "8",
+    "9",
+    "6",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "Nilai 8 muncul tiga kali, lebih sering dari nilai lain."
+  },
+  {
+   "key": "sibi-bilangan-cacah#1",
+   "topic": "sibi-bilangan-cacah",
+   "prompt": "Bilangan 'dua ratus lima ribu empat puluh' ditulis …",
+   "value": "205040",
+   "options": [
+    "205.400",
+    "250.040",
+    "205.040",
+    "25.040"
+   ],
+   "answer": 2,
+   "explanation": "205 ribu ditambah 40 = 205.040."
+  },
+  {
+   "key": "sibi-bilangan-cacah#2",
+   "topic": "sibi-bilangan-cacah",
+   "prompt": "Urutan bilangan dari yang terkecil adalah …",
+   "options": [
+    "98.765; 120.450; 125.040",
+    "98.765; 125.040; 120.450",
+    "125.040; 120.450; 98.765",
+    "120.450; 98.765; 125.040"
+   ],
+   "answer": 0,
+   "explanation": "98.765 hanya lima angka sehingga paling kecil; 120.450 lebih kecil dari 125.040."
+  },
+  {
+   "key": "sibi-math-k6-pecahan-dan-desimal#1",
+   "topic": "sibi-math-k6-pecahan-dan-desimal",
+   "prompt": "2/3 × 3/4 = …",
+   "value": "1/2",
+   "options": [
+    "8/9",
+    "5/7",
+    "1/2",
+    "6/7"
+   ],
+   "answer": 2,
+   "explanation": "Pembilang kali pembilang, penyebut kali penyebut: 6/12 = 1/2."
+  },
+  {
+   "key": "sibi-math-k6-pecahan-dan-desimal#2",
+   "topic": "sibi-math-k6-pecahan-dan-desimal",
+   "prompt": "0,6 ÷ 0,2 = …",
+   "value": "3",
+   "options": [
+    "0,3",
+    "30",
+    "0,12",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "0,6 ÷ 0,2 sama dengan 6 ÷ 2 = 3."
+  },
+  {
+   "key": "sibi-math-k6-rasio#1",
+   "topic": "sibi-math-k6-rasio",
+   "prompt": "Rasio 12 : 18 dalam bentuk paling sederhana adalah …",
+   "options": [
+    "3 : 2",
+    "6 : 9",
+    "4 : 6",
+    "2 : 3"
+   ],
+   "answer": 3,
+   "explanation": "Bagi kedua bilangan dengan FPB-nya (6): 2 : 3."
+  },
+  {
+   "key": "sibi-math-k6-rasio#2",
+   "topic": "sibi-math-k6-rasio",
+   "prompt": "Rasio kelereng Adi dan Budi adalah 3 : 5. Jika kelereng Adi 12 butir, kelereng Budi … butir.",
+   "value": "20",
+   "options": [
+    "36",
+    "15",
+    "20",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "3 bagian = 12, jadi 1 bagian = 4. Budi 5 bagian = 20."
+  },
+  {
+   "key": "sibi-math-k6-kubus-dan-balok#1",
+   "topic": "sibi-math-k6-kubus-dan-balok",
+   "prompt": "Banyak rusuk pada kubus adalah …",
+   "value": "12",
+   "options": [
+    "12",
+    "8",
+    "6",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "Kubus punya 6 sisi, 8 titik sudut, dan 12 rusuk."
+  },
+  {
+   "key": "sibi-math-k6-kubus-dan-balok#2",
+   "topic": "sibi-math-k6-kubus-dan-balok",
+   "prompt": "Jaring-jaring kubus tersusun dari … persegi yang sama besar.",
+   "value": "6",
+   "options": [
+    "12",
+    "6",
+    "8",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "Kubus punya 6 sisi, jadi jaring-jaringnya terdiri atas 6 persegi."
+  },
+  {
+   "key": "sibi-math-k6-peluang#1",
+   "topic": "sibi-math-k6-peluang",
+   "prompt": "Sebuah dadu bermata 1 sampai 6 dilempar. Kejadian 'muncul mata dadu 7' adalah kejadian yang …",
+   "options": [
+    "sangat mungkin terjadi",
+    "mungkin terjadi",
+    "pasti",
+    "mustahil"
+   ],
+   "answer": 3,
+   "explanation": "Dadu tidak punya mata 7, jadi kejadian itu mustahil."
+  },
+  {
+   "key": "sibi-math-k6-peluang#2",
+   "topic": "sibi-math-k6-peluang",
+   "prompt": "Kantong berisi 8 bola merah dan 2 bola biru. Satu bola diambil tanpa melihat. Warna yang lebih mungkin terambil adalah …",
+   "options": [
+    "keduanya sama mungkin",
+    "tidak dapat ditentukan",
+    "biru",
+    "merah"
+   ],
+   "answer": 3,
+   "explanation": "Bola merah jauh lebih banyak, jadi lebih mungkin terambil."
+  },
+  {
+   "key": "sibi-math-k7-bilangan-bulat#1",
+   "topic": "sibi-math-k7-bilangan-bulat",
+   "prompt": "−8 + 5 − (−4) = …",
+   "value": "1",
+   "options": [
+    "1",
+    "−7",
+    "9",
+    "−17"
+   ],
+   "answer": 0,
+   "explanation": "Mengurangi −4 sama dengan menambah 4: −8 + 5 + 4 = 1."
+  },
+  {
+   "key": "sibi-math-k7-bilangan-bulat#2",
+   "topic": "sibi-math-k7-bilangan-bulat",
+   "prompt": "(−6) × 7 ÷ (−3) = …",
+   "value": "14",
+   "options": [
+    "126",
+    "14",
+    "−126",
+    "−14"
+   ],
+   "answer": 1,
+   "explanation": "(−6) × 7 = −42, lalu −42 ÷ (−3) = 14."
+  },
+  {
+   "key": "sibi-math-k7-bilangan-rasional#1",
+   "topic": "sibi-math-k7-bilangan-rasional",
+   "prompt": "Urutan dari yang terkecil untuk −1/2; 0,25; dan −3/4 adalah …",
+   "options": [
+    "0,25; −1/2; −3/4",
+    "−1/2; −3/4; 0,25",
+    "−3/4; −1/2; 0,25",
+    "−3/4; 0,25; −1/2"
+   ],
+   "answer": 2,
+   "explanation": "−0,75 < −0,5 < 0,25."
+  },
+  {
+   "key": "sibi-math-k7-bilangan-rasional#2",
+   "topic": "sibi-math-k7-bilangan-rasional",
+   "prompt": "1,5 + 3/4 = …",
+   "value": "9/4",
+   "options": [
+    "4,5",
+    "2,25",
+    "2,5",
+    "1,95"
+   ],
+   "answer": 1,
+   "explanation": "3/4 = 0,75, jadi 1,5 + 0,75 = 2,25."
+  },
+  {
+   "key": "sibi-math-k7-rasio#1",
+   "topic": "sibi-math-k7-rasio",
+   "prompt": "Pada peta berskala 1 : 200.000, jarak 4 cm mewakili jarak sebenarnya … km.",
+   "value": "8",
+   "options": [
+    "8",
+    "800",
+    "80",
+    "0,8"
+   ],
+   "answer": 0,
+   "explanation": "4 × 200.000 = 800.000 cm = 8 km."
+  },
+  {
+   "key": "sibi-math-k7-rasio#2",
+   "topic": "sibi-math-k7-rasio",
+   "prompt": "Sebuah mobil menempuh 150 km dalam 2,5 jam. Kelajuan rata-ratanya … km/jam.",
+   "value": "60",
+   "options": [
+    "75",
+    "50",
+    "60",
+    "375"
+   ],
+   "answer": 2,
+   "explanation": "Kelajuan = jarak ÷ waktu = 150 ÷ 2,5 = 60 km/jam."
+  },
+  {
+   "key": "sibi-math-k7-bentuk-aljabar#1",
+   "topic": "sibi-math-k7-bentuk-aljabar",
+   "prompt": "Bentuk sederhana dari 3x + 5 − x + 2 adalah …",
+   "options": [
+    "2x + 3",
+    "4x + 7",
+    "2x + 7",
+    "3x + 7"
+   ],
+   "answer": 2,
+   "explanation": "Gabungkan suku sejenis: (3x − x) + (5 + 2) = 2x + 7."
+  },
+  {
+   "key": "sibi-math-k7-bentuk-aljabar#2",
+   "topic": "sibi-math-k7-bentuk-aljabar",
+   "prompt": "Hasil dari 2(3a − 4) adalah …",
+   "options": [
+    "6a − 4",
+    "6a − 8",
+    "6a + 8",
+    "5a − 8"
+   ],
+   "answer": 1,
+   "explanation": "Sifat distributif: 2 × 3a − 2 × 4 = 6a − 8."
+  },
+  {
+   "key": "sibi-math-k7-kesebangunan#1",
+   "topic": "sibi-math-k7-kesebangunan",
+   "prompt": "Dua segitiga sebangun. Sisi segitiga pertama 3 cm, 4 cm, dan 5 cm. Jika sisi terpendek segitiga kedua 6 cm, sisi terpanjangnya … cm.",
+   "value": "10",
+   "options": [
+    "15",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 3,
+   "explanation": "Perbandingannya 6 : 3 = 2, jadi sisi terpanjang = 5 × 2 = 10 cm."
+  },
+  {
+   "key": "sibi-math-k7-kesebangunan#2",
+   "topic": "sibi-math-k7-kesebangunan",
+   "prompt": "Dua sudut saling berpelurus. Jika salah satunya 65°, besar sudut yang lain adalah …",
+   "value": "115",
+   "options": [
+    "295°",
+    "25°",
+    "65°",
+    "115°"
+   ],
+   "answer": 3,
+   "explanation": "Sudut berpelurus berjumlah 180°: 180° − 65° = 115°."
+  },
+  {
+   "key": "sibi-math-k7-data-dan-diagram#1",
+   "topic": "sibi-math-k7-data-dan-diagram",
+   "prompt": "Data tinggi badan siswa yang diperoleh dengan mengukur termasuk data …",
+   "options": [
+    "nominal",
+    "ordinal",
+    "kategorik (kualitatif)",
+    "numerik (kuantitatif)"
+   ],
+   "answer": 3,
+   "explanation": "Hasil pengukuran berupa bilangan, jadi termasuk data numerik."
+  },
+  {
+   "key": "sibi-math-k7-data-dan-diagram#2",
+   "topic": "sibi-math-k7-data-dan-diagram",
+   "prompt": "Pada diagram lingkaran, sektor 'sepak bola' bersudut pusat 90°. Jika seluruh siswa ada 40 orang, yang memilih sepak bola … orang.",
+   "value": "10",
+   "options": [
+    "9",
+    "10",
+    "20",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "90°/360° = 1/4, dan 1/4 × 40 = 10."
+  },
+  {
+   "key": "sibi-math-k8-bilangan-berpangkat#1",
+   "topic": "sibi-math-k8-bilangan-berpangkat",
+   "prompt": "2³ × 2⁴ = …",
+   "options": [
+    "2⁷",
+    "4¹²",
+    "4⁷",
+    "2¹²"
+   ],
+   "answer": 0,
+   "explanation": "Basis sama, pangkat dijumlahkan: 2³⁺⁴ = 2⁷."
+  },
+  {
+   "key": "sibi-math-k8-bilangan-berpangkat#2",
+   "topic": "sibi-math-k8-bilangan-berpangkat",
+   "prompt": "Bentuk baku dari 0,00056 adalah …",
+   "options": [
+    "5,6 × 10⁻³",
+    "56 × 10⁻⁴",
+    "5,6 × 10⁻⁴",
+    "5,6 × 10⁴"
+   ],
+   "answer": 2,
+   "explanation": "Koma digeser 4 tempat ke kanan: 5,6 × 10⁻⁴."
+  },
+  {
+   "key": "sibi-math-k8-teorema-pythagoras#1",
+   "topic": "sibi-math-k8-teorema-pythagoras",
+   "prompt": "Segitiga siku-siku memiliki sisi siku-siku 6 cm dan 8 cm. Panjang sisi miringnya … cm.",
+   "value": "10",
+   "options": [
+    "48",
+    "14",
+    "10",
+    "100"
+   ],
+   "answer": 2,
+   "explanation": "c² = 6² + 8² = 100, jadi c = 10 cm."
+  },
+  {
+   "key": "sibi-math-k8-teorema-pythagoras#2",
+   "topic": "sibi-math-k8-teorema-pythagoras",
+   "prompt": "Kelompok bilangan yang merupakan tripel Pythagoras adalah …",
+   "options": [
+    "5, 12, 13",
+    "6, 7, 8",
+    "4, 5, 6",
+    "2, 3, 4"
+   ],
+   "answer": 0,
+   "explanation": "5² + 12² = 25 + 144 = 169 = 13²."
+  },
+  {
+   "key": "sibi-math-k8-persamaan-linier-dan-pertidaksamaan-linier-satu-variabel#1",
+   "topic": "sibi-math-k8-persamaan-linier-dan-pertidaksamaan-linier-satu-variabel",
+   "prompt": "Penyelesaian 3x − 7 = 11 adalah x = …",
+   "value": "6",
+   "options": [
+    "6",
+    "54",
+    "4/3",
+    "18"
+   ],
+   "answer": 0,
+   "explanation": "3x = 18, jadi x = 6."
+  },
+  {
+   "key": "sibi-math-k8-persamaan-linier-dan-pertidaksamaan-linier-satu-variabel#2",
+   "topic": "sibi-math-k8-persamaan-linier-dan-pertidaksamaan-linier-satu-variabel",
+   "prompt": "Penyelesaian pertidaksamaan 2x + 3 > 9 adalah …",
+   "options": [
+    "x > 3",
+    "x < 3",
+    "x > 6",
+    "x > 12"
+   ],
+   "answer": 0,
+   "explanation": "2x > 6, jadi x > 3."
+  },
+  {
+   "key": "sibi-math-k8-relasi-dan-fungsi#1",
+   "topic": "sibi-math-k8-relasi-dan-fungsi",
+   "prompt": "Diketahui f(x) = 2x − 5. Nilai f(4) adalah …",
+   "value": "3",
+   "options": [
+    "−3",
+    "8",
+    "13",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "f(4) = 2 × 4 − 5 = 3."
+  },
+  {
+   "key": "sibi-math-k8-relasi-dan-fungsi#2",
+   "topic": "sibi-math-k8-relasi-dan-fungsi",
+   "prompt": "Relasi dari himpunan A ke himpunan B disebut fungsi jika …",
+   "options": [
+    "ada anggota A yang tidak mempunyai pasangan",
+    "setiap anggota A boleh mempunyai lebih dari satu pasangan",
+    "setiap anggota B dipasangkan dengan tepat satu anggota A",
+    "setiap anggota A dipasangkan dengan tepat satu anggota B"
+   ],
+   "answer": 3,
+   "explanation": "Fungsi memasangkan setiap anggota daerah asal dengan tepat satu anggota daerah kawan."
+  },
+  {
+   "key": "sibi-math-k8-persamaan-garis-lurus#1",
+   "topic": "sibi-math-k8-persamaan-garis-lurus",
+   "prompt": "Gradien garis yang melalui titik (1, 2) dan (3, 8) adalah …",
+   "value": "3",
+   "options": [
+    "6",
+    "3",
+    "1/3",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "m = (8 − 2)/(3 − 1) = 6/2 = 3."
+  },
+  {
+   "key": "sibi-math-k8-persamaan-garis-lurus#2",
+   "topic": "sibi-math-k8-persamaan-garis-lurus",
+   "prompt": "Gradien garis y = −2x + 5 adalah …",
+   "value": "-2",
+   "options": [
+    "2",
+    "5",
+    "−2",
+    "−5"
+   ],
+   "answer": 2,
+   "explanation": "Pada bentuk y = mx + c, gradiennya m = −2."
+  },
+  {
+   "key": "sibi-math-k8-statistika#1",
+   "topic": "sibi-math-k8-statistika",
+   "prompt": "Rata-rata (mean) dari data 6, 8, 7, 9, 10 adalah …",
+   "value": "8",
+   "options": [
+    "8",
+    "40",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "Jumlah data 40 dibagi banyak data 5 = 8."
+  },
+  {
+   "key": "sibi-math-k8-statistika#2",
+   "topic": "sibi-math-k8-statistika",
+   "prompt": "Median dari data 3, 9, 5, 7, 4 adalah …",
+   "value": "5",
+   "options": [
+    "7",
+    "5,6",
+    "5",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "Urutkan: 3, 4, 5, 7, 9. Nilai tengahnya 5."
+  },
+  {
+   "key": "sibi-math-k9-sistem-persamaan-linear-dua-variabel#1",
+   "topic": "sibi-math-k9-sistem-persamaan-linear-dua-variabel",
+   "prompt": "Penyelesaian sistem persamaan x + y = 7 dan x − y = 3 adalah …",
+   "options": [
+    "x = 4, y = 3",
+    "x = 2, y = 5",
+    "x = 10, y = 4",
+    "x = 5, y = 2"
+   ],
+   "answer": 3,
+   "explanation": "Jumlahkan kedua persamaan: 2x = 10, x = 5, lalu y = 2."
+  },
+  {
+   "key": "sibi-math-k9-sistem-persamaan-linear-dua-variabel#2",
+   "topic": "sibi-math-k9-sistem-persamaan-linear-dua-variabel",
+   "prompt": "Harga 2 buku dan 1 pensil Rp11.000, sedangkan harga 1 buku dan 1 pensil Rp7.000. Harga 1 buku adalah …",
+   "value": "4000",
+   "options": [
+    "Rp4.000",
+    "Rp7.000",
+    "Rp5.000",
+    "Rp3.000"
+   ],
+   "answer": 0,
+   "explanation": "Kurangkan kedua persamaan: 1 buku = 11.000 − 7.000 = Rp4.000."
+  },
+  {
+   "key": "sibi-math-k9-bangun-ruang#1",
+   "topic": "sibi-math-k9-bangun-ruang",
+   "prompt": "Volume tabung berjari-jari 7 cm dan tinggi 10 cm (π = 22/7) adalah … cm³.",
+   "value": "1540",
+   "options": [
+    "1.540",
+    "440",
+    "3.080",
+    "220"
+   ],
+   "answer": 0,
+   "explanation": "V = πr²t = 22/7 × 49 × 10 = 1.540 cm³."
+  },
+  {
+   "key": "sibi-math-k9-bangun-ruang#2",
+   "topic": "sibi-math-k9-bangun-ruang",
+   "prompt": "Luas permukaan kubus dengan panjang rusuk 5 cm adalah … cm².",
+   "value": "150",
+   "options": [
+    "125",
+    "100",
+    "150",
+    "25"
+   ],
+   "answer": 2,
+   "explanation": "Luas permukaan = 6 × s² = 6 × 25 = 150 cm²."
+  },
+  {
+   "key": "sibi-math-k9-transformasi-geometri#1",
+   "topic": "sibi-math-k9-transformasi-geometri",
+   "prompt": "Bayangan titik A(3, −2) oleh translasi (−4, 5) adalah …",
+   "options": [
+    "(−12, −10)",
+    "(−1, 3)",
+    "(−1, −7)",
+    "(7, −7)"
+   ],
+   "answer": 1,
+   "explanation": "Tambahkan komponen translasi: (3 − 4, −2 + 5) = (−1, 3)."
+  },
+  {
+   "key": "sibi-math-k9-transformasi-geometri#2",
+   "topic": "sibi-math-k9-transformasi-geometri",
+   "prompt": "Bayangan titik P(2, 5) oleh rotasi 180° dengan pusat O(0, 0) adalah …",
+   "options": [
+    "(−5, 2)",
+    "(5, −2)",
+    "(2, −5)",
+    "(−2, −5)"
+   ],
+   "answer": 3,
+   "explanation": "Rotasi 180° terhadap titik asal memetakan (x, y) ke (−x, −y)."
+  },
+  {
+   "key": "sibi-math-k9-peluang-dan-pemilihan-sampel#1",
+   "topic": "sibi-math-k9-peluang-dan-pemilihan-sampel",
+   "prompt": "Sebuah dadu dilempar sekali. Peluang muncul mata dadu bilangan prima adalah …",
+   "value": "1/2",
+   "options": [
+    "1/2",
+    "2/3",
+    "1/3",
+    "1/6"
+   ],
+   "answer": 0,
+   "explanation": "Mata dadu prima: 2, 3, 5 (3 dari 6), jadi peluangnya 3/6 = 1/2."
+  },
+  {
+   "key": "sibi-math-k9-peluang-dan-pemilihan-sampel#2",
+   "topic": "sibi-math-k9-peluang-dan-pemilihan-sampel",
+   "prompt": "Peluang seorang pemain memasukkan bola adalah 0,7. Dari 50 tembakan, frekuensi harapan bola masuk adalah …",
+   "value": "35",
+   "options": [
+    "35",
+    "43",
+    "15",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "Frekuensi harapan = peluang × banyak percobaan = 0,7 × 50 = 35."
+  },
+  {
+   "key": "sibi-math-k10-eksponen#1",
+   "topic": "sibi-math-k10-eksponen",
+   "prompt": "Bentuk sederhana dari (a³b²)² ÷ (a⁴b) adalah …",
+   "options": [
+    "a²b",
+    "a¹⁰b⁵",
+    "ab³",
+    "a²b³"
+   ],
+   "answer": 3,
+   "explanation": "(a³b²)² = a⁶b⁴, lalu a⁶b⁴ ÷ a⁴b = a²b³."
+  },
+  {
+   "key": "sibi-math-k10-eksponen#2",
+   "topic": "sibi-math-k10-eksponen",
+   "prompt": "Nilai x yang memenuhi 2ˣ⁺¹ = 16 adalah …",
+   "value": "3",
+   "options": [
+    "15",
+    "3",
+    "7",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "16 = 2⁴, jadi x + 1 = 4 dan x = 3."
+  },
+  {
+   "key": "sibi-math-k10-barisan-dan-deret#1",
+   "topic": "sibi-math-k10-barisan-dan-deret",
+   "prompt": "Suku ke-10 barisan aritmetika 3, 7, 11, … adalah …",
+   "value": "39",
+   "options": [
+    "43",
+    "40",
+    "37",
+    "39"
+   ],
+   "answer": 3,
+   "explanation": "Uₙ = a + (n − 1)b = 3 + 9 × 4 = 39."
+  },
+  {
+   "key": "sibi-math-k10-barisan-dan-deret#2",
+   "topic": "sibi-math-k10-barisan-dan-deret",
+   "prompt": "Jumlah 5 suku pertama deret geometri 2 + 6 + 18 + … adalah …",
+   "value": "242",
+   "options": [
+    "242",
+    "728",
+    "80",
+    "162"
+   ],
+   "answer": 0,
+   "explanation": "2 + 6 + 18 + 54 + 162 = 242."
+  },
+  {
+   "key": "sibi-math-k10-perbandingan-trigonometri#1",
+   "topic": "sibi-math-k10-perbandingan-trigonometri",
+   "prompt": "Pada segitiga siku-siku dengan panjang sisi 3, 4, dan 5, nilai sinus sudut yang berhadapan dengan sisi 3 adalah …",
+   "value": "3/5",
+   "options": [
+    "4/5",
+    "5/3",
+    "3/4",
+    "3/5"
+   ],
+   "answer": 3,
+   "explanation": "sin = sisi depan ÷ sisi miring = 3/5."
+  },
+  {
+   "key": "sibi-math-k10-perbandingan-trigonometri#2",
+   "topic": "sibi-math-k10-perbandingan-trigonometri",
+   "prompt": "Seseorang berdiri 20 m dari kaki menara dan melihat puncaknya dengan sudut elevasi 45°. Tinggi menara dihitung dari mata pengamat adalah … m.",
+   "value": "20",
+   "options": [
+    "10√2",
+    "20",
+    "20√3",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "tan 45° = 1, jadi tinggi = 20 × 1 = 20 m."
+  },
+  {
+   "key": "sibi-math-k10-sistem-persamaan-dan-pertidaksamaan-linear#1",
+   "topic": "sibi-math-k10-sistem-persamaan-dan-pertidaksamaan-linear",
+   "prompt": "Diketahui x + y + z = 6, x − y = 1, dan z = 3. Nilai x adalah …",
+   "value": "2",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "x + y = 3 dan x − y = 1. Jumlahkan: 2x = 4, jadi x = 2."
+  },
+  {
+   "key": "sibi-math-k10-sistem-persamaan-dan-pertidaksamaan-linear#2",
+   "topic": "sibi-math-k10-sistem-persamaan-dan-pertidaksamaan-linear",
+   "prompt": "Daerah penyelesaian x + y ≤ 4, x ≥ 0, y ≥ 0 memuat titik …",
+   "options": [
+    "(2, 3)",
+    "(3, 2)",
+    "(1, 2)",
+    "(−1, 2)"
+   ],
+   "answer": 2,
+   "explanation": "(1, 2): 1 + 2 = 3 ≤ 4 dan keduanya tidak negatif. Titik lain melanggar salah satu syarat."
+  },
+  {
+   "key": "sibi-math-k10-persamaan-dan-fungsi-kuadrat#1",
+   "topic": "sibi-math-k10-persamaan-dan-fungsi-kuadrat",
+   "prompt": "Akar-akar persamaan x² − 5x + 6 = 0 adalah …",
+   "options": [
+    "−2 dan −3",
+    "2 dan 3",
+    "1 dan 6",
+    "−1 dan 6"
+   ],
+   "answer": 1,
+   "explanation": "(x − 2)(x − 3) = 0, jadi x = 2 atau x = 3."
+  },
+  {
+   "key": "sibi-math-k10-persamaan-dan-fungsi-kuadrat#2",
+   "topic": "sibi-math-k10-persamaan-dan-fungsi-kuadrat",
+   "prompt": "Titik puncak grafik f(x) = x² − 4x + 1 adalah …",
+   "options": [
+    "(2, 1)",
+    "(−2, 13)",
+    "(2, −3)",
+    "(4, 1)"
+   ],
+   "answer": 2,
+   "explanation": "x = −b/2a = 2 dan f(2) = 4 − 8 + 1 = −3."
+  },
+  {
+   "key": "sibi-math-k10-representasi-dan-interpretasi-data#1",
+   "topic": "sibi-math-k10-representasi-dan-interpretasi-data",
+   "prompt": "Jangkauan dari data 12, 15, 9, 20, 17 adalah …",
+   "value": "11",
+   "options": [
+    "9",
+    "14,6",
+    "20",
+    "11"
+   ],
+   "answer": 3,
+   "explanation": "Jangkauan = data terbesar − data terkecil = 20 − 9 = 11."
+  },
+  {
+   "key": "sibi-math-k10-representasi-dan-interpretasi-data#2",
+   "topic": "sibi-math-k10-representasi-dan-interpretasi-data",
+   "prompt": "Diagram yang paling sesuai untuk melihat sebaran data dan pencilan melalui kuartil adalah …",
+   "options": [
+    "diagram kotak garis (box plot)",
+    "diagram lingkaran",
+    "diagram batang",
+    "piktogram"
+   ],
+   "answer": 0,
+   "explanation": "Box plot menampilkan nilai minimum, kuartil, median, maksimum, dan pencilan."
+  },
+  {
+   "key": "sibi-math-k10-peluang#1",
+   "topic": "sibi-math-k10-peluang",
+   "prompt": "Dua dadu dilempar bersamaan. Peluang jumlah kedua mata dadu sama dengan 7 adalah …",
+   "value": "1/6",
+   "options": [
+    "7/36",
+    "1/36",
+    "1/6",
+    "1/12"
+   ],
+   "answer": 2,
+   "explanation": "Ada 6 pasangan berjumlah 7 dari 36 kemungkinan: 6/36 = 1/6."
+  },
+  {
+   "key": "sibi-math-k10-peluang#2",
+   "topic": "sibi-math-k10-peluang",
+   "prompt": "Peluang hujan hari ini 0,3 dan peluang listrik padam 0,2. Jika keduanya saling bebas, peluang keduanya terjadi adalah …",
+   "value": "3/50",
+   "options": [
+    "0,1",
+    "0,5",
+    "0,06",
+    "0,6"
+   ],
+   "answer": 2,
+   "explanation": "Kejadian saling bebas: 0,3 × 0,2 = 0,06."
+  },
+  {
+   "key": "sibi-math-k11-matriks#1",
+   "topic": "sibi-math-k11-matriks",
+   "prompt": "Determinan matriks A = [[1, 2], [3, 4]] adalah …",
+   "value": "-2",
+   "options": [
+    "−10",
+    "10",
+    "−2",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "det A = ad − bc = 1 × 4 − 2 × 3 = −2."
+  },
+  {
+   "key": "sibi-math-k11-matriks#2",
+   "topic": "sibi-math-k11-matriks",
+   "prompt": "Hasil perkalian matriks [[1, 2], [0, 1]] × [[3], [4]] adalah …",
+   "options": [
+    "[[7], [4]]",
+    "[[11], [4]]",
+    "[[3], [8]]",
+    "[[11], [3]]"
+   ],
+   "answer": 1,
+   "explanation": "Baris 1: 1 × 3 + 2 × 4 = 11. Baris 2: 0 × 3 + 1 × 4 = 4."
+  },
+  {
+   "key": "sibi-komposisi-fungsi-dan-fungsi-invers#1",
+   "topic": "sibi-komposisi-fungsi-dan-fungsi-invers",
+   "prompt": "Jika f(x) = 2x + 1 dan g(x) = x², maka (f ∘ g)(3) = …",
+   "value": "19",
+   "options": [
+    "37",
+    "49",
+    "13",
+    "19"
+   ],
+   "answer": 3,
+   "explanation": "(f ∘ g)(3) = f(g(3)) = f(9) = 19."
+  },
+  {
+   "key": "sibi-komposisi-fungsi-dan-fungsi-invers#2",
+   "topic": "sibi-komposisi-fungsi-dan-fungsi-invers",
+   "prompt": "Invers dari f(x) = 3x − 6 adalah f⁻¹(x) = …",
+   "options": [
+    "3x + 6",
+    "(x + 6)/3",
+    "x/3 + 6",
+    "(x − 6)/3"
+   ],
+   "answer": 1,
+   "explanation": "y = 3x − 6 → x = (y + 6)/3."
+  },
+  {
+   "key": "sibi-math-k11-polinomial#1",
+   "topic": "sibi-math-k11-polinomial",
+   "prompt": "Sisa pembagian x³ − 2x² + 3x − 4 oleh (x − 2) adalah …",
+   "value": "2",
+   "options": [
+    "2",
+    "−2",
+    "−4",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "Teorema sisa: f(2) = 8 − 8 + 6 − 4 = 2."
+  },
+  {
+   "key": "sibi-math-k11-polinomial#2",
+   "topic": "sibi-math-k11-polinomial",
+   "prompt": "Jika (x − 1) adalah faktor dari x³ + ax − 3, nilai a adalah …",
+   "value": "2",
+   "options": [
+    "3",
+    "−2",
+    "4",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "f(1) = 0 → 1 + a − 3 = 0, jadi a = 2."
+  },
+  {
+   "key": "sibi-lingkaran-dan-busur-lingkaran#1",
+   "topic": "sibi-lingkaran-dan-busur-lingkaran",
+   "prompt": "Sudut keliling yang menghadap suatu busur besarnya 35°. Sudut pusat yang menghadap busur yang sama besarnya …",
+   "value": "70",
+   "options": [
+    "17,5°",
+    "145°",
+    "70°",
+    "35°"
+   ],
+   "answer": 2,
+   "explanation": "Sudut pusat = 2 × sudut keliling = 70°."
+  },
+  {
+   "key": "sibi-lingkaran-dan-busur-lingkaran#2",
+   "topic": "sibi-lingkaran-dan-busur-lingkaran",
+   "prompt": "Panjang busur lingkaran berjari-jari 14 cm dengan sudut pusat 90° (π = 22/7) adalah … cm.",
+   "value": "22",
+   "options": [
+    "88",
+    "44",
+    "154",
+    "22"
+   ],
+   "answer": 3,
+   "explanation": "Busur = 90/360 × 2πr = 1/4 × 88 = 22 cm."
+  },
+  {
+   "key": "sibi-math-k11-statistika#1",
+   "topic": "sibi-math-k11-statistika",
+   "prompt": "Koefisien korelasi r = −0,92 menunjukkan hubungan linear yang …",
+   "options": [
+    "lemah dan negatif",
+    "tidak ada sama sekali",
+    "kuat dan negatif",
+    "kuat dan positif"
+   ],
+   "answer": 2,
+   "explanation": "Nilai |r| mendekati 1 berarti kuat; tanda negatif berarti arahnya berlawanan."
+  },
+  {
+   "key": "sibi-math-k11-statistika#2",
+   "topic": "sibi-math-k11-statistika",
+   "prompt": "Persamaan regresi linear y = 2x + 5. Prediksi nilai y untuk x = 10 adalah …",
+   "value": "25",
+   "options": [
+    "20",
+    "25",
+    "52",
+    "17"
+   ],
+   "answer": 1,
+   "explanation": "y = 2 × 10 + 5 = 25."
+  },
+  {
+   "key": "sibi-math-k11-fungsi-trigonometri#1",
+   "topic": "sibi-math-k11-fungsi-trigonometri",
+   "prompt": "Nilai maksimum fungsi y = 3 sin x + 1 adalah …",
+   "value": "4",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "Nilai maksimum sin x adalah 1, jadi y maksimum = 3 × 1 + 1 = 4."
+  },
+  {
+   "key": "sibi-math-k11-fungsi-trigonometri#2",
+   "topic": "sibi-math-k11-fungsi-trigonometri",
+   "prompt": "Pada segitiga ABC diketahui a = 10, ∠A = 30°, dan ∠B = 90°. Dengan aturan sinus, panjang sisi b adalah …",
+   "value": "20",
+   "options": [
+    "20",
+    "5",
+    "10",
+    "10√3"
+   ],
+   "answer": 0,
+   "explanation": "a/sin A = b/sin B → 10/0,5 = b/1, jadi b = 20."
+  },
+  {
+   "key": "sibi-math-k11-vektor#1",
+   "topic": "sibi-math-k11-vektor",
+   "prompt": "Jika u = (2, −1) dan v = (3, 4), maka u · v = …",
+   "value": "2",
+   "options": [
+    "10",
+    "5",
+    "−2",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "u · v = 2 × 3 + (−1) × 4 = 6 − 4 = 2."
+  },
+  {
+   "key": "sibi-math-k11-vektor#2",
+   "topic": "sibi-math-k11-vektor",
+   "prompt": "Panjang vektor a = (6, 8) adalah …",
+   "value": "10",
+   "options": [
+    "100",
+    "48",
+    "14",
+    "10"
+   ],
+   "answer": 3,
+   "explanation": "|a| = √(6² + 8²) = √100 = 10."
+  },
+  {
+   "key": "sibi-math-k11-transformasi-geometri#1",
+   "topic": "sibi-math-k11-transformasi-geometri",
+   "prompt": "Matriks yang bersesuaian dengan pencerminan terhadap sumbu-x adalah …",
+   "options": [
+    "[[1, 0], [0, −1]]",
+    "[[0, 1], [1, 0]]",
+    "[[−1, 0], [0, 1]]",
+    "[[−1, 0], [0, −1]]"
+   ],
+   "answer": 0,
+   "explanation": "Pencerminan terhadap sumbu-x memetakan (x, y) ke (x, −y)."
+  },
+  {
+   "key": "sibi-math-k11-transformasi-geometri#2",
+   "topic": "sibi-math-k11-transformasi-geometri",
+   "prompt": "Bayangan titik (2, 3) oleh transformasi dengan matriks [[0, −1], [1, 0]] adalah …",
+   "options": [
+    "(−3, 2)",
+    "(3, −2)",
+    "(−2, −3)",
+    "(2, −3)"
+   ],
+   "answer": 0,
+   "explanation": "x′ = 0 × 2 − 1 × 3 = −3 dan y′ = 1 × 2 + 0 × 3 = 2."
+  },
+  {
+   "key": "sibi-math-k11-fungsi-dan-pemodelannya#1",
+   "topic": "sibi-math-k11-fungsi-dan-pemodelannya",
+   "prompt": "Nilai ²log 32 adalah …",
+   "value": "5",
+   "options": [
+    "16",
+    "6",
+    "4",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "2⁵ = 32, jadi ²log 32 = 5."
+  },
+  {
+   "key": "sibi-math-k11-fungsi-dan-pemodelannya#2",
+   "topic": "sibi-math-k11-fungsi-dan-pemodelannya",
+   "prompt": "Jika ³log x = 4, maka x = …",
+   "value": "81",
+   "options": [
+    "64",
+    "81",
+    "12",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "x = 3⁴ = 81."
+  },
+  {
+   "key": "sibi-math-k12-lingkaran-elips-dan-garis-singgung-lingkaran#1",
+   "topic": "sibi-math-k12-lingkaran-elips-dan-garis-singgung-lingkaran",
+   "prompt": "Pusat dan jari-jari lingkaran (x − 2)² + (y + 3)² = 25 adalah …",
+   "options": [
+    "pusat (−2, 3), jari-jari 5",
+    "pusat (2, −3), jari-jari 25",
+    "pusat (2, −3), jari-jari 5",
+    "pusat (−2, 3), jari-jari 25"
+   ],
+   "answer": 2,
+   "explanation": "Bentuk (x − a)² + (y − b)² = r²: pusat (2, −3) dan r = √25 = 5."
+  },
+  {
+   "key": "sibi-math-k12-lingkaran-elips-dan-garis-singgung-lingkaran#2",
+   "topic": "sibi-math-k12-lingkaran-elips-dan-garis-singgung-lingkaran",
+   "prompt": "Persamaan garis singgung lingkaran x² + y² = 25 di titik (3, 4) adalah …",
+   "options": [
+    "4x + 3y = 25",
+    "3x − 4y = 25",
+    "3x + 4y = 25",
+    "3x + 4y = 5"
+   ],
+   "answer": 2,
+   "explanation": "Garis singgung di (x₁, y₁): x₁x + y₁y = r², yaitu 3x + 4y = 25."
+  },
+  {
+   "key": "sibi-barisan-dan-deret#1",
+   "topic": "sibi-barisan-dan-deret",
+   "prompt": "Suku ke-6 barisan geometri 3, 6, 12, … adalah …",
+   "value": "96",
+   "options": [
+    "48",
+    "18",
+    "96",
+    "192"
+   ],
+   "answer": 2,
+   "explanation": "Uₙ = a × rⁿ⁻¹ = 3 × 2⁵ = 96."
+  },
+  {
+   "key": "sibi-barisan-dan-deret#2",
+   "topic": "sibi-barisan-dan-deret",
+   "prompt": "Jumlah 20 suku pertama deret aritmetika 2 + 5 + 8 + … adalah …",
+   "value": "610",
+   "options": [
+    "590",
+    "610",
+    "1.220",
+    "59"
+   ],
+   "answer": 1,
+   "explanation": "Sₙ = n/2 × (2a + (n − 1)b) = 10 × (4 + 57) = 610."
+  },
+  {
+   "key": "sibi-investasi-dan-pinjaman#1",
+   "topic": "sibi-investasi-dan-pinjaman",
+   "prompt": "Modal Rp2.000.000 dibungakan dengan bunga tunggal 6% per tahun. Besar bunga setelah 3 tahun adalah …",
+   "value": "360000",
+   "options": [
+    "Rp2.360.000",
+    "Rp120.000",
+    "Rp382.032",
+    "Rp360.000"
+   ],
+   "answer": 3,
+   "explanation": "Bunga tunggal = modal × suku bunga × waktu = 2.000.000 × 0,06 × 3 = Rp360.000."
+  },
+  {
+   "key": "sibi-investasi-dan-pinjaman#2",
+   "topic": "sibi-investasi-dan-pinjaman",
+   "prompt": "Modal Rp1.000.000 dibungakan dengan bunga majemuk 10% per tahun. Nilainya setelah 2 tahun adalah …",
+   "value": "1210000",
+   "options": [
+    "Rp1.210.000",
+    "Rp1.100.000",
+    "Rp1.200.000",
+    "Rp1.220.000"
+   ],
+   "answer": 0,
+   "explanation": "Nilai akhir = 1.000.000 × 1,1² = Rp1.210.000."
+  },
+  {
+   "key": "sibi-math-k12-turunan-fungsi#1",
+   "topic": "sibi-math-k12-turunan-fungsi",
+   "prompt": "Turunan pertama f(x) = 3x⁴ − 2x² + 5 adalah …",
+   "options": [
+    "12x³ − 4x",
+    "12x³ − 2x",
+    "3x³ − 4x",
+    "12x⁴ − 4x²"
+   ],
+   "answer": 0,
+   "explanation": "Turunan axⁿ adalah naxⁿ⁻¹: 12x³ − 4x, dan turunan konstanta 0."
+  },
+  {
+   "key": "sibi-math-k12-turunan-fungsi#2",
+   "topic": "sibi-math-k12-turunan-fungsi",
+   "prompt": "Fungsi f(x) = x² − 6x + 2 mencapai nilai minimum saat x = …",
+   "value": "3",
+   "options": [
+    "−7",
+    "3",
+    "−3",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "f′(x) = 2x − 6 = 0, jadi x = 3."
+  },
+  {
+   "key": "sibi-math-k12-kaidah-pencacahan#1",
+   "topic": "sibi-math-k12-kaidah-pencacahan",
+   "prompt": "Banyak cara memilih 2 orang dari 5 orang untuk menjadi satu tim (urutan tidak diperhatikan) adalah …",
+   "value": "10",
+   "options": [
+    "7",
+    "10",
+    "25",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "Kombinasi C(5, 2) = 5 × 4 / 2 = 10."
+  },
+  {
+   "key": "sibi-math-k12-kaidah-pencacahan#2",
+   "topic": "sibi-math-k12-kaidah-pencacahan",
+   "prompt": "Banyak susunan 3 huruf berbeda yang dapat dibentuk dari huruf A, B, C, dan D adalah …",
+   "value": "24",
+   "options": [
+    "64",
+    "4",
+    "24",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "Permutasi P(4, 3) = 4 × 3 × 2 = 24."
+  },
+  {
+   "key": "sibi-peluang-kejadian#1",
+   "topic": "sibi-peluang-kejadian",
+   "prompt": "Dari seperangkat kartu bridge (52 kartu) diambil satu kartu secara acak. Peluang terambil kartu As adalah …",
+   "value": "1/13",
+   "options": [
+    "1/52",
+    "1/4",
+    "1/13",
+    "4/13"
+   ],
+   "answer": 2,
+   "explanation": "Ada 4 kartu As dari 52 kartu: 4/52 = 1/13."
+  },
+  {
+   "key": "sibi-peluang-kejadian#2",
+   "topic": "sibi-peluang-kejadian",
+   "prompt": "Diketahui P(A) = 0,5 dan P(B) = 0,4, dengan A dan B saling lepas. Nilai P(A ∪ B) adalah …",
+   "value": "9/10",
+   "options": [
+    "0,9",
+    "0,7",
+    "0,1",
+    "0,2"
+   ],
+   "answer": 0,
+   "explanation": "Kejadian saling lepas: P(A ∪ B) = P(A) + P(B) = 0,9."
+  },
+  {
+   "key": "sibi-math-k12-integral#1",
+   "topic": "sibi-math-k12-integral",
+   "prompt": "∫ (6x² + 2x) dx = …",
+   "options": [
+    "2x³ + x² + C",
+    "3x³ + x² + C",
+    "12x + 2 + C",
+    "6x³ + 2x² + C"
+   ],
+   "answer": 0,
+   "explanation": "Integral axⁿ adalah a/(n + 1) × xⁿ⁺¹: 2x³ + x² + C."
+  },
+  {
+   "key": "sibi-math-k12-integral#2",
+   "topic": "sibi-math-k12-integral",
+   "prompt": "Nilai integral tentu ∫₀² 3x² dx adalah …",
+   "value": "8",
+   "options": [
+    "12",
+    "4",
+    "8",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "∫ 3x² dx = x³, jadi 2³ − 0³ = 8."
+  },
+  {
+   "key": "sibi-math-k12-analisis-data-dan-peluang#1",
+   "topic": "sibi-math-k12-analisis-data-dan-peluang",
+   "prompt": "Variabel acak X menyatakan banyak sisi angka pada pelemparan 2 koin. Nilai P(X = 1) adalah …",
+   "value": "1/2",
+   "options": [
+    "1/3",
+    "1/2",
+    "3/4",
+    "1/4"
+   ],
+   "answer": 1,
+   "explanation": "Hasil dengan tepat satu angka: AG dan GA, yaitu 2 dari 4 kemungkinan."
+  },
+  {
+   "key": "sibi-math-k12-analisis-data-dan-peluang#2",
+   "topic": "sibi-math-k12-analisis-data-dan-peluang",
+   "prompt": "Variabel acak X bernilai 0, 1, dan 2 dengan peluang berturut-turut 0,2; 0,5; dan 0,3. Nilai harapan E(X) adalah …",
+   "value": "11/10",
+   "options": [
+    "0,5",
+    "1",
+    "1,5",
+    "1,1"
+   ],
+   "answer": 3,
+   "explanation": "E(X) = 0 × 0,2 + 1 × 0,5 + 2 × 0,3 = 1,1."
+  }
+ ]
+}

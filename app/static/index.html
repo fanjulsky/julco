@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0d100e">
+    <meta name="description" content="Tutor belajar personal untuk Matematika, Fisika, dan Kimia dengan koreksi bertingkat dan review adaptif.">
+    <link rel="icon" type="image/png" href="/static/brand/julco-mark.png">
+    <title>JUL.CO</title>
+    <script src="/static/appearance.js?v=1"></script>
+    <script>
+      if (window.location.protocol === "file:") {
+        window.location.replace("http://localhost:8000/");
+      }
+    </script>
+    <link rel="manifest" href="/static/manifest.json">
+    <link rel="stylesheet" href="/static/styles.css?v=natural-19">
+    <link rel="stylesheet" href="/static/human.css?v=natural-18">
+    <link rel="stylesheet" href="/static/free-study.css?v=3">
+    <link rel="stylesheet" href="/static/tutor-memory.css?v=1">
+    <link rel="stylesheet" href="/static/polish.css?v=ux-11">
+    <link rel="stylesheet" href="/static/curriculum.css?v=cur-17">
+    <link rel="stylesheet" href="/static/placement.css?v=4">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&display=swap" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/static/refresh.css?v=59">
+    <link rel="stylesheet" href="/static/jalur.css?v=6">
+    <link rel="stylesheet" href="/static/atlas.css?v=tutor-1">
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#dashboard" aria-label="JUL.CO beranda">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span><strong class="brand-wordmark">JUL<span>.</span>CO</strong><small>Ruang belajar personal</small></span>
+        </a>
+
+        <nav class="nav" aria-label="Navigasi utama">
+          <button class="nav-item active" data-view="dashboard"><span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg></span> Hari ini</button>
+          <button class="nav-item" data-view="curriculum"><span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span> Kurikulum</button>
+          <button class="nav-item" data-view="library"><span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z"/><path d="M4 19.5A2 2 0 0 0 6 21.5h14"/></svg></span> Sumber</button>
+          <button class="nav-item" data-view="jalur"><span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7"/></svg></span> Jalur AI</button>
+          <button class="nav-item" data-view="progress"><span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V11M10 20V5M16 20v-6M3 20h18"/></svg></span> Progres <b id="navDueCount">0</b></button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="app-tools" id="appTools" role="group" aria-label="Profil, notifikasi, tema, dan target harian">
+            <div class="app-tools-in">
+              <button type="button" class="avatar app-avatar" id="appAvatar" aria-label="Buka profil">BR</button>
+              <button type="button" class="account-name" id="accountName" aria-label="Buka profil dan target">Bro</button>
+              <button type="button" class="app-bell" id="appBell" data-view="progress" aria-label="Buka Progres">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10.3 20a2 2 0 0 0 3.4 0"/></svg>
+                <i class="app-bell-dot" id="appBellDot" hidden></i>
+              </button>
+            </div>
+            <div class="theme-choice" role="group" aria-label="Tema tampilan">
+              <button type="button" data-appearance="light" aria-label="Mode terang" title="Mode terang"><span aria-hidden="true">☀</span><span>Terang</span></button>
+              <button type="button" data-appearance="dark" aria-label="Mode gelap" title="Mode gelap"><span aria-hidden="true">☾</span><span>Gelap</span></button>
+            </div>
+            <button type="button" class="daily-card" id="dailyCard" aria-label="Buka target harian">
+              <span class="daily-ring" id="dailyRing" role="img" aria-label="Belum belajar hari ini">
+                <svg viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="dailyGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0"/><stop offset="1"/></linearGradient></defs><circle class="daily-track" cx="22" cy="22" r="18"/><circle class="daily-arc" id="dailyArc" cx="22" cy="22" r="18" pathLength="100" stroke-dasharray="0 100"/></svg>
+                <span class="daily-flame" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 3.2-1.8 4.6-3.2 6.6C7.6 11.3 7 12.7 7 14.3A5 5 0 0 0 12 19.5a5 5 0 0 0 5-5c0-2-.9-3.4-2-4.6.1 1.6-.5 2.6-1.4 3 .5-3.7-.2-7.5-1.6-9.9z"/></svg></span>
+              </span>
+              <span class="daily-copy">
+                <span class="daily-eyebrow">Target harian</span>
+                <strong class="daily-goal"><b id="dailyMinutes">0</b><span>/ <b id="profileGoal">35</b> menit</span></strong>
+              </span>
+            </button>
+          </div>
+
+          <button class="profile-chip" id="profileButton" hidden tabindex="-1" aria-hidden="true">
+            <span class="avatar" id="profileAvatar" aria-hidden="true">BR</span>
+            <span><strong id="profileName">Bro</strong><small>Profil &amp; target</small></span>
+            <span>···</span>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="mobile-header">
+          <a class="brand compact" href="#dashboard" aria-label="JUL.CO beranda"><span class="brand-mark" aria-hidden="true"></span><strong class="brand-wordmark">JUL<span>.</span>CO</strong></a>
+          <button id="mobileMenu" aria-label="Buka menu">☰</button>
+        </header>
+
+
+        <section class="view active" id="view-dashboard">
+          <div class="topline">
+            <div>
+              <p class="eyebrow" id="todayLabel">HARI INI</p>
+              <div class="today-heading">
+                <h1 id="dashboardHeadline">Mulai belajar dari<br><em>bab pertama.</em></h1>
+                <svg class="today-duel" viewBox="-12 -18 166 54" role="img" aria-label="J memegang satu pedang dengan kedua tangan dalam empat ronde melawan MALAS!!">
+                  <path fill="currentColor" opacity=".18" d="M3 32h143v1H3z"/>
+                  <g transform="translate(4 5)" shape-rendering="crispEdges">
+                    <g class="today-j-charge">
+                      <g class="today-j-idle">
+                        <g fill="#b6d888">
+                          <path d="M10 20h2v5H7v-2h3z"/>
+                          <path d="M17 20h2v3h3v2h-5z"/>
+                        </g>
+                        <path fill="#c8ef6d" d="M12 1h14v4h-3v11h-1v2h-2v2h-3v1h-7v-1H7v-2H5v-6h4v4h2v1h4v-1h1V5h-4z"/>
+                        <path fill="#efffb8" d="M12 1h14v1H12zM5 12h4v1H5z"/>
+                        <path fill="#86ad51" d="M10 20h7v1h-7zm11-9h2v5h-2z"/>
+                        <g class="today-j-eyes">
+                          <path fill="#23311f" d="M13 4h12v7H13z"/>
+                          <path fill="#fffdf3" d="M14 5h4v5h-4zm6 0h4v5h-4z"/>
+                          <path fill="#20271f" d="M16 6h2v3h-2zm6 0h2v3h-2z"/>
+                        </g>
+                        <path fill="#99bd63" d="M21 12h7v3h-7zM18 15h5v1h5v3h-6v-1h-4z"/>
+                        <g transform="translate(27 15)">
+                          <g class="today-j-grip">
+                            <path fill="#93c7d0" d="M-2-7v-13l2-4 2 4v13z"/>
+                            <path fill="#ecffff" d="M0-22l1 2v12H0z"/>
+                            <path fill="#946b49" d="M-1-6h3V5h-3z"/>
+                            <path fill="#e9bc6f" d="M-4-8h9v2h-9zM-2 5h5v2h-5z"/>
+                            <path fill="#f1fad7" d="M-2-5h4v1h1v2h-5z"/>
+                            <path fill="#d2e9b2" d="M-2 0h4v1h1v2h-5z"/>
+                          </g>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                  <g class="today-duel-word">
+                    <text x="61" y="25" fill="#f4ad88" font-family="ui-monospace, monospace" font-weight="bold" font-size="18" letter-spacing="1">MALAS!!</text>
+                  </g>
+                  <path class="today-duel-hit" fill="#fff4ba" d="M64 7h2v5h-2zm4 7 3-3 2 2-4 3zm-4 7 2-2 3 4-2 1z"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-grid">
+            <article class="focus-card subject-theme">
+              <div class="card-label" id="nextSessionLabel">Sesi berikutnya</div>
+              <div class="focus-illustration" id="focusArt" aria-hidden="true"></div>
+              <div id="nextSessionContent" class="focus-content skeleton-block"></div>
+            </article>
+            <article class="stats-card">
+              <div class="stat"><strong id="streakStat">0</strong><span>hari beruntun</span></div>
+              <div class="stat"><strong id="masteryStat">0%</strong><span>rata-rata penguasaan</span></div>
+              <div class="stat"><strong id="attemptStat">0</strong><span>latihan selesai</span></div>
+            </article>
+          </div>
+
+          <div id="jalurToday" hidden></div>
+
+          <div class="section-heading">
+            <div><h2>Mata pelajaran</h2></div>
+            <button type="button" class="catalog-link" data-view="curriculum">Lihat kurikulum <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="subject-grid" id="subjectGrid"></div>
+
+          <div class="dashboard-lower">
+            <article class="panel review-preview">
+              <div class="panel-title"><div><h3>Perlu diulang</h3></div><span class="count-badge" id="dueBadge">0</span></div>
+              <div id="duePreview" class="empty-state">Belum ada review.</div>
+            </article>
+            <article class="panel method-card">
+              <p class="eyebrow">Cara belajar</p>
+              <blockquote>“Kalau salah, jangan buru-buru melihat jawaban. Temukan dulu <em>di mana</em> pikiranmu belok.”</blockquote>
+              <div class="hint-ladder"><span>1 · Lokasi</span><span>2 · Konsep</span><span>3 · Analogi</span><span>4 · Solusi</span></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="view" id="view-free-study">
+          <div class="seg-tabs" role="tablist" aria-label="Jenis sumber"><button type="button" role="tab" class="seg-tab" data-view="library">Buku</button><button type="button" role="tab" class="seg-tab active" data-view="free-study">Materi Saya</button></div>
+          <div class="topline compact-line free-heading">
+            <div><h1>Materi Saya</h1><p>Masukin materi lo. Baca, catat, lalu bahas di DeepSeek.</p></div>
+            <div class="free-actions">
+              <input type="file" id="libFile" accept=".pdf,.docx,.pptx,.html,.htm,.txt,.md" hidden>
+              <button type="button" class="ghost-button" id="libUploadBtn"><span aria-hidden="true">＋</span> Unggah dokumen</button>
+              <button type="button" class="ghost-button" id="freeFontButton" aria-label="Atur font ruang belajar">Aa</button>
+              <button type="button" class="primary-button" id="freeAdd">+ Tambah materi</button>
+              <a class="ghost-button" href="https://chat.deepseek.com/" target="_blank" rel="noopener noreferrer">DeepSeek ↗</a>
+            </div>
+          </div>
+          <p id="freeUploadStatus" class="free-status" role="status"></p>
+          <p id="freeStatus" class="free-status" role="status" aria-live="polite"></p>
+          <div class="free-shelf" id="freeShelf"></div>
+          <div class="free-empty" id="freeEmpty"><h2>Mau belajar apa hari ini?</h2><p>Tambahkan PDF, gambar, teks, atau tautan. Bebas mata kuliah dan urutan belajarnya.</p><button type="button" class="primary-button" data-free-add>Tambah materi pertama</button><small>File disimpan di JUL.CO. Untuk dibahas di DeepSeek, lampirkan juga di sana.</small></div>
+          <div id="freeWorkspace" hidden>
+            <div class="free-material-heading"><input id="freeTitle" aria-label="Judul materi" maxlength="180"><span id="freeSaved" aria-live="polite"></span><a id="freeOriginal" target="_blank" rel="noopener noreferrer">Buka asli ↗</a></div>
+            <div class="free-columns">
+              <section class="free-reader" aria-label="Materi pilihanmu"><div id="freeReader"></div><div class="free-reader-controls" id="freePdfControls" hidden><button type="button" id="freePrev" aria-label="Halaman sebelumnya">←</button><label>Hal. <input id="freePage" type="number" min="1" value="1" aria-label="Nomor halaman materi"></label><span id="freePageCount"></span><button type="button" id="freeNext" aria-label="Halaman berikutnya">→</button><button type="button" id="freeZoomOut" aria-label="Perkecil PDF">−</button><button type="button" id="freeZoomIn" aria-label="Perbesar PDF">+</button></div></section>
+              <section class="free-side" aria-label="Catatan dan DeepSeek">
+                <div class="free-tabs" role="tablist" aria-label="Pendamping belajar"><button type="button" role="tab" aria-selected="true" aria-controls="freeNotesPane" id="freeNotesTab">Catatan</button><button type="button" role="tab" aria-selected="false" aria-controls="freeDeepseekPane" id="freeDeepseekTab">DeepSeek</button></div>
+                <div id="freeNotesPane" role="tabpanel" aria-labelledby="freeNotesTab"><label for="freeNotes">Catatan lo</label><textarea id="freeNotes" placeholder="Yang udah paham, contoh, atau yang masih bikin bingung…"></textarea><small>Tersimpan otomatis di laptop.</small><label for="freeQuestion">Yang mau dibahas</label><textarea id="freeQuestion" rows="3" placeholder="Tulis pertanyaan buat DeepSeek…"></textarea><div class="free-actions"><button type="button" class="ghost-button" id="freeCopy">Salin untuk DeepSeek</button><a class="text-button" href="https://chat.deepseek.com/" target="_blank" rel="noopener noreferrer">Buka DeepSeek ↗</a></div><p class="free-hint">Yang disalin: judul, halaman, pertanyaan, dan catatan. Isi PDF tidak ikut; lampirkan filenya di DeepSeek.</p></div>
+                <div id="freeDeepseekPane" role="tabpanel" aria-labelledby="freeDeepseekTab" hidden><p>Bahas materi ini di panel Tutor JUL.CO.</p><button type="button" class="primary-button" id="freeTutor">Buka Tutor</button><p class="free-hint">Teks halaman aktif dan catatan bisa ikut dikirim. Atur apa yang tutor ingat lewat tombol Memori. Sambungan DeepSeek memakai ekstensi Chrome.</p><a class="text-button" href="https://chat.deepseek.com/" target="_blank" rel="noopener noreferrer">Buka situs DeepSeek ↗</a></div>
+              </section>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="view-curriculum">
+          <h1 class="visually-hidden">Kurikulum</h1>
+          <span class="visually-hidden" id="curriculumCount" role="status" aria-live="polite">Memuat kurikulum…</span>
+          <div id="curHero"></div>
+          <div class="cur-overview">
+            <section id="curJourney" aria-labelledby="curJourneyTitle" hidden></section>
+            <section class="cur-scope" aria-labelledby="curScopeTitle">
+              <h2 id="curScopeTitle">Pilihan belajar</h2>
+              <div class="cur-bar" id="curBar">
+            <div class="cur-pill"><span class="cur-pill-k">Jenjang:</span><select id="curLevelSel" data-cur-select="level" aria-label="Jenjang"></select><svg class="cur-pill-chev" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></div>
+            <div class="cur-pill"><span class="cur-pill-k">Kelas:</span><select id="curGradeSel" data-cur-select="grade" aria-label="Kelas"></select><svg class="cur-pill-chev" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></div>
+            <div class="cur-pill"><span class="cur-pill-k">Pelajaran:</span><select id="curSubjectSel" data-cur-select="subject" aria-label="Pelajaran"></select><svg class="cur-pill-chev" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></div>
+          </div>
+            </section>
+          </div>
+          <div id="topicMap" class="topic-map"></div>
+        </section>
+
+    <section class="view" id="view-library">
+          <style>
+            #view-library { overflow: hidden; }
+            #view-library .review-list { max-width: 100%; min-width: 0; }
+            #view-library .review-list > .panel {
+              position: relative;
+              max-width: 100%;
+              min-width: 0;
+              background: var(--surface);
+              border: 1px solid var(--line);
+              border-radius: 18px;
+              box-shadow: var(--shadow-1);
+              overflow: hidden;
+            }
+            #view-library .review-list > .panel::before {
+              content: "";
+              position: absolute; top: 0; left: 0;
+              width: 28%; height: 1px;
+              background: linear-gradient(90deg, var(--lime), transparent);
+              opacity: .45;
+            }
+            #view-library .review-list > .panel:nth-child(1)::before { background: linear-gradient(90deg, var(--lime), transparent); }
+            #view-library .review-list > .panel:nth-child(2)::before { background: linear-gradient(90deg, var(--teal), transparent); }
+            #view-library .review-list > .panel:nth-child(3)::before { background: linear-gradient(90deg, var(--amber), transparent); }
+            #view-library .eyebrow {
+              color: var(--muted);
+              font: 500 13px/1.3 var(--sans);
+            }
+            #view-library .review-list h1 {
+              font-family: var(--display);
+              font-weight: 600;
+              letter-spacing: -.03em;
+              margin: 4px 0 0;
+              font-size: clamp(26px, 3vw, 34px);
+            }
+            #view-library .topline.compact-line {
+              border-bottom: 1px solid var(--line);
+              padding-bottom: 18px;
+              margin-bottom: 24px;
+              gap: 16px;
+              flex-wrap: wrap;
+            }
+            #view-library .lib-src{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;margin-top:8px;font-size:13px;background:var(--surface-2)}
+            #view-library .lib-src-info .meta{color:var(--muted-foreground);font-size:11px;margin-top:2px}
+            #view-library .lib-book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}
+            #view-library .lib-book{border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden;transition:border-color .2s ease,transform .2s ease}
+            #view-library .lib-book:focus-within{border-color:var(--subject)}
+            @media (hover:hover){#view-library .lib-book:hover{border-color:var(--subject);background:color-mix(in srgb,var(--subject) 5%,var(--surface))}}
+            #view-library .lib-book-head{display:flex;flex-direction:column;gap:10px;padding:12px}
+            #view-library .lib-book-cover{border-radius:9px;overflow:hidden;background:var(--surface-2);aspect-ratio:3/4;display:flex;align-items:center;justify-content:center}
+            #view-library .lib-book-cover img{width:100%;height:100%;object-fit:cover;display:block}
+            #view-library .lib-book-nocover{font:700 20px var(--sans);color:var(--muted)}
+            #view-library .lib-book-meta{display:grid;gap:7px;min-width:0;padding:3px 2px 0}
+            #view-library .lib-book-badges{display:flex;gap:7px;align-items:center;color:var(--muted);font:600 12px/1.4 var(--sans)}
+            #view-library .lib-book-badges b{font-size:inherit;letter-spacing:.04em}
+            #view-library .lib-book-badges i{font-style:normal}
+            #view-library .lib-book-badges i::before{content:"·";margin-right:7px}
+            #view-library .lib-book-meta strong{font:700 15px/1.4 var(--sans);letter-spacing:-.015em;min-height:2.8em;overflow-wrap:anywhere}
+            #view-library .lib-others-label{margin:18px 0 2px;font:600 10px var(--sans);color:var(--muted)}
+            #view-library .lib-book-actions{display:grid;grid-template-columns:1.15fr 1fr;gap:8px;padding:0 12px 12px;margin-top:auto}
+            #view-library .lib-book-actions button{min-height:42px;border-radius:8px;padding:6px;cursor:pointer;font:700 13px/1.25 var(--sans)}
+            #view-library .lib-read{background:var(--subject);color:#172019;border:1px solid transparent}
+            #view-library .lib-book-chevron{background:transparent;color:var(--ink);border:1px solid var(--line-strong)}
+            #view-library .lib-book-actions button:hover{box-shadow:inset 0 0 0 1px currentColor}
+            #view-library .lib-book-actions button:focus-visible{outline:2px solid var(--subject);outline-offset:2px}
+            #view-library .lib-book-grid{align-items:stretch}
+            #view-library .lib-book:not([hidden]){display:flex;flex-direction:column}
+            #view-library .lib-src-actions{display:inline-flex;align-items:center;gap:6px}
+            .lib-reader{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:22px;background:rgba(8,10,8,.82);backdrop-filter:blur(3px)}
+            .lib-reader.open{display:flex}
+            .lib-reader-shell{display:flex;flex-direction:column;width:min(1500px,100%);height:100%;border:1px solid var(--line-strong);border-radius:16px;overflow:hidden;background:var(--surface);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+            .lib-reader-shell header{display:grid;grid-template-columns:minmax(0,1fr) auto 40px;align-items:center;gap:18px;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--surface-2)}
+            #libReaderTitle{min-width:0;font:700 15px/1.4 var(--sans);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+            .lib-reader-nav,.reader-layout,.reader-controls{display:flex;align-items:center}
+            .lib-reader-nav{gap:10px;flex-wrap:wrap}
+            .reader-controls{gap:3px;padding:2px;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface)}
+            .reader-layout{gap:4px}
+            .lib-reader-shell header button,.lib-reader-nav input{border:0;background:transparent;color:var(--ink);font:650 13px/1 var(--sans);border-radius:7px}
+            .lib-reader-shell header button{cursor:pointer;min-height:36px;padding:0 10px}
+            .reader-controls button,#libReaderClose{width:36px;font-size:20px}
+            .lib-reader-nav input{width:4ch;padding:4px 0;text-align:center;appearance:textfield}
+            .lib-reader-nav input::-webkit-inner-spin-button{appearance:none}
+            .reader-total,#libReaderZoom{white-space:nowrap;font:650 13px var(--sans);font-variant-numeric:tabular-nums}
+            .reader-total{color:var(--muted);padding-right:2px}
+            #libReaderZoom{min-width:4.3ch;text-align:center;color:var(--ink)}
+            .lib-reader-shell header button:hover:enabled{background:var(--surface-raised)}
+            .lib-reader-shell header button:disabled{opacity:.35;cursor:default}
+            .lib-reader-shell header :focus-visible{outline:2px solid var(--studio-paper);outline-offset:-2px}
+            .lib-reader-shell #libReaderClose:hover{color:#ffacaa;background:#482728}
+            .lib-reader-stage{position:relative;flex:1;overflow:auto;overscroll-behavior:contain;display:block;padding:16px;background:#1b1c19}
+            .lib-reader-spread{display:flex;gap:12px;align-items:flex-start;width:max-content;justify-content:center;margin:0 auto}
+            .lib-reader-stage{cursor:grab;scroll-behavior:auto;overflow-anchor:none;user-select:none}
+            .lib-reader-stage.dragging{cursor:grabbing}
+            .lib-reader-stage.dragging canvas{pointer-events:none}
+            .lib-reader-spread canvas{transform:translateZ(0);max-width:none;flex:none;border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.45);background:#fff}
+            .lib-reader-status{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:var(--muted);font:600 12px var(--sans);text-align:center}
+            @media (max-width:1000px){
+              .lib-reader .lib-reader-shell header{grid-template-columns:minmax(0,1fr) 40px;gap:8px;padding:10px 14px}
+              .lib-reader-nav{grid-column:1/-1;grid-row:2;gap:6px}
+              #libReaderClose{grid-column:2;grid-row:1}
+            }
+            @media (max-width:899px){#libReaderSpreadToggle{display:none}}
+            @media (max-width:720px){.lib-reader{padding:0}.lib-reader .lib-reader-shell{border-radius:0}}
+            @media (max-width:470px){
+              .lib-reader .lib-reader-shell header{padding:8px}
+              .lib-reader-nav{justify-content:space-between;gap:3px}
+              .reader-controls{gap:0}
+              .reader-controls button{min-width:26px;width:26px;padding:0}
+              .reader-layout button{font-size:12px;padding:0 5px}
+            }
+            #view-library .lib-del{cursor:pointer;color:var(--red);background:none;border:none;font-size:15px;line-height:1}
+            #view-library .lib-answer{white-space:pre-wrap;font-size:14px;line-height:1.65;margin-top:12px}
+            #view-library .lib-answer h3{margin:10px 0 6px;font-size:16px}
+            #view-library .lib-answer h4{margin:12px 0 4px;font-size:14px}
+            #view-library .lib-answer ul,#view-library .lib-answer ol{margin:6px 0 6px 20px}
+            #view-library .lib-cite{font-size:11px;color:var(--muted);border-top:1px dashed var(--line);margin-top:12px;padding-top:8px}
+            #view-library .lib-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+            #view-library .lib-input,#view-library .lib-text,#view-library .lib-answer,#view-library .lib-src,#view-library .ghost-button{max-width:100%;min-width:0;box-sizing:border-box;word-break:break-word}
+            #view-library .lib-input{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;background:var(--surface-2);color:var(--ink);margin-top:8px}
+            #view-library .lib-input:focus{border-color:var(--lime);box-shadow:0 0 0 2px var(--lime-soft);outline:none}
+            #view-library .lib-input option{background:var(--surface);color:var(--ink)}
+            #view-library .ghost-button{border:1px solid var(--line);background:var(--surface-2);color:var(--ink)}
+            #view-library .ghost-button:hover{border-color:var(--line-strong);color:var(--ink)}
+            #view-library .lib-status {
+              display: inline-flex; align-items: center; gap: 8px;
+              padding: 6px 12px; border-radius: 999px;
+              background: var(--surface-2); border: 1px solid var(--line);
+              font: 11px var(--sans); color: var(--muted);
+              margin-bottom: 14px;
+            }
+            #view-library .lib-status i {
+              width: 8px; height: 8px; border-radius: 50%;
+              background: var(--teal); color: var(--teal);
+              position: relative;
+            }
+            #view-library .lib-status i::after {
+              content: "";
+              position: absolute; inset: -4px;
+              border-radius: 50%;
+              border: 1px solid var(--teal);
+              opacity: .6;
+              animation: none;
+            }
+            @keyframes lib-pulse {
+              0% { transform: scale(.7); opacity: .8; }
+              100% { transform: scale(1.9); opacity: 0; }
+            }
+          </style>
+          <div class="seg-tabs" role="tablist" aria-label="Jenis sumber"><button type="button" role="tab" class="seg-tab active" data-view="library">Buku</button><button type="button" role="tab" class="seg-tab" data-view="free-study">Materi Saya</button></div>
+          <header class="shelf-mast">
+            <div><h1>Perpustakaan</h1><p id="libShelfSize" hidden></p></div>
+            <span class="lib-status" hidden><i></i><span id="libAiStatus">Memeriksa tutor…</span></span>
+          </header>
+          <div class="shelf-tools">
+            <div id="libraryPlacement" hidden></div>
+            <details class="source-tools">
+              <summary><span class="shelf-question-icon" aria-hidden="true">?</span>Tanya sumber</summary>
+              <p class="lib-question-hint">Tanya isi buku atau dokumenmu. Jawaban tutor menyertakan rujukan halaman.</p>
+              <textarea id="libQuestion" class="lib-input" rows="2" placeholder="Contoh: jelaskan bagian paling penting dari dokumen ini…"></textarea>
+              <div class="lib-btns">
+                <button class="ghost-button" id="libAskBtn">Tanya</button>
+                <button class="ghost-button" data-gen="study_guide">Panduan Belajar</button>
+                <button class="ghost-button" data-gen="faq">FAQ</button>
+                <button class="ghost-button" data-gen="briefing">Ringkasan</button>
+                <button class="ghost-button" data-gen="timeline">Garis Waktu</button>
+                <button class="ghost-button" data-gen="quiz">Kuis</button>
+              </div>
+              <div id="libAnswer" class="lib-answer"></div>
+              <div id="libCitations" class="lib-cite"></div>
+            </details>
+          </div>
+          <section class="shelf-catalog" aria-labelledby="shelfTitle">
+            <h2 id="shelfTitle" class="library-heading">Rak buku</h2>
+            <div id="libFilters" class="lib-filters"></div>
+            <div id="libSources" class="empty-state">Memuat sumber…</div>
+          </section>
+        </section>
+
+        <section class="view" id="view-jalur">
+          <div id="jalurView"><div class="empty-state">Memuat Jalur AI…</div></div>
+        </section>
+
+        <section class="view" id="view-progress">
+          <div class="topline compact-line">
+            <div><h1>Progres</h1></div>
+          </div>
+          <div class="progress-grid">
+            <article class="panel mastery-panel">
+              <header class="panel-head"><p class="eyebrow">Penguasaan per topik</p><span class="panel-hint">Topik dengan penguasaan tertinggi</span></header>
+              <div id="masteryBars"></div>
+            </article>
+            <article class="panel errors-panel">
+              <header class="panel-head"><p class="eyebrow">Pola kesalahan</p><span class="panel-hint">Paling sering keliru minggu ini</span></header>
+              <div id="errorChart"></div>
+            </article>
+            <article class="panel recent-panel">
+              <header class="panel-head"><p class="eyebrow">Aktivitas terbaru</p><span class="panel-hint">6 latihan terakhir</span></header>
+              <div id="recentActivity"></div>
+            </article>
+            <article class="panel review-info-panel">
+              <header class="panel-head"><p class="eyebrow">Cara review bekerja</p></header>
+              <ol class="review-steps">
+                <li><span>1</span><div><strong>Jawab tanpa catatan.</strong>Hasil lebih jujur kalau kamu nggak intip sumber.</div></li>
+                <li><span>2</span><div><strong>Nilai proses, bukan tebakan.</strong>Pembahasan menekankan cara pikir yang benar.</div></li>
+                <li><span>3</span><div><strong>Topik sulit muncul lebih cepat.</strong>Yang sudah kuat diberi jarak lebih lama.</div></li>
+                <li><span>4</span><div><strong>Peta penguasaan otomatis.</strong>Dashboard diperbarui setelah tiap latihan.</div></li>
+              </ol>
+            </article>
+          </div>
+        </section>
+
+        <section class="view desktop-view" id="view-desktop">
+          <header class="desktop-simple-header">
+            <div>
+              <p class="eyebrow">Desktop Agent</p>
+              <h1>Apa yang mau kamu selesaikan?</h1>
+              <p>Tulis hasil akhirnya. JUL.CO akan memilih aplikasi, menyusun langkah, lalu meminta persetujuan sebelum tindakan penting.</p>
+            </div>
+            <div class="desktop-agent-state" aria-live="polite">
+              <span><i class="desktop-live-dot"></i><strong id="desktopModeLabel">Memeriksa executor</strong></span>
+              <button id="desktopEmergencyStop" class="desktop-stop-button" type="button" disabled>Hentikan</button>
+            </div>
+          </header>
+
+          <details class="desktop-system-details">
+            <summary><span><i id="desktopRuntimeDot"></i><b>Sistem agent</b></span><small id="desktopExecutorState">Memeriksa…</small></summary>
+            <p id="desktopModeCopy">AI menyusun langkah dan izin. Kontrol Windows belum tersambung.</p>
+            <div class="desktop-status-strip">
+              <div><span><small>Model lokal</small><strong id="desktopRuntime">Memeriksa Qwen lokal…</strong></span></div>
+              <div><span><small>Visual dan Office</small><strong id="desktopOfficeModel">MiniMax M3</strong></span></div>
+              <div><span><small>Logika dan coding</small><strong id="desktopAuditModel">DeepSeek V4 Pro</strong></span></div>
+            </div>
+          </details>
+
+          <form id="desktopPlanForm" class="desktop-command-card desktop-command-simple">
+            <header>
+              <div><p class="eyebrow">Tugas baru</p><h2>Jelaskan hasil yang kamu mau</h2></div>
+            </header>
+
+            <label class="desktop-field desktop-primary-field" for="desktopInstruction">
+              <textarea id="desktopInstruction" rows="6" required minlength="3" maxlength="50000" placeholder="Contoh: buka data penjualan Agustus, rapikan isinya, buat dashboard Excel, lalu simpan sebagai file baru…"></textarea>
+            </label>
+
+            <div class="desktop-quick-row" aria-label="Contoh tugas cepat">
+              <span>Coba:</span>
+              <button type="button" data-desktop-example="Rapikan nama file dalam satu folder, kelompokkan berdasarkan jenis, dan jangan menghapus apa pun.">Rapikan folder</button>
+              <button type="button" data-desktop-example="Buat rancangan workbook laporan keuangan bulanan lengkap dengan tabel, formula, dan grafik ringkas.">Laporan Excel</button>
+              <button type="button" data-desktop-example="Susun presentasi profesional 8 slide dari dokumen yang nanti saya lampirkan.">Deck 8 slide</button>
+            </div>
+
+            <details class="desktop-options-panel">
+              <summary><span>Atur konteks kerja</span><strong id="desktopSelectedApp">Seluruh Desktop · Maksimal</strong></summary>
+              <div class="desktop-options-body">
+                <p class="desktop-option-label">Aplikasi utama <small>opsional—agent tetap bisa berpindah aplikasi</small></p>
+                <div id="desktopAppGrid" class="desktop-app-grid" role="radiogroup" aria-label="Pilih aplikasi target">
+                  <button type="button" class="desktop-app desktop-app-universal active" data-desktop-app="desktop" role="radio" aria-checked="true"><span>▦</span><strong>Seluruh Desktop</strong><small>lintas aplikasi</small></button>
+                  <button type="button" class="desktop-app" data-desktop-app="files" role="radio" aria-checked="false"><span>⌑</span><strong>File</strong><small>folder</small></button>
+                  <button type="button" class="desktop-app" data-desktop-app="word" role="radio" aria-checked="false"><span>W</span><strong>Word</strong><small>dokumen</small></button>
+                  <button type="button" class="desktop-app" data-desktop-app="excel" role="radio" aria-checked="false"><span>X</span><strong>Excel</strong><small>workbook</small></button>
+                  <button type="button" class="desktop-app" data-desktop-app="powerpoint" role="radio" aria-checked="false"><span>P</span><strong>PowerPoint</strong><small>slide</small></button>
+                  <button type="button" class="desktop-app" data-desktop-app="autocad" role="radio" aria-checked="false"><span>A</span><strong>AutoCAD</strong><small>gambar teknik</small></button>
+                  <button type="button" class="desktop-app" data-desktop-app="browser" role="radio" aria-checked="false"><span>◎</span><strong>Browser</strong><small>web</small></button>
+                  <button type="button" class="desktop-app" data-desktop-app="terminal" role="radio" aria-checked="false"><span>&gt;_</span><strong>Terminal</strong><small>sistem</small></button>
+                  <button type="button" class="desktop-app" data-desktop-app="video" role="radio" aria-checked="false"><span>▶</span><strong>Video</strong><small>editor</small></button>
+                  <button type="button" class="desktop-app" data-desktop-app="other" role="radio" aria-checked="false"><span>＋</span><strong>Lainnya</strong><small>bebas</small></button>
+                </div>
+
+                <label class="desktop-field compact" for="desktopWorkspace">
+                  <span>Folder atau file kerja <small>opsional</small></span>
+                  <input id="desktopWorkspace" maxlength="2000" placeholder="Contoh: C:\Kerja\Laporan Agustus">
+                </label>
+
+                <fieldset class="desktop-quality-field">
+                  <legend>Kualitas pengerjaan</legend>
+                  <label><input type="radio" name="desktopQuality" value="maximum" checked><span><strong>Maksimal</strong><small>hasil paling lengkap</small></span></label>
+                  <label><input type="radio" name="desktopQuality" value="balanced"><span><strong>Seimbang</strong><small>untuk tugas harian</small></span></label>
+                  <label><input type="radio" name="desktopQuality" value="fast"><span><strong>Cepat</strong><small>rencana singkat</small></span></label>
+                </fieldset>
+              </div>
+            </details>
+
+            <button id="desktopPlanSubmit" class="desktop-plan-button" type="submit"><span>Tinjau rencana kerja</span><b>→</b></button>
+            <p class="desktop-form-note">Belum ada perubahan yang dijalankan pada tahap ini.</p>
+
+            <details class="desktop-safety-card">
+              <summary><span>✓</span><strong>Kamu tetap pegang kendali</strong><small>Lihat aturan izin</small></summary>
+              <div class="desktop-safety-list">
+                <div><span>01</span><p><strong>Rencana tampil dulu</strong><small>Kamu bisa membaca semua langkah sebelum dijalankan.</small></p></div>
+                <div><span>02</span><p><strong>Tindakan penting perlu izin</strong><small>Hapus, timpa, kirim, beli, akun, dan admin tidak berjalan diam-diam.</small></p></div>
+              </div>
+              <div class="desktop-boundary"><p id="desktopBoundary">Planner tersedia. Mouse, keyboard, dan aplikasi Windows belum dikendalikan.</p></div>
+            </details>
+          </form>
+
+          <details class="video-studio" id="videoStudio">
+            <summary class="video-studio-head">
+              <div>
+                <p class="eyebrow">Alat tambahan</p>
+                <h2>Editor video otomatis</h2>
+                <p>Buka hanya saat kamu mau mengolah footage.</p>
+              </div>
+              <span><b id="videoReadyBadge" class="video-ready-badge">Memeriksa tool video…</b><i>⌄</i></span>
+            </summary>
+            <div class="video-studio-body">
+              <p class="video-studio-intro">Masukkan rekaman mentah. Editor mengenali jenis konten, orientasi, suara, ritme, dan momen penting sebelum menyusun paket final 1080p.</p>
+              <form id="videoProjectForm" class="video-project-form">
+              <label class="video-drop-field" for="videoSourceInput">
+                <span class="video-drop-icon">＋</span>
+                <span><strong>Pilih footage</strong><small id="videoFileName">MP4, MOV, MKV, AVI, MTS, WEBM, atau M4V</small></span>
+                <input id="videoSourceInput" name="file" type="file" accept="video/*,.mts,.m2ts" required hidden>
+              </label>
+              <div class="video-options-grid">
+                <label><span>Jenis konten</span><select id="videoContentType" name="content_type"><option value="auto">Deteksi otomatis</option><option value="vlog">Vlog</option><option value="travel">Travel</option><option value="tutorial">Tutorial</option><option value="education">Edukasi</option><option value="talking_head">Talking head</option><option value="podcast">Podcast</option><option value="gaming">Gaming</option><option value="screen_recording">Screen recording</option><option value="product_review">Product review</option><option value="automotive">Otomotif</option><option value="documentary">Dokumenter</option><option value="event">Acara</option><option value="sports">Olahraga</option><option value="food">Kuliner</option><option value="music">Musik</option><option value="other">Lainnya</option></select></label>
+                <label><span>Gaya visual</span><select id="videoStyle" name="style"><option value="auto">Pilih otomatis</option><option value="natural">Natural</option><option value="clean">Clean</option><option value="cinematic">Cinematic</option><option value="vibrant">Vibrant</option><option value="warm">Warm</option><option value="cool">Cool</option><option value="neutral">Neutral</option><option value="automotive">Automotive</option></select></label>
+                <label><span>Format output</span><select id="videoAspectRatio" name="aspect_ratio"><option value="auto">Ikuti footage</option><option value="16:9">16:9 · YouTube</option><option value="9:16">9:16 · Shorts/Reels</option><option value="1:1">1:1 · Square</option></select></label>
+                <label><span>Target durasi</span><div class="video-duration-input"><input id="videoTargetMinutes" name="target_minutes" type="number" min="1" max="180" value="12"><small>menit</small></div></label>
+              </div>
+              <label class="video-instruction-field"><span>Arahan editor <small>opsional</small></span><textarea id="videoInstruction" name="instruction" rows="3" placeholder="Contoh: buang bagian sepi, pertahankan penjelasan inti, beri subtitle, dan buat pembuka yang kuat."></textarea></label>
+              <button id="videoProjectSubmit" class="desktop-plan-button" type="submit"><span>Mulai edit otomatis</span><b>→</b></button>
+              <p class="video-form-note">Render final memakai footage asli dan orientasi adaptif. Proxy hanya dipakai untuk analisis agar RAM tetap stabil.</p>
+              </form>
+              <div id="videoJobPanel" class="video-job-panel hidden" aria-live="polite">
+                <div class="video-job-summary"><span id="videoJobPhase">Menyiapkan project…</span><strong id="videoJobPercent">0%</strong></div>
+                <div class="video-job-progress"><i id="videoJobProgress"></i></div>
+                <div id="videoJobEvents" class="video-job-events"></div>
+                <div id="videoArtifacts" class="video-artifacts"></div>
+              </div>
+            </div>
+          </details>
+
+          <section id="desktopPlanResult" class="desktop-plan-result hidden" aria-live="polite">
+            <header class="desktop-result-head">
+              <div><p class="eyebrow">Rencana siap ditinjau</p><h2 id="desktopPlanTitle">Rencana tugas</h2></div>
+              <div class="desktop-result-tags"><span id="desktopRiskBadge">RISIKO RENDAH</span><span id="desktopProviderBadge">QWEN LOKAL</span></div>
+            </header>
+            <p id="desktopPlanSummary" class="desktop-plan-summary"></p>
+            <div class="desktop-result-grid">
+              <article><p class="eyebrow">Langkah kerja</p><ol id="desktopPlanSteps"></ol></article>
+              <article><p class="eyebrow">Izin yang dibutuhkan</p><ul id="desktopPlanPermissions"></ul></article>
+              <article><p class="eyebrow">Hasil akhir</p><ul id="desktopPlanDeliverables"></ul></article>
+            </div>
+            <details class="desktop-action-preview"><summary>Aksi yang akan dikirim ke Windows <span id="desktopActionCount">0 aksi</span></summary><p id="desktopExecutionPolicy" class="desktop-execution-policy"></p><ol id="desktopExecutionActions"></ol><p id="desktopExecutionError"></p></details>
+            <footer>
+              <span id="desktopEstimate">Estimasi 0 menit</span>
+              <button id="desktopExecuteButton" type="button" disabled>Jalankan di Windows</button>
+            </footer>
+          </section>
+
+          <section id="desktopJobPanel" class="desktop-job-panel hidden" aria-live="polite">
+            <header><div><p class="eyebrow">Pekerjaan aktif</p><h2 id="desktopJobTitle">Menjalankan tugas</h2></div><strong id="desktopJobPercent">0%</strong></header>
+            <div class="video-job-progress"><i id="desktopJobProgress"></i></div>
+            <div id="desktopJobEvents" class="video-job-events"></div>
+          </section>
+
+          <details class="desktop-history-section">
+            <summary><span>Riwayat rencana</span><small>Tersimpan di perangkat ini</small></summary>
+            <div class="desktop-history-body">
+              <button id="desktopClearHistory" class="text-button" type="button">Bersihkan riwayat</button>
+              <div id="desktopHistory" class="desktop-history-list"><div class="empty-state">Belum ada rencana desktop.</div></div>
+            </div>
+          </details>
+        </section>
+
+        <section class="view learning-view subject-theme" id="view-learn">
+          <button class="back-button" data-jump="curriculum">← Kembali ke peta</button>
+          <header class="learning-hero">
+            <div>
+              <div class="practice-meta"><span id="learningSubject">Matematika</span><span>·</span><span id="learningLevel">SD</span></div>
+              <h1 id="learningTopic">Pilih topik</h1>
+              <p id="learningOverview">Materi, video, dan diskusi disiapkan sebelum latihan.</p>
+            </div>
+            <div class="lesson-cover-art" id="learningArt" aria-hidden="true"></div>
+          </header>
+
+          <div class="learning-layout">
+            <details id="lessonOutline" class="lesson-roadmap panel" open>
+              <summary>Daftar subbab <span id="outlinePosition"></span></summary>
+              <div id="lessonRoadmap" class="lesson-roadmap-list"></div>
+            </details>
+
+            <div class="lesson-main">
+              <article class="lesson-content-card" aria-labelledby="lessonTitle">
+                <header class="lesson-content-head">
+                  <div><p class="eyebrow" id="lessonIndex">Subbab 1</p><h2 id="lessonTitle">Materi belajar</h2></div>
+                  <span id="lessonStatus" class="lesson-status">Sedang dipelajari</span>
+                </header>
+                <div class="lesson-objective"><span>Tujuan</span><p id="lessonObjective"></p></div>
+                <div class="lesson-explanation" id="lessonExplanationBlock"><p class="eyebrow">Penjelasan</p><p id="lessonExplanation"></p></div>
+                <div id="lessonFormulaBlock" class="lesson-support-grid"></div>
+
+                <section class="lesson-video-card" aria-labelledby="lessonVideoTitle">
+                  <div id="lessonVideoFrame" class="lesson-video-frame"></div>
+                  <div class="lesson-video-copy">
+                    <p class="eyebrow">Video pendamping</p>
+                    <h3 id="lessonVideoTitle">Video materi terkait</h3>
+                    <p id="lessonVideoMeta"></p>
+                    <span id="lessonVideoTrust" class="video-trust"></span>
+                  </div>
+                  <div id="lessonVideoChoices" class="lesson-video-choices"></div>
+                  <a id="lessonVideoLink" class="ghost-button" href="#" target="_blank" rel="noopener">Buka di YouTube ↗</a>
+                </section>
+
+                <div class="lesson-actions">
+                  <button id="lessonPrevious" class="ghost-button" type="button">← Sebelumnya</button>
+                  <button id="lessonDiscuss" class="ghost-button discuss-button" type="button">Tanya tutor</button>
+                  <button id="lessonComplete" class="primary-button" type="button">Tandai sudah paham <span>✓</span></button>
+                </div>
+              </article>
+
+              <article class="practice-ready-card">
+                <div><h3>Latihan subbab ini</h3></div>
+                <button id="startLessonPractice" class="primary-button" type="button">Mulai latihan <span>→</span></button>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="view practice-view subject-theme" id="view-practice">
+          <button class="back-button" id="practiceBackButton">← Kembali ke materi</button>
+          <div class="practice-layout">
+            <div class="practice-main">
+              <div class="practice-meta"><span id="practiceSubject">Matematika</span><span>·</span><span id="practiceLevel">SMP</span><span>·</span><span id="practiceMode">Latihan</span></div>
+              <h1 id="practiceTopic">Persamaan Linear</h1>
+              <div class="mastery-line"><span id="practiceMasteryLabel">Penguasaan 0%</span><div><i id="practiceMasteryBar"></i></div></div>
+
+              <article class="question-card">
+                <div class="question-toolbar">
+                  <div class="question-number" id="questionNumber">SOAL</div>
+                  <button id="refreshQuestionButton" class="ai-remix-button" type="button">Ganti soal</button>
+                </div>
+                <span class="session-art" id="practiceArt" aria-hidden="true"></span>
+                <p id="questionPrompt">Pilih topik untuk memulai.</p>
+                <div id="questionSources" class="question-sources hidden"></div>
+                <div class="paper-reminder">✎ Kerjakan langkah lengkap di kertas sebelum mengirim jawaban.</div>
+              </article>
+
+              <form id="answerForm" class="answer-card">
+                <label for="answerInput">Jawaban atau hasil akhir</label>
+                <textarea id="answerInput" rows="3" placeholder="Contoh: x = 5 atau 20 m/s"></textarea>
+                <div id="imagePreview" class="image-preview hidden"></div>
+                <div class="answer-actions">
+                  <label class="upload-button">＋ Foto jawaban<input id="imageInput" type="file" accept="image/jpeg,image/png,image/webp" hidden></label>
+                  <button class="primary-button" type="submit" id="submitAnswer">Koreksi jawaban <span>→</span></button>
+                </div>
+              </form>
+
+              <article id="feedbackCard" class="feedback-card hidden" aria-live="polite">
+                <div class="feedback-head"><span id="feedbackIcon">◎</span><div><p class="eyebrow" id="feedbackStatus">Koreksi</p><h3 id="feedbackTitle">Coba cek lagi</h3></div></div>
+                <div id="verificationBadges" class="verification-badges"></div>
+                <p id="feedbackText"></p>
+                <div id="errorLocation" class="error-location"></div>
+                <div class="feedback-actions">
+                  <button id="hintButton" class="hint-button">Buka hint level 1</button>
+                  <button id="retryButton" class="ghost-button">Perbaiki jawaban</button>
+                  <button id="nextButton" class="primary-button hidden">Soal berikutnya →</button>
+                </div>
+                <div id="hintContent" class="hint-content hidden"></div>
+              </article>
+
+              <article class="teachback-card">
+                <div><p class="eyebrow">Jelaskan ulang</p><h3>Jelaskan dengan bahasamu sendiri</h3><p>Kalau kamu bisa menjelaskannya dengan kata-kata sendiri, konsepnya mulai kamu pahami.</p></div>
+                <textarea id="teachbackInput" rows="4" placeholder="Konsep ini bekerja karena…"></textarea>
+                <div class="teachback-actions"><button id="voiceButton" class="upload-button">● Rekam penjelasan</button><button id="teachbackButton" class="ghost-button">Nilai pemahaman</button></div>
+                <div id="teachbackResult" class="teachback-result hidden"></div>
+              </article>
+            </div>
+
+            <aside class="practice-aside">
+              <article class="panel"><p class="eyebrow">Subbab yang dilatih</p><ul id="objectiveList" class="objective-list"></ul></article>
+              <article class="panel"><p class="eyebrow">Sumber & alat</p><div id="resourceLinks" class="resource-links"></div></article>
+              <button id="exportButton" class="export-button"><span>⇩</span><span><strong>Buat catatan lengkap</strong><small>Siap dibaca · Notion · Drive</small></span></button>
+              <button id="finishSessionButton" class="finish-button"><span>✓</span><span><strong>Selesaikan sesi</strong><small>Simpan catatan + progres</small></span></button>
+            </aside>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="libContents" class="modal" aria-labelledby="libContentsTitle" aria-describedby="libContentsBook">
+      <div class="modal-shell">
+        <button class="modal-close" type="button" aria-label="Tutup daftar isi" autofocus>
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+            <path d="m4.5 4.5 11 11m0-11-11 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <header class="contents-book-header">
+          <img id="libContentsCover" alt="" hidden>
+          <div>
+            <p id="libContentsSubject"></p>
+            <p id="libContentsBook"></p>
+          </div>
+        </header>
+        <h2 id="libContentsTitle">Daftar isi</h2>
+        <div id="libContentsList"></div>
+      </div>
+    </dialog>
+
+    <dialog id="profileDialog" class="modal small-modal profile-modal">
+      <form id="profileForm" class="modal-shell">
+        <button class="modal-close" type="button" data-close-profile aria-label="Tutup">×</button>
+        <h2>Profil belajar</h2>
+        <div class="profile-photo-editor">
+          <div class="profile-photo-preview-wrap">
+            <div class="profile-photo-preview" id="profilePhotoPreview" aria-hidden="true">BR</div>
+            <button class="profile-photo-pencil" id="profilePhotoEdit" type="button" aria-label="Atur posisi dan ukuran foto" title="Atur foto">✎</button>
+          </div>
+          <div class="profile-photo-controls">
+            <strong>Foto profil</strong>
+            <span>JPG, PNG, atau WEBP · maksimal 5 MB</span>
+            <div>
+              <label class="ghost-button profile-photo-button" for="profilePhotoInput">Pilih foto</label>
+              <input id="profilePhotoInput" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+              <button class="text-button profile-photo-remove hidden" id="profilePhotoRemove" type="button">Hapus foto</button>
+            </div>
+          </div>
+          <div class="profile-photo-crop-editor hidden" id="profilePhotoCropEditor">
+            <div class="profile-photo-crop-area" id="profilePhotoCropArea" aria-label="Geser foto untuk mengatur posisinya">
+              <img id="profilePhotoCropImage" alt="Preview pengaturan foto profil" draggable="false">
+              <span class="crop-guide" aria-hidden="true"></span>
+            </div>
+            <p>Geser fotonya sesuka kamu. Scroll atau gunakan −/+ untuk mengatur ukuran.</p>
+            <div class="profile-crop-controls">
+              <button type="button" id="profilePhotoZoomOut" aria-label="Perkecil foto">−</button>
+              <button type="button" id="profilePhotoCenter">Tengah</button>
+              <button type="button" id="profilePhotoZoomIn" aria-label="Perbesar foto">+</button>
+              <button type="button" id="profilePhotoEditDone">Selesai</button>
+            </div>
+          </div>
+        </div>
+        <label>Nama panggilan<input id="profileNameInput" required maxlength="80"></label>
+        <label>Target harian (menit)<input id="profileGoalInput" type="number" min="5" max="240" required></label>
+        <div class="profile-footer">
+          <div class="system-pill" id="systemPill" role="status"><span class="profile-api-label">API</span><i id="aiDot" aria-hidden="true"></i><span id="aiStatus">Memeriksa API…</span></div>
+          <button class="primary-button" id="profileSaveButton" type="submit">Simpan profil</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="noteDialog" class="modal note-modal">
+      <div class="modal-shell">
+        <button class="modal-close" type="button" data-close-note aria-label="Tutup">×</button>
+        <p class="eyebrow">CATATAN FINAL OTOMATIS</p>
+        <h2 id="noteTitle">Catatan lengkap</h2>
+        <p>Sudah berisi konsep, rumus, contoh terjawab, kesalahan personal, active recall, dan sumber.</p>
+        <article id="noteContent" class="note-content"></article>
+        <div class="note-actions">
+          <a id="noteDownload" class="primary-button" href="#" download>Unduh Markdown</a>
+          <select id="noteExportFormat" aria-label="Format catatan">
+            <option value="pdf">PDF</option><option value="pptx">PowerPoint</option>
+            <option value="docx">Word</option><option value="html">HTML</option>
+          </select>
+          <button id="noteExport" class="primary-button" type="button">Unduh format</button>
+          <button class="ghost-button" type="button" data-close-note>Selesai membaca</button>
+        </div>
+      </div>
+    </dialog>
+
+    <button id="assistantToggle" class="assistant-fab" type="button" aria-label="Tutor Assistant" aria-controls="assistantPanel" aria-expanded="false">
+      <span class="assistant-fab-icon">AI</span><span>Tutor Assistant</span>
+    </button>
+    <aside id="assistantPanel" class="assistant-panel" aria-label="AI Tutor Assistant">
+      <header class="assistant-header">
+        <div class="tutor-title"><span class="brand-mark" aria-hidden="true"></span><h2>Tutor</h2></div>
+        <div class="assistant-header-actions">
+          <button id="tutorMemoryButton" type="button" aria-label="Buka memori belajar" title="Memori belajar">Memori</button>
+          <button id="assistantWide" type="button" aria-label="Lebarkan AI Assistant" aria-pressed="false" title="Mode lebar">⤢</button>
+          <button id="assistantClose" type="button" aria-label="Tutup AI Assistant">×</button>
+        </div>
+      </header>
+      <div class="assistant-status" style="display:none"><i id="assistantDot"></i><span id="assistantStatus">Memeriksa koneksi AI…</span></div>
+      <div id="assistantContext" class="assistant-context" style="display:none">Konteks: dashboard</div>
+      <div id="assistantMessages" class="assistant-messages" aria-live="polite"></div>
+      <div class="assistant-footer-bar">
+        <div id="assistantTools" class="assistant-tools is-collapsed">
+          <button id="assistantToolsToggle" class="assistant-tools-toggle" type="button" aria-expanded="false" aria-controls="assistantQuickActions">
+            <span>Ide pertanyaan</span><span class="assistant-tools-toggle-icon" aria-hidden="true">⌃</span>
+          </button>
+          <div id="assistantQuickActions" class="assistant-quick-actions" role="group" aria-label="Ide pertanyaan">
+          <button type="button" data-assistant-prompt="Jelaskan konsep aktif secara Socratic tanpa langsung memberi jawaban soal.">Jelaskan konsep</button>
+          <button type="button" data-assistant-prompt="Buatkan satu soal baru yang adaptif untuk topik aktif.">Soal baru</button>
+          <button type="button" data-assistant-prompt="Buka dan baca sumber resmi topik aktif. Ringkas cakupannya dan sertakan halaman yang benar-benar diperiksa.">Baca sumber</button>
+          <button type="button" data-assistant-prompt="Analisis progres dan tentukan kelemahan utama saya sekarang.">Analisis progres</button>
+            <button type="button" data-assistant-prompt="Ganti soal aktif dengan variasi baru pada konsep yang sama.">Ganti soal</button>
+            <button type="button" data-assistant-prompt="Bandingkan progres saya dengan tujuan pada sumber resmi, lalu tentukan langkah belajar berikutnya.">Rencana belajar</button>
+            <button type="button" data-assistant-prompt="Cek konversi 36 km/jam menjadi m/s memakai validator satuan.">Cek satuan</button>
+            <button type="button" data-assistant-prompt="Setarakan H2 + O2 -> H2O dan jelaskan tanpa melewatkan pemeriksaan validator.">Cek reaksi</button>
+          </div>
+        </div>
+        <div class="assistant-output-tools">
+          <label for="assistantExportFormat">Ekspor</label>
+          <select id="assistantExportFormat" aria-label="Format output AI">
+            <option value="pdf">PDF</option>
+            <option value="pptx">PowerPoint</option>
+            <option value="docx">Word</option>
+            <option value="html">HTML</option>
+          </select>
+          <button id="assistantExport" type="button" aria-label="Unduh jawaban AI" title="Unduh jawaban AI" disabled>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <form id="assistantForm" class="assistant-form">
+        <div id="assistantAttachmentPreview" class="assistant-attachment-preview hidden"></div>
+        <div class="assistant-compose">
+          <textarea id="assistantInput" aria-label="Pertanyaan untuk Tutor" rows="2" placeholder="Tanya apa yang mau lo pelajari…"></textarea>
+          <div class="tutor-compose-actions">
+            <label class="assistant-attach-button" title="Lampirkan file">
+              <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 13 7-7a3 3 0 0 1 4 4L9 20a5 5 0 0 1-7-7L13 2"/><path d="m6 15 8-8"/></svg>
+              <span class="visually-hidden">Lampirkan file</span>
+              <input id="assistantFileInput" type="file" accept=".jpg,.jpeg,.png,.webp,.pdf,.docx,.pptx,.html,.htm,image/jpeg,image/png,image/webp,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/html" class="tutor-file-input">
+            </label>
+            <label class="tutor-material" title="Sertakan teks materi dan catatan yang sedang dibuka"><input id="tutorIncludeMaterial" type="checkbox" checked> Sertakan materi</label>
+            <button id="assistantSend" class="primary-button" type="submit">Kirim</button>
+          </div>
+        </div>
+      </form>
+    </aside>
+
+    <div id="shelfReaction" hidden>
+      <div class="shelf-reaction-art" aria-hidden="true"></div>
+      <p>Dibaca woi,<br>bukan maenin gw!</p>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="/static/chapter-examples.js?v=1" defer></script>
+    <script src="/static/chapter-mascots.js?v=10" defer></script>
+    <script src="/static/app.js?v=atlas-20" defer></script>
+    <script src="/static/placement.js?v=9" defer></script>
+    <script src="/static/jalur.js?v=9" defer></script>
+    <script src="/static/library.js?v=sibi-43" defer></script>
+    <script src="/static/free-study.js?v=6" defer></script>
+    <script src="/static/tutor-memory.js?v=4" defer></script>
+  </body>
+</html>

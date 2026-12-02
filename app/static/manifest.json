@@ -1,0 +1,17 @@
+{
+  "name": "JUL.CO",
+  "short_name": "JUL.CO",
+  "description": "Sistem belajar aktif dengan tutor Socratic dan review adaptif.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#11120f",
+  "theme_color": "#d5ff4f",
+  "icons": [
+    {
+      "src": "/static/brand/julco-mark.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

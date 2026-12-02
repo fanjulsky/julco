@@ -1,0 +1,1197 @@
+{
+  "versi": "1.0",
+  "kurikulum": {
+    "id": "kurikulum-ai",
+    "versi": "1.2"
+  },
+  "cakupan": [
+    "f0",
+    "f1"
+  ],
+  "pengaturan_feed": {
+    "sesi_maks_kartu": 20,
+    "sesi_maks_menit": 15,
+    "pesan_akhir_sesi": "Mantap, sesi feed selesai. Sekarang buka proyek lu dan ngoding.",
+    "minimal_kartu_aktif": 0.5,
+    "urutan_prioritas": [
+      "recall_jatuh_tempo",
+      "subtopik_lemah",
+      "modul_aktif",
+      "review_acak"
+    ],
+    "jadwal_recall_hari": [
+      1,
+      7,
+      30
+    ],
+    "acak_tipe_kartu": true,
+    "xp": {
+      "konsep": 2,
+      "kuis": 5,
+      "tebak_output": 5,
+      "cari_bug": 8,
+      "recall": 8,
+      "challenge": 15
+    },
+    "notifikasi_maks_per_hari": 1
+  },
+  "tipe_kartu": {
+    "konsep": "Satu konsep dalam 1–2 kalimat. Dibaca, tidak dijawab.",
+    "kuis": "Pilihan ganda. jawaban = indeks opsi (mulai 0).",
+    "tebak_output": "Tebak output kode. jawaban = indeks opsi.",
+    "cari_bug": "Jelaskan bug dengan kata-kata sendiri, dinilai AI terhadap kunci_jawaban.",
+    "recall": "Jawab bebas, dinilai AI terhadap poin_kunci.",
+    "challenge": "Tulis kode sendiri di editor. AI menilai, tidak boleh menulis kode."
+  },
+  "statistik": {
+    "jumlah_kartu": 60,
+    "kartu_aktif": 48,
+    "proporsi_aktif": 0.8
+  },
+  "kartu": [
+    {
+      "id": "k-0.1-1",
+      "fase_id": "f0",
+      "modul_id": "0.1",
+      "modul_judul": "AI, ML, DL, generative AI, LLM",
+      "tipe": "konsep",
+      "durasi_detik": 30,
+      "teks": "AI ⊃ machine learning ⊃ deep learning. Generative AI adalah model yang menghasilkan konten baru. LLM adalah generative AI untuk teks, dibangun dengan Transformer.",
+      "pelajari_lengkap": {
+        "judul": "OpenAI Academy — AI Foundations, Applied AI Foundations, Agents and Workflows",
+        "url": "https://openai.com/academy/"
+      }
+    },
+    {
+      "id": "k-0.1-2",
+      "fase_id": "f0",
+      "modul_id": "0.1",
+      "modul_judul": "AI, ML, DL, generative AI, LLM",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "ChatGPT paling tepat digolongkan sebagai…",
+      "opsi": [
+        "Sistem pakar berbasis aturan",
+        "LLM, bagian dari generative AI dan deep learning",
+        "Model ML klasik seperti random forest",
+        "Bukan AI, cuma mesin pencari"
+      ],
+      "jawaban": 1,
+      "penjelasan": "ChatGPT adalah LLM: neural network Transformer (deep learning) yang menghasilkan teks baru (generative AI).",
+      "pelajari_lengkap": {
+        "judul": "OpenAI Academy — AI Foundations, Applied AI Foundations, Agents and Workflows",
+        "url": "https://openai.com/academy/"
+      }
+    },
+    {
+      "id": "k-0.1-3",
+      "fase_id": "f0",
+      "modul_id": "0.1",
+      "modul_judul": "AI, ML, DL, generative AI, LLM",
+      "tipe": "recall",
+      "durasi_detik": 60,
+      "soal": "Jelaskan dalam 1–2 kalimat beda machine learning dan deep learning.",
+      "poin_kunci": [
+        "ML belajar pola dari data, bukan dari aturan yang ditulis manual",
+        "Deep learning adalah ML yang memakai neural network berlapis banyak",
+        "Deep learning bisa belajar fitur sendiri dari data mentah"
+      ],
+      "dinilai_ai": true,
+      "pelajari_lengkap": {
+        "judul": "OpenAI Academy — AI Foundations, Applied AI Foundations, Agents and Workflows",
+        "url": "https://openai.com/academy/"
+      }
+    },
+    {
+      "id": "k-0.2-1",
+      "fase_id": "f0",
+      "modul_id": "0.2",
+      "modul_judul": "Konsep dasar LLM",
+      "tipe": "konsep",
+      "durasi_detik": 30,
+      "teks": "Token adalah potongan teks yang diproses model, bisa satu kata, sebagian kata, atau tanda baca. Context window adalah batas jumlah token yang bisa dilihat model sekaligus, termasuk prompt dan jawabannya.",
+      "pelajari_lengkap": {
+        "judul": "OpenAI Academy — AI Foundations, Applied AI Foundations, Agents and Workflows",
+        "url": "https://openai.com/academy/"
+      }
+    },
+    {
+      "id": "k-0.2-2",
+      "fase_id": "f0",
+      "modul_id": "0.2",
+      "modul_judul": "Konsep dasar LLM",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Temperature 0 membuat model cenderung…",
+      "opsi": [
+        "Menjawab lebih kreatif dan acak",
+        "Memilih token paling mungkin, jadi jawaban lebih konsisten",
+        "Menolak menjawab",
+        "Memakai context window lebih besar"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Temperature mengatur keacakan sampling. Makin rendah, makin sering model memilih token dengan probabilitas tertinggi.",
+      "pelajari_lengkap": {
+        "judul": "OpenAI Academy — AI Foundations, Applied AI Foundations, Agents and Workflows",
+        "url": "https://openai.com/academy/"
+      }
+    },
+    {
+      "id": "k-0.2-3",
+      "fase_id": "f0",
+      "modul_id": "0.2",
+      "modul_judul": "Konsep dasar LLM",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Halusinasi pada LLM artinya…",
+      "opsi": [
+        "Model berhenti di tengah jawaban",
+        "Model menghasilkan informasi yang terdengar meyakinkan tapi salah atau tidak berdasar",
+        "Model menjawab dalam bahasa lain",
+        "Model terlalu lambat"
+      ],
+      "jawaban": 1,
+      "penjelasan": "LLM memprediksi teks yang masuk akal, bukan mengecek fakta. Karena itu jawaban yang salah bisa terdengar sangat yakin.",
+      "pelajari_lengkap": {
+        "judul": "OpenAI Academy — AI Foundations, Applied AI Foundations, Agents and Workflows",
+        "url": "https://openai.com/academy/"
+      }
+    },
+    {
+      "id": "k-0.3-1",
+      "fase_id": "f0",
+      "modul_id": "0.3",
+      "modul_judul": "Siklus hidup model",
+      "tipe": "konsep",
+      "durasi_detik": 30,
+      "teks": "Training: model belajar dari data dan bobotnya berubah. Inference: model dipakai menjawab, bobotnya tetap. Fine-tuning: training lanjutan di data khusus. RAG: model tetap sama, tapi diberi dokumen relevan saat menjawab.",
+      "pelajari_lengkap": {
+        "judul": "Google — Introduction to Machine Learning",
+        "url": "https://developers.google.com/machine-learning/intro-to-ml"
+      }
+    },
+    {
+      "id": "k-0.3-2",
+      "fase_id": "f0",
+      "modul_id": "0.3",
+      "modul_judul": "Siklus hidup model",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Chatbot kampus harus menjawab dari peraturan akademik yang sering berubah. Pendekatan paling cocok?",
+      "opsi": [
+        "Training model dari nol",
+        "Fine-tuning setiap ada perubahan",
+        "RAG: ambil dokumen peraturan terbaru saat menjawab",
+        "Naikkan temperature"
+      ],
+      "jawaban": 2,
+      "penjelasan": "RAG cukup memperbarui dokumennya tanpa melatih ulang model, dan jawabannya bisa mengutip sumber.",
+      "pelajari_lengkap": {
+        "judul": "Google — Introduction to Machine Learning",
+        "url": "https://developers.google.com/machine-learning/intro-to-ml"
+      }
+    },
+    {
+      "id": "k-0.3-3",
+      "fase_id": "f0",
+      "modul_id": "0.3",
+      "modul_judul": "Siklus hidup model",
+      "tipe": "recall",
+      "durasi_detik": 60,
+      "soal": "Kapan lebih baik fine-tuning, dan kapan lebih baik RAG?",
+      "poin_kunci": [
+        "Fine-tuning untuk mengubah gaya, format, atau perilaku model",
+        "RAG untuk pengetahuan yang sering berubah atau perlu dikutip",
+        "RAG tidak mengubah bobot model"
+      ],
+      "dinilai_ai": true,
+      "pelajari_lengkap": {
+        "judul": "Google — Introduction to Machine Learning",
+        "url": "https://developers.google.com/machine-learning/intro-to-ml"
+      }
+    },
+    {
+      "id": "k-0.4-1",
+      "fase_id": "f0",
+      "modul_id": "0.4",
+      "modul_judul": "Agents dan risiko AI",
+      "tipe": "konsep",
+      "durasi_detik": 30,
+      "teks": "Agent = LLM + tools + loop. Polanya: berpikir → memilih aksi (memanggil tool) → membaca hasil → ulangi sampai tugas selesai.",
+      "pelajari_lengkap": {
+        "judul": "OpenAI Academy — AI Foundations, Applied AI Foundations, Agents and Workflows",
+        "url": "https://openai.com/academy/"
+      }
+    },
+    {
+      "id": "k-0.4-2",
+      "fase_id": "f0",
+      "modul_id": "0.4",
+      "modul_judul": "Agents dan risiko AI",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Agent boleh membaca email dan mengirim balasan otomatis. Risiko terbesarnya?",
+      "opsi": [
+        "Jawabannya terlalu pendek",
+        "Isi email jahat bisa memerintah agent melakukan aksi yang tidak diinginkan (prompt injection)",
+        "Agent jadi lebih lambat",
+        "Token jadi lebih murah"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Teks dari luar bisa berisi instruksi tersembunyi. Aksi berisiko seperti mengirim email sebaiknya butuh persetujuan manusia.",
+      "pelajari_lengkap": {
+        "judul": "OpenAI Academy — AI Foundations, Applied AI Foundations, Agents and Workflows",
+        "url": "https://openai.com/academy/"
+      }
+    },
+    {
+      "id": "k-0.4-3",
+      "fase_id": "f0",
+      "modul_id": "0.4",
+      "modul_judul": "Agents dan risiko AI",
+      "tipe": "recall",
+      "durasi_detik": 60,
+      "soal": "Sebutkan dua batasan AI generatif yang perlu diingat saat memakainya.",
+      "poin_kunci": [
+        "Bisa berhalusinasi",
+        "Pengetahuan terbatas sampai tanggal tertentu",
+        "Bisa bias",
+        "Rentan prompt injection",
+        "Tidak benar-benar memverifikasi fakta"
+      ],
+      "dinilai_ai": true,
+      "pelajari_lengkap": {
+        "judul": "OpenAI Academy — AI Foundations, Applied AI Foundations, Agents and Workflows",
+        "url": "https://openai.com/academy/"
+      }
+    },
+    {
+      "id": "k-0.5-1",
+      "fase_id": "f0",
+      "modul_id": "0.5",
+      "modul_judul": "Computational thinking",
+      "tipe": "konsep",
+      "durasi_detik": 30,
+      "teks": "Computational thinking punya empat pilar: decomposition (memecah masalah), pattern recognition (mencari pola), abstraction (membuang detail yang tidak penting), dan algorithm (langkah-langkah penyelesaian).",
+      "pelajari_lengkap": {
+        "judul": "CS50x — Harvard",
+        "url": "https://cs50.harvard.edu/x/"
+      }
+    },
+    {
+      "id": "k-0.5-2",
+      "fase_id": "f0",
+      "modul_id": "0.5",
+      "modul_judul": "Computational thinking",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Memecah proyek aplikasi menjadi login, database, dan tampilan adalah contoh…",
+      "opsi": [
+        "Abstraction",
+        "Decomposition",
+        "Pattern recognition",
+        "Algorithm"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Decomposition berarti memecah masalah besar jadi bagian kecil yang bisa dikerjakan terpisah.",
+      "pelajari_lengkap": {
+        "judul": "CS50x — Harvard",
+        "url": "https://cs50.harvard.edu/x/"
+      }
+    },
+    {
+      "id": "k-0.5-3",
+      "fase_id": "f0",
+      "modul_id": "0.5",
+      "modul_judul": "Computational thinking",
+      "tipe": "challenge",
+      "durasi_detik": 90,
+      "bahasa": "pseudocode",
+      "tugas": "Tulis pseudocode untuk mencari angka terbesar dari sebuah daftar angka.",
+      "contoh_solusi": "terbesar ← angka pertama\nuntuk setiap angka x di daftar:\n    jika x > terbesar: terbesar ← x\nkembalikan terbesar",
+      "dinilai_ai": true,
+      "ai_boleh_menulis_kode": false,
+      "pelajari_lengkap": {
+        "judul": "CS50x — Harvard",
+        "url": "https://cs50.harvard.edu/x/"
+      }
+    },
+    {
+      "id": "k-1.1-1",
+      "fase_id": "f1",
+      "modul_id": "1.1",
+      "modul_judul": "Dasar Python",
+      "tipe": "tebak_output",
+      "durasi_detik": 45,
+      "bahasa": "python",
+      "soal": "Apa output kode ini?",
+      "kode": "print(7 // 2, 7 % 2, 7 / 2)",
+      "opsi": [
+        "3 1 3.5",
+        "3.5 1 3",
+        "3 1 3",
+        "4 1 3.5"
+      ],
+      "jawaban": 0,
+      "penjelasan": "// adalah pembagian bulat, % sisa bagi, dan / pembagian biasa yang selalu menghasilkan float.",
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.1-2",
+      "fase_id": "f1",
+      "modul_id": "1.1",
+      "modul_judul": "Dasar Python",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Apa hasil type(\"5\")?",
+      "opsi": [
+        "int",
+        "str",
+        "float",
+        "bool"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Apa pun di dalam tanda kutip adalah string, termasuk angka.",
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.1-3",
+      "fase_id": "f1",
+      "modul_id": "1.1",
+      "modul_judul": "Dasar Python",
+      "tipe": "recall",
+      "durasi_detik": 60,
+      "soal": "Apa beda = dan == di Python?",
+      "poin_kunci": [
+        "= untuk memberi nilai ke variabel (assignment)",
+        "== untuk membandingkan apakah dua nilai sama",
+        "== menghasilkan True atau False"
+      ],
+      "dinilai_ai": true,
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.2-1",
+      "fase_id": "f1",
+      "modul_id": "1.2",
+      "modul_judul": "Alur program",
+      "tipe": "tebak_output",
+      "durasi_detik": 45,
+      "bahasa": "python",
+      "soal": "Apa output kode ini?",
+      "kode": "for i in range(1, 6, 2):\n    print(i, end=\" \")",
+      "opsi": [
+        "1 2 3 4 5",
+        "1 3 5",
+        "1 3 5 7",
+        "2 4 6"
+      ],
+      "jawaban": 1,
+      "penjelasan": "range(mulai, berhenti, langkah): mulai dari 1, naik 2, berhenti sebelum 6.",
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.2-2",
+      "fase_id": "f1",
+      "modul_id": "1.2",
+      "modul_judul": "Alur program",
+      "tipe": "cari_bug",
+      "durasi_detik": 60,
+      "bahasa": "python",
+      "soal": "Temukan bug-nya.",
+      "kode": "def rata_rata(nilai):\n    total = 0\n    for n in nilai:\n        total += n\n        return total / len(nilai)",
+      "kunci_jawaban": "return ada di dalam loop, jadi fungsi berhenti setelah elemen pertama. Pindahkan return sejajar dengan for.",
+      "penjelasan": "Indentasi menentukan blok di Python. return yang ikut menjorok masuk ke dalam loop.",
+      "dinilai_ai": true,
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.2-3",
+      "fase_id": "f1",
+      "modul_id": "1.2",
+      "modul_judul": "Alur program",
+      "tipe": "tebak_output",
+      "durasi_detik": 45,
+      "bahasa": "python",
+      "soal": "Apa output kode ini?",
+      "kode": "x = 10\ndef ubah():\n    x = 5\nubah()\nprint(x)",
+      "opsi": [
+        "5",
+        "10",
+        "Error",
+        "None"
+      ],
+      "jawaban": 1,
+      "penjelasan": "x = 5 di dalam fungsi membuat variabel lokal baru. x global tetap 10.",
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.3-1",
+      "fase_id": "f1",
+      "modul_id": "1.3",
+      "modul_judul": "Koleksi data",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Struktur data paling cocok untuk menyimpan item unik dan mengecek keanggotaan dengan cepat?",
+      "opsi": [
+        "list",
+        "tuple",
+        "set",
+        "string"
+      ],
+      "jawaban": 2,
+      "penjelasan": "set otomatis membuang duplikat, dan pengecekan `x in set` rata-rata O(1).",
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.3-2",
+      "fase_id": "f1",
+      "modul_id": "1.3",
+      "modul_judul": "Koleksi data",
+      "tipe": "tebak_output",
+      "durasi_detik": 45,
+      "bahasa": "python",
+      "soal": "Apa output kode ini?",
+      "kode": "a = [1, 2, 3]\nb = a\nb.append(4)\nprint(a)",
+      "opsi": [
+        "[1, 2, 3]",
+        "[1, 2, 3, 4]",
+        "[4]",
+        "Error"
+      ],
+      "jawaban": 1,
+      "penjelasan": "b = a tidak menyalin list. a dan b menunjuk objek yang sama, jadi perubahan lewat b terlihat di a.",
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.3-3",
+      "fase_id": "f1",
+      "modul_id": "1.3",
+      "modul_judul": "Koleksi data",
+      "tipe": "challenge",
+      "durasi_detik": 90,
+      "bahasa": "python",
+      "tugas": "Tulis fungsi hitung_kata(teks) yang mengembalikan dict berisi jumlah kemunculan setiap kata.",
+      "contoh_solusi": "def hitung_kata(teks):\n    hasil = {}\n    for kata in teks.lower().split():\n        hasil[kata] = hasil.get(kata, 0) + 1\n    return hasil",
+      "dinilai_ai": true,
+      "ai_boleh_menulis_kode": false,
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.4-1",
+      "fase_id": "f1",
+      "modul_id": "1.4",
+      "modul_judul": "File dan modul",
+      "tipe": "konsep",
+      "durasi_detik": 30,
+      "teks": "Pakai `with open(\"data.txt\") as f:` untuk membaca file. Blok with otomatis menutup file walaupun terjadi error di tengah jalan.",
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.4-2",
+      "fase_id": "f1",
+      "modul_id": "1.4",
+      "modul_judul": "File dan modul",
+      "tipe": "cari_bug",
+      "durasi_detik": 60,
+      "bahasa": "python",
+      "soal": "Temukan bug-nya.",
+      "kode": "try:\n    angka = int(input(\"Angka: \"))\nexcept:\n    print(\"Salah input\")",
+      "kunci_jawaban": "except tanpa jenis error menangkap semua exception, termasuk Ctrl+C. Seharusnya `except ValueError:`.",
+      "penjelasan": "Tangkap hanya error yang memang kamu harapkan, supaya bug lain tidak tersembunyi.",
+      "dinilai_ai": true,
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.4-3",
+      "fase_id": "f1",
+      "modul_id": "1.4",
+      "modul_judul": "File dan modul",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Setelah `from math import sqrt`, cara memanggil fungsinya adalah…",
+      "opsi": [
+        "math.sqrt(16)",
+        "sqrt(16)",
+        "math(sqrt, 16)",
+        "import sqrt(16)"
+      ],
+      "jawaban": 1,
+      "penjelasan": "from … import … membawa nama fungsi langsung ke namespace, jadi tidak perlu awalan math.",
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.5-1",
+      "fase_id": "f1",
+      "modul_id": "1.5",
+      "modul_judul": "Tools developer",
+      "tipe": "konsep",
+      "durasi_detik": 30,
+      "teks": "Alur dasar Git: ubah file → `git add` (siapkan perubahan) → `git commit -m \"pesan\"` (simpan snapshot) → `git push` (kirim ke GitHub).",
+      "pelajari_lengkap": {
+        "judul": "The Missing Semester — MIT",
+        "url": "https://missing.csail.mit.edu/"
+      }
+    },
+    {
+      "id": "k-1.5-2",
+      "fase_id": "f1",
+      "modul_id": "1.5",
+      "modul_judul": "Tools developer",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Perintah untuk melihat file mana saja yang berubah dan belum di-commit?",
+      "opsi": [
+        "git log",
+        "git status",
+        "git push",
+        "git clone"
+      ],
+      "jawaban": 1,
+      "penjelasan": "git status menampilkan file yang diubah, yang sudah di-add, dan yang belum dilacak.",
+      "pelajari_lengkap": {
+        "judul": "The Missing Semester — MIT",
+        "url": "https://missing.csail.mit.edu/"
+      }
+    },
+    {
+      "id": "k-1.5-3",
+      "fase_id": "f1",
+      "modul_id": "1.5",
+      "modul_judul": "Tools developer",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Kenapa setiap project Python sebaiknya punya virtual environment?",
+      "opsi": [
+        "Supaya Python lebih cepat",
+        "Supaya dependensi tiap project terisolasi dan versinya tidak bentrok",
+        "Supaya bisa jalan tanpa internet",
+        "Supaya kode otomatis ter-commit"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Project A bisa butuh library versi 1, project B butuh versi 2. venv memisahkan keduanya.",
+      "pelajari_lengkap": {
+        "judul": "The Missing Semester — MIT",
+        "url": "https://missing.csail.mit.edu/"
+      }
+    },
+    {
+      "id": "k-1.6-1",
+      "fase_id": "f1",
+      "modul_id": "1.6",
+      "modul_judul": "Web API",
+      "tipe": "konsep",
+      "durasi_detik": 30,
+      "teks": "HTTP method: GET ambil data, POST kirim data baru, PUT/PATCH ubah, DELETE hapus. Status code: 2xx sukses, 4xx kesalahan dari sisi client, 5xx kesalahan server.",
+      "pelajari_lengkap": {
+        "judul": "CS50x — Harvard",
+        "url": "https://cs50.harvard.edu/x/"
+      }
+    },
+    {
+      "id": "k-1.6-2",
+      "fase_id": "f1",
+      "modul_id": "1.6",
+      "modul_judul": "Web API",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "API LLM membalas status 429. Artinya…",
+      "opsi": [
+        "Server mati",
+        "Terlalu banyak request, kena rate limit",
+        "Data tidak ditemukan",
+        "Sukses"
+      ],
+      "jawaban": 1,
+      "penjelasan": "429 Too Many Requests. Solusinya: tunggu lalu coba lagi dengan exponential backoff.",
+      "pelajari_lengkap": {
+        "judul": "CS50x — Harvard",
+        "url": "https://cs50.harvard.edu/x/"
+      }
+    },
+    {
+      "id": "k-1.6-3",
+      "fase_id": "f1",
+      "modul_id": "1.6",
+      "modul_judul": "Web API",
+      "tipe": "recall",
+      "durasi_detik": 60,
+      "soal": "Kenapa API key disimpan di environment variable, bukan ditulis langsung di kode?",
+      "poin_kunci": [
+        "Supaya tidak ikut ter-commit ke GitHub dan bocor",
+        "Supaya bisa beda antara laptop dan server tanpa ubah kode",
+        "Kunci yang bocor bisa dipakai orang lain dan menghabiskan saldo"
+      ],
+      "dinilai_ai": true,
+      "pelajari_lengkap": {
+        "judul": "CS50x — Harvard",
+        "url": "https://cs50.harvard.edu/x/"
+      }
+    },
+    {
+      "id": "k-1.7-1",
+      "fase_id": "f1",
+      "modul_id": "1.7",
+      "modul_judul": "OOP",
+      "tipe": "tebak_output",
+      "durasi_detik": 45,
+      "bahasa": "python",
+      "soal": "Apa output kode ini?",
+      "kode": "class Kucing:\n    def __init__(self, nama):\n        self.nama = nama\n    def suara(self):\n        return f\"{self.nama}: meong\"\n\nk = Kucing(\"Mochi\")\nprint(k.suara())",
+      "opsi": [
+        "meong",
+        "Mochi: meong",
+        "self.nama: meong",
+        "Error"
+      ],
+      "jawaban": 1,
+      "penjelasan": "__init__ menyimpan nama ke objek, lalu suara() memakainya lewat self.",
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.7-2",
+      "fase_id": "f1",
+      "modul_id": "1.7",
+      "modul_judul": "OOP",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "\"Mobil punya Mesin\" paling tepat dimodelkan dengan…",
+      "opsi": [
+        "Inheritance: Mobil turunan Mesin",
+        "Composition: Mobil menyimpan objek Mesin",
+        "Global variable",
+        "Decorator"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Hubungan \"punya\" = composition. Inheritance untuk hubungan \"adalah\", misalnya Mobil adalah Kendaraan.",
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.7-3",
+      "fase_id": "f1",
+      "modul_id": "1.7",
+      "modul_judul": "OOP",
+      "tipe": "recall",
+      "durasi_detik": 60,
+      "soal": "Apa fungsi self di method sebuah class?",
+      "poin_kunci": [
+        "Menunjuk objek yang sedang memanggil method",
+        "Dipakai untuk mengakses atribut dan method milik objek itu",
+        "Otomatis diisi Python saat method dipanggil"
+      ],
+      "dinilai_ai": true,
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.8-1",
+      "fase_id": "f1",
+      "modul_id": "1.8",
+      "modul_judul": "Algoritma",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Kompleksitas binary search pada list yang sudah terurut?",
+      "opsi": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n²)"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Setiap langkah membuang separuh data, jadi jumlah langkahnya log₂ n.",
+      "pelajari_lengkap": {
+        "judul": "CS50x — Harvard",
+        "url": "https://cs50.harvard.edu/x/"
+      }
+    },
+    {
+      "id": "k-1.8-2",
+      "fase_id": "f1",
+      "modul_id": "1.8",
+      "modul_judul": "Algoritma",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Mana yang rata-rata paling cepat untuk mengecek apakah x ada di koleksi berisi 1 juta item?",
+      "opsi": [
+        "x in list",
+        "x in set",
+        "Sama saja",
+        "Loop manual di list"
+      ],
+      "jawaban": 1,
+      "penjelasan": "set memakai hash table, rata-rata O(1). list harus dicek satu per satu, O(n).",
+      "pelajari_lengkap": {
+        "judul": "CS50x — Harvard",
+        "url": "https://cs50.harvard.edu/x/"
+      }
+    },
+    {
+      "id": "k-1.8-3",
+      "fase_id": "f1",
+      "modul_id": "1.8",
+      "modul_judul": "Algoritma",
+      "tipe": "tebak_output",
+      "durasi_detik": 45,
+      "bahasa": "python",
+      "soal": "Apa output kode ini?",
+      "kode": "def f(n):\n    if n == 0:\n        return 0\n    return n + f(n - 1)\n\nprint(f(4))",
+      "opsi": [
+        "4",
+        "10",
+        "24",
+        "0"
+      ],
+      "jawaban": 1,
+      "penjelasan": "f(4) = 4 + 3 + 2 + 1 + 0 = 10.",
+      "pelajari_lengkap": {
+        "judul": "CS50x — Harvard",
+        "url": "https://cs50.harvard.edu/x/"
+      }
+    },
+    {
+      "id": "k-1.9-1",
+      "fase_id": "f1",
+      "modul_id": "1.9",
+      "modul_judul": "Kualitas kode",
+      "tipe": "konsep",
+      "durasi_detik": 30,
+      "teks": "Unit test menguji satu fungsi kecil secara terisolasi. Kalau test gagal setelah kode diubah, kamu langsung tahu bagian mana yang rusak.",
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.9-2",
+      "fase_id": "f1",
+      "modul_id": "1.9",
+      "modul_judul": "Kualitas kode",
+      "tipe": "cari_bug",
+      "durasi_detik": 60,
+      "bahasa": "python",
+      "soal": "Temukan bug-nya.",
+      "kode": "def test_tambah():\n    hasil = tambah(2, 3)\n    assert hasil = 5",
+      "kunci_jawaban": "assert memakai = (assignment), seharusnya == (perbandingan). Kode ini SyntaxError.",
+      "penjelasan": "assert butuh ekspresi yang bernilai True/False.",
+      "dinilai_ai": true,
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.9-3",
+      "fase_id": "f1",
+      "modul_id": "1.9",
+      "modul_judul": "Kualitas kode",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Kelebihan logging dibanding print untuk aplikasi yang sudah jalan?",
+      "opsi": [
+        "Logging lebih cepat dibaca",
+        "Logging punya level (DEBUG, INFO, ERROR) dan bisa diatur atau disimpan ke file tanpa menghapus kode",
+        "print tidak bisa menampilkan angka",
+        "Tidak ada bedanya"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Level logging bisa dinaikkan di produksi supaya cuma error yang tercatat.",
+      "pelajari_lengkap": {
+        "judul": "CS50P — Harvard",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    },
+    {
+      "id": "k-1.10-1",
+      "fase_id": "f1",
+      "modul_id": "1.10",
+      "modul_judul": "Database",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Apa hasil query ini?",
+      "opsi": [
+        "Skor tertinggi per kelas",
+        "Rata-rata skor per kelas",
+        "Jumlah siswa per kelas",
+        "Semua baris diurutkan per kelas"
+      ],
+      "jawaban": 1,
+      "penjelasan": "GROUP BY mengelompokkan per kelas, lalu AVG menghitung rata-rata skor tiap kelompok.",
+      "kode": "SELECT kelas, AVG(skor) FROM nilai GROUP BY kelas;",
+      "pelajari_lengkap": {
+        "judul": "CS50 SQL",
+        "url": "https://cs50.harvard.edu/sql/"
+      }
+    },
+    {
+      "id": "k-1.10-2",
+      "fase_id": "f1",
+      "modul_id": "1.10",
+      "modul_judul": "Database",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Beda WHERE dan HAVING?",
+      "opsi": [
+        "Sama saja",
+        "WHERE menyaring baris sebelum dikelompokkan, HAVING menyaring hasil setelah GROUP BY",
+        "HAVING hanya untuk teks",
+        "WHERE hanya untuk angka"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Contoh: HAVING AVG(skor) > 80 untuk menyaring kelas, bukan baris siswa.",
+      "pelajari_lengkap": {
+        "judul": "CS50 SQL",
+        "url": "https://cs50.harvard.edu/sql/"
+      }
+    },
+    {
+      "id": "k-1.10-3",
+      "fase_id": "f1",
+      "modul_id": "1.10",
+      "modul_judul": "Database",
+      "tipe": "challenge",
+      "durasi_detik": 90,
+      "bahasa": "sql",
+      "tugas": "Tulis query untuk menampilkan 5 siswa dengan skor tertinggi dari tabel nilai(nama, skor).",
+      "contoh_solusi": "SELECT nama, skor FROM nilai ORDER BY skor DESC LIMIT 5;",
+      "dinilai_ai": true,
+      "ai_boleh_menulis_kode": false,
+      "pelajari_lengkap": {
+        "judul": "CS50 SQL",
+        "url": "https://cs50.harvard.edu/sql/"
+      }
+    },
+    {
+      "id": "k-1.11-1",
+      "fase_id": "f1",
+      "modul_id": "1.11",
+      "modul_judul": "NumPy, pandas, dan visualisasi data",
+      "tipe": "tebak_output",
+      "durasi_detik": 45,
+      "bahasa": "python",
+      "soal": "Apa output kode ini?",
+      "kode": "import numpy as np\na = np.array([1, 2, 3])\nprint(a * 2 + 1)",
+      "opsi": [
+        "[1, 2, 3, 1, 2, 3, 1]",
+        "[3 5 7]",
+        "[2 4 6]",
+        "Error"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Operasi NumPy berlaku ke setiap elemen (vektorisasi), tanpa perlu loop.",
+      "pelajari_lengkap": {
+        "judul": "10 minutes to pandas",
+        "url": "https://pandas.pydata.org/docs/user_guide/10min.html"
+      }
+    },
+    {
+      "id": "k-1.11-2",
+      "fase_id": "f1",
+      "modul_id": "1.11",
+      "modul_judul": "NumPy, pandas, dan visualisasi data",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Apa yang dihasilkan kode pandas ini?",
+      "opsi": [
+        "Jumlah baris per kelas",
+        "Rata-rata skor per kelas",
+        "Skor diurutkan",
+        "Kelas unik"
+      ],
+      "jawaban": 1,
+      "penjelasan": "groupby mengelompokkan, lalu .mean() menghitung rata-rata kolom skor di tiap kelompok.",
+      "kode": "df.groupby(\"kelas\")[\"skor\"].mean()",
+      "pelajari_lengkap": {
+        "judul": "10 minutes to pandas",
+        "url": "https://pandas.pydata.org/docs/user_guide/10min.html"
+      }
+    },
+    {
+      "id": "k-1.11-3",
+      "fase_id": "f1",
+      "modul_id": "1.11",
+      "modul_judul": "NumPy, pandas, dan visualisasi data",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Array berbentuk (3, 1) dijumlahkan dengan array (1, 4). Bentuk hasilnya?",
+      "opsi": [
+        "(3, 1)",
+        "(1, 4)",
+        "(3, 4)",
+        "Error"
+      ],
+      "jawaban": 2,
+      "penjelasan": "Broadcasting meregangkan dimensi berukuran 1 supaya cocok, jadi hasilnya (3, 4).",
+      "pelajari_lengkap": {
+        "judul": "10 minutes to pandas",
+        "url": "https://pandas.pydata.org/docs/user_guide/10min.html"
+      }
+    },
+    {
+      "id": "k-1.12-1",
+      "fase_id": "f1",
+      "modul_id": "1.12",
+      "modul_judul": "Concurrency dan async Python",
+      "tipe": "konsep",
+      "durasi_detik": 30,
+      "teks": "asyncio cocok untuk pekerjaan I/O-bound seperti memanggil API atau membaca jaringan: sambil menunggu satu respons, program bisa menjalankan request lain.",
+      "pelajari_lengkap": {
+        "judul": "Python asyncio docs",
+        "url": "https://docs.python.org/3/library/asyncio.html"
+      }
+    },
+    {
+      "id": "k-1.12-2",
+      "fase_id": "f1",
+      "modul_id": "1.12",
+      "modul_judul": "Concurrency dan async Python",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "50 panggilan API, masing-masing butuh 1 detik, dijalankan bersamaan dengan asyncio.gather. Perkiraan waktu total?",
+      "opsi": [
+        "Sekitar 50 detik",
+        "Sekitar 1–2 detik",
+        "Sekitar 25 detik",
+        "0 detik"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Semua request menunggu bersamaan, jadi waktunya mendekati request paling lama, bukan dijumlahkan.",
+      "pelajari_lengkap": {
+        "judul": "Python asyncio docs",
+        "url": "https://docs.python.org/3/library/asyncio.html"
+      }
+    },
+    {
+      "id": "k-1.12-3",
+      "fase_id": "f1",
+      "modul_id": "1.12",
+      "modul_judul": "Concurrency dan async Python",
+      "tipe": "cari_bug",
+      "durasi_detik": 60,
+      "bahasa": "python",
+      "soal": "Temukan bug-nya.",
+      "kode": "import asyncio\n\nasync def ambil():\n    await asyncio.sleep(1)\n    return \"data\"\n\nhasil = ambil()\nprint(hasil)",
+      "kunci_jawaban": "ambil() hanya membuat coroutine object, belum dijalankan. Pakai `hasil = asyncio.run(ambil())`.",
+      "penjelasan": "Fungsi async harus di-await atau dijalankan lewat event loop.",
+      "dinilai_ai": true,
+      "pelajari_lengkap": {
+        "judul": "Python asyncio docs",
+        "url": "https://docs.python.org/3/library/asyncio.html"
+      }
+    },
+    {
+      "id": "k-1.13-1",
+      "fase_id": "f1",
+      "modul_id": "1.13",
+      "modul_judul": "Backend API",
+      "tipe": "konsep",
+      "durasi_detik": 30,
+      "teks": "Di FastAPI, model Pydantic memvalidasi data request otomatis. Data yang tidak sesuai tipe ditolak sebelum masuk ke fungsi kamu.",
+      "pelajari_lengkap": {
+        "judul": "FastAPI Tutorial — User Guide",
+        "url": "https://fastapi.tiangolo.com/tutorial/"
+      }
+    },
+    {
+      "id": "k-1.13-2",
+      "fase_id": "f1",
+      "modul_id": "1.13",
+      "modul_judul": "Backend API",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Field skor bertipe int, tapi client mengirim \"abc\". FastAPI membalas…",
+      "opsi": [
+        "200 OK",
+        "404 Not Found",
+        "422 Unprocessable Entity",
+        "500 Internal Server Error"
+      ],
+      "jawaban": 2,
+      "penjelasan": "422 berarti format data valid JSON tapi isinya gagal validasi.",
+      "pelajari_lengkap": {
+        "judul": "FastAPI Tutorial — User Guide",
+        "url": "https://fastapi.tiangolo.com/tutorial/"
+      }
+    },
+    {
+      "id": "k-1.13-3",
+      "fase_id": "f1",
+      "modul_id": "1.13",
+      "modul_judul": "Backend API",
+      "tipe": "challenge",
+      "durasi_detik": 90,
+      "bahasa": "python",
+      "tugas": "Buat endpoint GET /halo/{nama} yang mengembalikan {\"pesan\": \"Halo, <nama>\"}.",
+      "contoh_solusi": "from fastapi import FastAPI\napp = FastAPI()\n\n@app.get(\"/halo/{nama}\")\ndef halo(nama: str):\n    return {\"pesan\": f\"Halo, {nama}\"}",
+      "dinilai_ai": true,
+      "ai_boleh_menulis_kode": false,
+      "pelajari_lengkap": {
+        "judul": "FastAPI Tutorial — User Guide",
+        "url": "https://fastapi.tiangolo.com/tutorial/"
+      }
+    },
+    {
+      "id": "k-1.14-1",
+      "fase_id": "f1",
+      "modul_id": "1.14",
+      "modul_judul": "Web dasar",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Pembagian peran yang benar di halaman web?",
+      "opsi": [
+        "HTML tampilan, CSS logika, JS struktur",
+        "HTML struktur, CSS tampilan, JS perilaku",
+        "Semuanya di HTML",
+        "CSS struktur, HTML perilaku"
+      ],
+      "jawaban": 1,
+      "penjelasan": "HTML menyusun isi, CSS mengatur gaya, JavaScript membuat halaman interaktif.",
+      "pelajari_lengkap": {
+        "judul": "The Odin Project — Foundations",
+        "url": "https://www.theodinproject.com/"
+      }
+    },
+    {
+      "id": "k-1.14-2",
+      "fase_id": "f1",
+      "modul_id": "1.14",
+      "modul_judul": "Web dasar",
+      "tipe": "tebak_output",
+      "durasi_detik": 45,
+      "bahasa": "javascript",
+      "soal": "Apa output kode ini?",
+      "kode": "console.log(\"5\" + 3, \"5\" - 3)",
+      "opsi": [
+        "8 2",
+        "53 2",
+        "53 \"2\"",
+        "Error"
+      ],
+      "jawaban": 1,
+      "penjelasan": "+ dengan string berarti gabung teks. - memaksa konversi ke angka.",
+      "pelajari_lengkap": {
+        "judul": "The Odin Project — Foundations",
+        "url": "https://www.theodinproject.com/"
+      }
+    },
+    {
+      "id": "k-1.14-3",
+      "fase_id": "f1",
+      "modul_id": "1.14",
+      "modul_judul": "Web dasar",
+      "tipe": "konsep",
+      "durasi_detik": 30,
+      "teks": "Di React, tampilan adalah fungsi dari state. Kamu tidak mengubah DOM manual: ubah state, lalu React menggambar ulang komponennya.",
+      "pelajari_lengkap": {
+        "judul": "The Odin Project — Foundations",
+        "url": "https://www.theodinproject.com/"
+      }
+    },
+    {
+      "id": "k-1.15-1",
+      "fase_id": "f1",
+      "modul_id": "1.15",
+      "modul_judul": "Dasar sistem komputer",
+      "tipe": "kuis",
+      "durasi_detik": 45,
+      "soal": "Beda utama process dan thread?",
+      "opsi": [
+        "Tidak ada beda",
+        "Thread di dalam satu process berbagi memori, sedangkan process punya memori sendiri",
+        "Process selalu lebih cepat",
+        "Thread hanya ada di GPU"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Karena berbagi memori, thread lebih ringan tapi rawan race condition.",
+      "pelajari_lengkap": {
+        "judul": "Operating Systems: Three Easy Pieces — Arpaci-Dusseau",
+        "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+      }
+    },
+    {
+      "id": "k-1.15-2",
+      "fase_id": "f1",
+      "modul_id": "1.15",
+      "modul_judul": "Dasar sistem komputer",
+      "tipe": "tebak_output",
+      "durasi_detik": 45,
+      "bahasa": "python",
+      "soal": "Apa output kode ini?",
+      "kode": "print(0.1 + 0.2 == 0.3)",
+      "opsi": [
+        "True",
+        "False",
+        "Error",
+        "0.3"
+      ],
+      "jawaban": 1,
+      "penjelasan": "0.1 dan 0.2 tidak bisa direpresentasikan persis dalam biner, hasilnya 0.30000000000000004.",
+      "pelajari_lengkap": {
+        "judul": "Operating Systems: Three Easy Pieces — Arpaci-Dusseau",
+        "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+      }
+    },
+    {
+      "id": "k-1.15-3",
+      "fase_id": "f1",
+      "modul_id": "1.15",
+      "modul_judul": "Dasar sistem komputer",
+      "tipe": "recall",
+      "durasi_detik": 60,
+      "soal": "Kenapa bf16 sering dipakai untuk training model besar dibanding fp32?",
+      "poin_kunci": [
+        "Ukurannya setengah fp32, jadi hemat memori dan lebih cepat",
+        "Rentang eksponennya sama seperti fp32 sehingga jarang overflow",
+        "Presisinya lebih rendah tapi biasanya cukup untuk training"
+      ],
+      "dinilai_ai": true,
+      "pelajari_lengkap": {
+        "judul": "Operating Systems: Three Easy Pieces — Arpaci-Dusseau",
+        "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+      }
+    }
+  ]
+}

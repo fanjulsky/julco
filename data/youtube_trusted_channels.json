@@ -1,0 +1,515 @@
+{
+  "keterangan": "Channel YouTube pilihan JUL.CO untuk video materi. Diverifikasi langsung ke YouTube pada 2026-09-15 (ID channel, handle, jumlah subscriber, deskripsi). Kriteria: channel resmi, atau channel edukasi mapan dengan sekitar 90 ribu subscriber atau lebih yang isinya materi sekolah. Video dicocokkan lewat channel_id, bukan nama. subjects memakai slug mata pelajaran JUL.CO.",
+  "channels": [
+    {
+      "channel_id": "UCI1kYAAxqfbrFf3mbKwkflA",
+      "name": "Televisi Edukasi",
+      "handle": "@televisiedukasi",
+      "kind": "resmi",
+      "followers": 173000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "physics",
+        "chemistry",
+        "ipa",
+        "bahasa_indonesia",
+        "bahasa_inggris"
+      ],
+      "note": "Kanal resmi Televisi Edukasi Kemendikbudristek"
+    },
+    {
+      "channel_id": "UC9x2I5HjtxyzAuxb1m3Jtfg",
+      "name": "Video Pendidikan Indonesia",
+      "handle": "@PendidikanIndonesia",
+      "kind": "resmi",
+      "followers": 371000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "physics",
+        "chemistry",
+        "ipa",
+        "bahasa_indonesia",
+        "bahasa_inggris"
+      ],
+      "note": "Channel edukasi resmi Kipin (Pendidikan.id)"
+    },
+    {
+      "channel_id": "UCbc1RY0McnikiEMD8Box5Ig",
+      "name": "Ruangguru",
+      "aliases": [
+        "Ruangguru Bimbel Terbesar No. 1 di Indonesia!"
+      ],
+      "handle": "@Ruangguru",
+      "kind": "platform",
+      "followers": 2620000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "physics",
+        "chemistry",
+        "ipa",
+        "bahasa_indonesia",
+        "bahasa_inggris"
+      ],
+      "note": "Platform bimbel, video animasi"
+    },
+    {
+      "channel_id": "UCPFc7-vFol1QBMZxw62w_Hw",
+      "name": "Zenius",
+      "handle": "@ZeniusEducation",
+      "kind": "platform",
+      "followers": 346000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "physics",
+        "chemistry",
+        "ipa",
+        "bahasa_indonesia",
+        "bahasa_inggris"
+      ],
+      "note": "Platform belajar, fokus pemahaman konsep"
+    },
+    {
+      "channel_id": "UCTGfpLzK-jgquKNcO9L0gSA",
+      "name": "Insight Chamber",
+      "handle": "@insightchamber",
+      "kind": "platform",
+      "followers": 587000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "physics",
+        "chemistry",
+        "ipa",
+        "bahasa_indonesia",
+        "bahasa_inggris"
+      ],
+      "note": "Tutorial pelajaran SD sampai SMA"
+    },
+    {
+      "channel_id": "UCB9xhj1IUB7oJUDHf-myMzQ",
+      "name": "Portal Edukasi",
+      "handle": "@PortalEdukasi",
+      "kind": "platform",
+      "followers": 318000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "ipa",
+        "bahasa_indonesia",
+        "bahasa_inggris"
+      ],
+      "note": "Rangkuman materi dan latihan soal"
+    },
+    {
+      "channel_id": "UCc7f6ktPyVQfakWoG7gO34Q",
+      "name": "kejarcita",
+      "handle": "@kejarcita",
+      "kind": "platform",
+      "followers": 200000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "chemistry",
+        "ipa",
+        "bahasa_indonesia"
+      ],
+      "note": "Badan usaha sosial bidang pendidikan"
+    },
+    {
+      "channel_id": "UC0Syo-tz_y2AL2oXC8XRFRw",
+      "name": "Tridaya Online",
+      "handle": "@tridayaonlinechannel",
+      "kind": "platform",
+      "followers": 163000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "physics",
+        "chemistry",
+        "ipa",
+        "bahasa_indonesia",
+        "bahasa_inggris"
+      ],
+      "note": "Materi dan pembahasan soal SD sampai SMA"
+    },
+    {
+      "channel_id": "UCLqm01FGZPRfrSfY1tUd6Ag",
+      "name": "Pahamify",
+      "handle": "@Pahamify",
+      "kind": "platform",
+      "followers": 286000,
+      "levels": [
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "physics",
+        "chemistry",
+        "ipa"
+      ],
+      "note": "Aplikasi belajar, video animasi"
+    },
+    {
+      "channel_id": "UCOp3y1KIVvMlvCVvPfweMdg",
+      "name": "Edcent",
+      "handle": "@edcentid",
+      "kind": "platform",
+      "followers": 473000,
+      "levels": [
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "physics",
+        "chemistry",
+        "ipa"
+      ],
+      "note": "Edcent.id"
+    },
+    {
+      "channel_id": "UCN3EmgZPd-15cmG8hgnijqQ",
+      "name": "GIA Academy",
+      "handle": "@GIAAcademy",
+      "kind": "platform",
+      "followers": 330000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "physics",
+        "chemistry",
+        "ipa"
+      ],
+      "note": "Video belajar SD, SMP, SMA"
+    },
+    {
+      "channel_id": "UCuTZFAcZeLi-jbiRp2_La4Q",
+      "name": "SayaBisa",
+      "handle": "@GenioraSayaBisa",
+      "kind": "platform",
+      "followers": 345000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "physics",
+        "ipa"
+      ],
+      "note": "Aplikasi edukasi, video pelajaran"
+    },
+    {
+      "channel_id": "UCl67Jeayu8eJVY2y5FuKSUw",
+      "name": "m4th-lab",
+      "handle": "@m4thlab",
+      "kind": "guru",
+      "followers": 948000,
+      "levels": [
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math"
+      ],
+      "note": "Matematika, penjelasan runtut"
+    },
+    {
+      "channel_id": "UC7rDHmH2_aKGTIc0K2_IW4g",
+      "name": "Matematika Hebat",
+      "handle": "@Matematika_Hebat",
+      "kind": "guru",
+      "followers": 1130000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math"
+      ],
+      "note": "Matematika"
+    },
+    {
+      "channel_id": "UCv9ZLI24weHGknTz4uBvXlg",
+      "name": "RUMAH GEMAR MATEMATIKA",
+      "handle": "@RUMAHGEMARMATEMATIKA",
+      "kind": "guru",
+      "followers": 545000,
+      "levels": [
+        "SD",
+        "SMP"
+      ],
+      "subjects": [
+        "math"
+      ],
+      "note": "Matematika dasar"
+    },
+    {
+      "channel_id": "UCxIPuaiSMn7jUpDkdKnieGw",
+      "name": "Matema Kita",
+      "handle": "@MatemaKita",
+      "kind": "guru",
+      "followers": 289000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math"
+      ],
+      "note": "Matematika"
+    },
+    {
+      "channel_id": "UC-a0gsRujUDEdro2k3AGaCg",
+      "name": "BIG Course",
+      "handle": "@BIGCourse",
+      "kind": "guru",
+      "followers": 1000000,
+      "levels": [
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "physics",
+        "chemistry"
+      ],
+      "note": "Matematika, fisika, kimia"
+    },
+    {
+      "channel_id": "UCd5QYHdVpbdPPd-pVRdAzpQ",
+      "name": "Le GuruLes",
+      "handle": "@legurules",
+      "kind": "guru",
+      "followers": 771000,
+      "levels": [
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "physics",
+        "chemistry"
+      ],
+      "note": "Matematika, fisika, kimia"
+    },
+    {
+      "channel_id": "UCf15e27Abruh_4LwjhS_14Q",
+      "name": "Bimbel SMARRT",
+      "handle": "@BimbelSMARRT",
+      "kind": "guru",
+      "followers": 315000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "math",
+        "physics",
+        "chemistry"
+      ],
+      "note": "Contoh soal dan pembahasan"
+    },
+    {
+      "channel_id": "UCZxwWEEg_PB7paXg0yaRBLA",
+      "name": "Jendela Sains",
+      "handle": "@JendelaSains",
+      "kind": "guru",
+      "followers": 109000,
+      "levels": [
+        "SMA"
+      ],
+      "subjects": [
+        "physics",
+        "math",
+        "chemistry"
+      ],
+      "note": "Sains SMA"
+    },
+    {
+      "channel_id": "UCrDw12DWqEDgktTQdyvEvKw",
+      "name": "Belatik",
+      "handle": "@BELATIK",
+      "kind": "guru",
+      "followers": 184000,
+      "levels": [
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "physics",
+        "math"
+      ],
+      "note": "Fisika dan matematika dengan animasi"
+    },
+    {
+      "channel_id": "UCjCkDKQ9Xv8eOuoVfei3vFg",
+      "name": "Kimatika",
+      "handle": "@kimatika_official",
+      "kind": "guru",
+      "followers": 222000,
+      "levels": [
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "chemistry",
+        "ipa"
+      ],
+      "note": "Kimia"
+    },
+    {
+      "channel_id": "UCW7xwaHD0TyW2dyY4pUcSZQ",
+      "name": "Cerdas Kimia",
+      "handle": "@cerdaskimia",
+      "kind": "guru",
+      "followers": 94000,
+      "levels": [
+        "SMA"
+      ],
+      "subjects": [
+        "chemistry"
+      ],
+      "note": "Kimia"
+    },
+    {
+      "channel_id": "UCPUBFLYcWlE444tQdfd0hWw",
+      "name": "Heryanah Ana",
+      "handle": "@HeryanahAna",
+      "kind": "guru",
+      "followers": 96600,
+      "levels": [
+        "SMP"
+      ],
+      "subjects": [
+        "ipa"
+      ],
+      "note": "IPA SMP"
+    },
+    {
+      "channel_id": "UClerhVDa0rp-sJtt0UF40ug",
+      "name": "Rumah Belajar Kamil",
+      "handle": "@rumahbelajarkamil9981",
+      "kind": "guru",
+      "followers": 182000,
+      "levels": [
+        "SD",
+        "SMP"
+      ],
+      "subjects": [
+        "math",
+        "ipa"
+      ],
+      "note": "Belajar SD dan SMP"
+    },
+    {
+      "channel_id": "UCu0yQD7NFMyLu_-TmKa4Hqg",
+      "name": "Kok Bisa?",
+      "handle": "@KokBisa",
+      "kind": "sains-populer",
+      "followers": 6370000,
+      "levels": [
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "ipa",
+        "physics",
+        "chemistry"
+      ],
+      "note": "Penjelasan sains dengan animasi"
+    },
+    {
+      "channel_id": "UCyZa7DYVsdJxnyDw6XmVvCQ",
+      "name": "Ayo Mikir",
+      "handle": "@AyoMikir",
+      "kind": "sains-populer",
+      "followers": 970000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "ipa"
+      ],
+      "note": "Pengetahuan umum dan sains bergambar"
+    },
+    {
+      "channel_id": "UCxz_k-BRwD8siZBF73hRWvw",
+      "name": "Guruku Mr D",
+      "handle": "@gurukuMrD",
+      "kind": "guru",
+      "followers": 555000,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "bahasa_inggris"
+      ],
+      "note": "Bahasa Inggris dengan pengantar Bahasa Indonesia"
+    },
+    {
+      "channel_id": "UCHaHD477h-FeBbVh9Sh7syA",
+      "name": "BBC Learning English",
+      "handle": "@bbclearningenglish",
+      "kind": "platform",
+      "followers": 10800000,
+      "levels": [
+        "SMP",
+        "SMA"
+      ],
+      "subjects": [
+        "bahasa_inggris"
+      ],
+      "note": "Materi Bahasa Inggris berbahasa Inggris"
+    }
+  ]
+}

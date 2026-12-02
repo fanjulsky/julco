@@ -1,0 +1,224 @@
+/* JUL.CO · lapisan polish (dimuat paling akhir).
+   Tujuan: lebih sedikit tombol & percabangan, tampilan lebih hidup dan tidak kaku.
+   Untuk kembali ke tampilan sebelumnya: hapus baris <link> polish.css di index.html. */
+
+:root {
+  /* Token ala Linear: latar #0D0F0E, kartu #161A18, border tipis 1px putih 8% */
+  --bg: #0d0f0e;
+  --surface: #161a18;
+  --line: rgba(255, 255, 255, .08);
+  --ease: cubic-bezier(.22, .8, .3, 1);
+  --muted: #a8b0a4;
+  --card-sheen: linear-gradient(180deg, rgba(255, 255, 255, .042), rgba(255, 255, 255, .01) 62%);
+  --lift: 0 20px 44px -20px rgba(0, 0, 0, .7);
+}
+
+/* ---------- Latar & gerak ---------- */
+body {
+  background:
+    radial-gradient(880px 460px at 86% -12%, rgba(213, 255, 79, .06), transparent 62%),
+    radial-gradient(720px 440px at -6% 108%, rgba(112, 182, 237, .045), transparent 62%),
+    var(--bg);
+  background-attachment: fixed;
+}
+@keyframes viewIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes riseIn { from { opacity: 0; transform: translateY(14px) scale(.985); } to { opacity: 1; transform: none; } }
+.view.active { animation: viewIn .34s var(--ease) both; }
+:is(.subject-grid, .cur-grid, .lib-book-grid) > * { animation: riseIn .42s var(--ease) both; animation-delay: .22s; }
+:is(.subject-grid, .cur-grid, .lib-book-grid) > :nth-child(1) { animation-delay: .02s; }
+:is(.subject-grid, .cur-grid, .lib-book-grid) > :nth-child(2) { animation-delay: .06s; }
+:is(.subject-grid, .cur-grid, .lib-book-grid) > :nth-child(3) { animation-delay: .10s; }
+:is(.subject-grid, .cur-grid, .lib-book-grid) > :nth-child(4) { animation-delay: .14s; }
+:is(.subject-grid, .cur-grid, .lib-book-grid) > :nth-child(5) { animation-delay: .17s; }
+:is(.subject-grid, .cur-grid, .lib-book-grid) > :nth-child(6) { animation-delay: .20s; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* ---------- Fokus keyboard yang jelas ---------- */
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid rgba(213, 255, 79, .75);
+  outline-offset: 3px;
+}
+
+/* ---------- Sidebar ---------- */
+.sidebar { background: linear-gradient(180deg, #0e130f, #0a0d0b); border-right: 1px solid var(--line); }
+.nav-item { border-radius: 12px; transition: background .22s var(--ease), color .22s var(--ease); }
+.nav-item:hover { background: rgba(255, 255, 255, .045); }
+.nav-item.active { background: linear-gradient(90deg, rgba(213, 255, 79, .15), rgba(213, 255, 79, .035)); box-shadow: none; color: var(--ink); }
+.nav-item.active > span:first-child { color: var(--lime); }
+
+/* Tablet (721-1050px): sidebar jadi rel ikon di SEMUA halaman. Sebelumnya hanya Belajar bebas yang benar,
+   di halaman lain label menu tumpang-tindih dengan konten karena human.css menimpa font-size: 0. */
+@media (min-width: 721px) and (max-width: 1050px) {
+  .sidebar { padding: 28px 14px; }
+  .sidebar .brand { margin-inline: auto; }
+  .sidebar .brand > span:last-child { display: none; }
+  .sidebar .nav-item { font-size: 0; justify-content: center; padding: 13px; }
+  .sidebar .nav-item b { display: none; }
+}
+
+/* ---------- Sidebar account and profile API status ---------- */
+.app-tools { margin-top: 12px; padding: 12px; border: 1px solid var(--line-strong); border-radius: 14px; background: var(--surface); }
+.app-tools-in { display: grid; grid-template-columns: 36px minmax(0,1fr) 34px; align-items: center; gap: 10px; }
+.app-bell, .app-tools .app-avatar { position: relative; display: grid; place-items: center; width: 34px; height: 34px; padding: 0; border: 0; border-radius: 50%; cursor: pointer; background: transparent; color: var(--text-soft); }
+.app-tools .app-avatar { width: 36px; height: 36px; font: 600 12px var(--sans); overflow: hidden; }
+.app-tools .app-avatar img { border-radius: 50%; }
+.account-name { min-width: 0; padding: 8px 0; border: 0; background: transparent; color: var(--ink); font: 600 13px var(--sans); text-align: left; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; cursor: pointer; }
+.app-bell:hover { background: var(--surface-2); color: var(--ink); }
+.app-tools :is(button):focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+.app-bell-dot { position: absolute; top: 5px; right: 5px; width: 7px; height: 7px; border-radius: 50%; background: var(--purple); }
+.app-bell-dot[hidden] { display: none; }
+.profile-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--line); }
+.profile-footer .system-pill { display: flex; gap: 8px; padding: 0; font: 400 12px var(--sans); text-transform: none; }
+.profile-footer .system-pill span { display: inline; }
+.profile-footer .system-pill i { flex: none; width: 6px; height: 6px; box-shadow: none; }
+.profile-api-label { color: var(--muted); margin-right: 5px; }
+.profile-modal .profile-footer .primary-button { width: auto; min-height: 42px; padding: 0 20px; margin: 0; border-radius: 10px; background: #c5dcaa; box-shadow: none; font-weight: 600; }
+.profile-modal .profile-footer .primary-button:hover { background: #d5e7bf; transform: none; box-shadow: none; }
+.profile-modal .profile-photo-editor { background: transparent; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 8px 0 24px; }
+@media (min-width: 721px) and (max-width: 1050px) {
+  .app-tools { padding: 8px; }
+  .app-tools-in { display: flex; flex-direction: column; gap: 8px; }
+  .account-name { display: none; }
+}
+
+/* ---------- Tombol: satu aksi utama menonjol, sisanya tenang ---------- */
+.primary-button {
+  border-radius: 14px;
+  box-shadow: 0 10px 24px -10px rgba(213, 255, 79, .55);
+  transition: transform .2s var(--ease), box-shadow .2s var(--ease), background .2s var(--ease), color .2s var(--ease);
+}
+.primary-button:hover { transform: translateY(-2px); box-shadow: 0 16px 30px -12px rgba(213, 255, 79, .62); }
+.primary-button:active { transform: translateY(0); box-shadow: 0 6px 14px -8px rgba(213, 255, 79, .5); }
+.ghost-button { border-radius: 14px; transition: border-color .2s var(--ease), color .2s var(--ease), background .2s var(--ease); }
+
+/* ---------- Kartu: permukaan lebih lembut, hidup saat disentuh ---------- */
+.focus-card, .stats-card, .panel, .subject-card, .topic-card,
+.lesson-content-card, .lesson-video-card, .practice-ready-card, .lesson-roadmap {
+  background: var(--card-sheen), var(--surface);
+  border-radius: 22px;
+}
+.subject-card, .topic-card { transition: transform .26s var(--ease), border-color .26s var(--ease), box-shadow .26s var(--ease); }
+
+/* Dashboard: kartu mata pelajaran tidak lagi kosong */
+.subject-grid { gap: 16px; }
+.subject-card { min-height: 188px; display: flex; flex-direction: column; padding: 22px; }
+.subject-card h3 { margin: 22px 0 4px; font-family: var(--display); font-size: 20px; font-weight: 650; }
+.subject-card .subject-meta { margin: 0 0 auto; color: var(--muted); font-size: 13.5px; }
+.subject-card .subject-progress { margin-top: 20px; }
+.subject-card:hover {
+  transform: translateY(-5px);
+  border-color: color-mix(in srgb, var(--subject) 62%, transparent);
+  box-shadow: var(--lift), 0 0 0 1px color-mix(in srgb, var(--subject) 22%, transparent);
+}
+.subject-progress span { font-size: 12.5px; color: var(--text-soft); }
+
+/* ---------- Kurikulum: gaya dasar chip (dipakai Sumber); halaman Kurikulum ada di curriculum.css ---------- */
+.cur-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.cur-label { flex: 0 0 82px; color: var(--muted); font: 600 12.5px var(--sans); letter-spacing: .02em; }
+.cur-chip {
+  display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 7px 15px;
+  border: 1px solid var(--line); border-radius: 999px; background: rgba(255, 255, 255, .025);
+  color: var(--text-soft); font: 600 13.5px var(--sans); cursor: pointer;
+  transition: border-color .2s var(--ease), background .2s var(--ease), color .2s var(--ease), transform .2s var(--ease);
+}
+.cur-chip:hover { border-color: var(--line-strong); background: rgba(255, 255, 255, .06); color: var(--ink); transform: translateY(-1px); }
+.cur-chip.is-on { background: rgba(213, 255, 79, .14); border-color: rgba(213, 255, 79, .55); color: var(--lime); }
+.cur-chip em { font-style: normal; font-size: 11.5px; font-weight: 600; color: var(--muted); }
+.cur-chip.is-on em { color: inherit; opacity: .8; }
+.cur-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--c, var(--lime)); }
+
+.cur-clear { border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--text-soft); padding: 7px 14px; font: 600 13px var(--sans); cursor: pointer; }
+.cur-clear:hover { border-color: var(--lime); color: var(--lime); }
+
+.cur-book { margin-top: 30px; }
+.cur-book-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 14px; padding-left: 12px; border-left: 3px solid var(--book, var(--lime)); }
+.cur-book-head h2 { margin: 0; font: 650 16px/1.35 var(--display); color: var(--text-soft); }
+.cur-book-head span { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
+.cur-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+
+/* ---------- Tab Sumber <-> Belajar bebas ---------- */
+.seg-tabs { display: inline-flex; gap: 4px; margin: 0 0 22px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255, 255, 255, .03); }
+.seg-tab { border: 0; border-radius: 999px; background: transparent; color: var(--muted); padding: 8px 18px; font: 600 13.5px var(--sans); cursor: pointer; transition: background .22s var(--ease), color .22s var(--ease); }
+.seg-tab:hover { color: var(--ink); }
+.seg-tab.active { background: rgba(213, 255, 79, .15); color: var(--lime); }
+
+/* ---------- Sumber ---------- */
+.lib-filters { display: grid; gap: 12px; margin: 16px 0 20px; }
+.lib-filters .lib-input { max-width: 380px; }
+.lib-nomatch { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+#view-library .review-list > .panel { border-radius: 22px; background: var(--card-sheen), var(--surface); }
+#view-library .lib-book { border-radius: 18px; background: var(--card-sheen), var(--surface); }
+#view-library .lib-book:hover { box-shadow: var(--lift); }
+#view-library .lib-book-badges b { font-size: 11px; }
+#view-library .lib-book-badges i { font-size: 11px; }
+#view-library .lib-book-meta small { font-size: 12.5px; }
+#view-library .lib-book-chevron { font-size: 12px; }
+#view-library .lib-chapter {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  width: 100%; margin-top: 6px; padding: 10px 12px; text-align: left; cursor: pointer;
+  color: var(--ink); font: inherit; font-size: 13px;
+  border: 1px solid transparent; border-radius: 12px; background: rgba(255, 255, 255, .03);
+  transition: border-color .2s var(--ease), background .2s var(--ease);
+}
+#view-library .lib-chapter:hover { border-color: rgba(213, 255, 79, .4); background: rgba(213, 255, 79, .07); }
+#view-library .lib-chapter .lib-src-info { display: grid; gap: 2px; min-width: 0; }
+#view-library .lib-chapter .meta { font-size: 12px; color: var(--muted); }
+#view-library .lib-chapter .lib-src-go { color: var(--muted); transition: transform .2s var(--ease), color .2s var(--ease); }
+#view-library .lib-chapter:hover .lib-src-go { color: var(--lime); transform: translateX(3px); }
+#view-library .lib-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+#view-library .lib-btns .ghost-button { padding: 8px 15px; border-radius: 999px; font-size: 13px; }
+#view-library #libAskBtn { background: var(--lime); border-color: var(--lime); color: #12130f; font-weight: 800; }
+#view-library #libAskBtn:hover { background: var(--lime-hover); color: #12130f; }
+
+/* ---------- Halaman belajar: satu CTA utama ---------- */
+.lesson-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; padding: 6px 0; }
+.lesson-actions #lessonPrevious { border-color: transparent; background: transparent; color: var(--muted); padding-left: 6px; }
+.lesson-actions #lessonPrevious:hover { color: var(--ink); border-color: transparent; }
+.lesson-actions .discuss-button { margin-left: auto; }
+.practice-ready-card { border-color: var(--line); background: var(--card-sheen), var(--surface); }
+.practice-ready-card .primary-button { background: transparent; color: var(--lime); border-color: rgba(213, 255, 79, .5); box-shadow: none; }
+.practice-ready-card .primary-button:hover { background: var(--lime); color: #12130f; box-shadow: 0 14px 28px -12px rgba(213, 255, 79, .55); }
+.video-trust { margin-top: 12px; padding: 0; border-radius: 0; background: none; color: var(--muted); font: 600 12.5px var(--sans); }
+.video-trust::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: var(--teal); }
+.video-trust.search { background: none; color: var(--muted); }
+.video-trust.search::before { background: var(--amber); }
+.lesson-video-choices:has(> :only-child) { display: none; }
+
+/* ---------- Tutor: aksi cepat langsung terlihat ---------- */
+.assistant-footer-bar { row-gap: 10px; }
+.assistant-chips { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 7px; }
+.assistant-chips button {
+  padding: 7px 13px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255, 255, 255, .03);
+  color: var(--text-soft); font: 600 12.5px var(--assistant-sans); cursor: pointer;
+  transition: border-color .2s var(--ease), background .2s var(--ease), color .2s var(--ease);
+}
+.assistant-chips button:hover { border-color: rgba(147, 136, 238, .65); background: rgba(147, 136, 238, .12); color: var(--ink); }
+.assistant-chips button:disabled { opacity: .4; cursor: wait; }
+.assistant-output-tools:has(#assistantExport:disabled) { display: none; }
+
+/* ---------- Keadaan kosong yang ramah ---------- */
+.empty-state { padding: 30px 22px; border: 1px dashed var(--line-strong); border-radius: 18px; background: rgba(255, 255, 255, .015); font-size: 14px; line-height: 1.55; text-align: center; }
+
+@media (max-width: 700px) {
+  .cur-label { flex-basis: 100%; }
+  .cur-grid { grid-template-columns: 1fr; }
+  .seg-tabs { width: 100%; }
+  .seg-tab { flex: 1; }
+}
+
+/* ---------- Penyempurnaan tahap 2 ---------- */
+.topic-card h3 { margin-top: 4px; }
+.count-badge.is-zero { background: rgba(255, 255, 255, .07); color: var(--muted); }
+
+/* Sumber: hanya kartu yang dibuka yang memanjang; judul memakai 2 baris tetap supaya baris aksi sejajar */
+.lib-book-grid { align-items: start; }
+#view-library .lib-book-meta strong { min-height: 2.7em; }
+#view-library .lib-cite:empty, #view-library .lib-answer:empty { display: none; }
+
+/* Belajar bebas: satu tombol tambah saja saat masih kosong */
+#view-free-study:has(#freeEmpty:not([hidden])) #freeAdd { display: none; }
+
+/* Pilihan video: keterangan generik tidak mendominasi */
+.lesson-video-choice small { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }

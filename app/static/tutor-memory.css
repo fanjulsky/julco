@@ -1,0 +1,39 @@
+#tutorMemoryButton { width: auto; padding: 5px 9px; font: 600 12px var(--sans); border: 1px solid var(--line); border-radius: 8px; }
+.tutor-bar { flex: 0 0 auto; padding: 0 0 10px; font: 12px/1.5 var(--sans); color: var(--muted); }
+.tutor-bar-row { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; }
+.tutor-bar select { flex: 1; min-width: 0; width: 0; padding: 6px 8px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--ink); font: inherit; }
+.tutor-bar button, .tutor-memory-actions button { padding: 5px 8px; border: 1px solid var(--line); border-radius: 7px; background: transparent; color: var(--text-soft); font: inherit; cursor: pointer; }
+.tutor-bar button:hover, .tutor-memory-actions button:hover { background: var(--surface-2); }
+.tutor-bar label { display: flex; gap: 7px; align-items: center; }
+.tutor-bar input[type=checkbox], .tutor-memory-dialog input[type=checkbox] { width: 16px; height: 16px; accent-color: var(--lime); }
+#tutorConnection { flex: 1; margin: 0; }
+#tutorConnection[data-ready=true] { color: var(--lime); }
+.tutor-dialog { width: min(580px, calc(100vw - 28px)); max-height: 88dvh; padding: 24px; border: 1px solid var(--line-strong); border-radius: 16px; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); overflow-y: auto; }
+.tutor-dialog::backdrop { background: rgba(0,0,0,.65); }
+.tutor-dialog header { display: flex; align-items: start; justify-content: space-between; gap: 14px; margin-bottom: 16px; }
+.tutor-dialog h2 { margin: 0; font: 600 23px/1.3 var(--sans); }
+.tutor-dialog header p { margin: 7px 0 0; color: var(--muted); }
+.tutor-dialog header button { background: none; border: 0; color: var(--muted); font-size: 25px; cursor: pointer; }
+.tutor-dialog a { color: var(--lime); }
+.tutor-dialog input:not([type=checkbox]), .tutor-dialog select, .tutor-dialog textarea { box-sizing: border-box; width: 100%; margin: 5px 0 12px; padding: 9px 10px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--surface); color: var(--ink); font: inherit; }
+.tutor-dialog textarea { min-height: 95px; resize: vertical; }
+.tutor-dialog label { display: block; }
+.tutor-dialog .tutor-switch { display: flex; align-items: center; gap: 8px; }
+.tutor-memory-list { display: grid; gap: 10px; margin: 18px 0; }
+.tutor-memory-card { padding: 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); overflow-wrap: anywhere; }
+.tutor-memory-card p { margin: 7px 0; white-space: pre-wrap; }
+.tutor-memory-card small { color: var(--muted); }
+.tutor-memory-card.is-suggested { border-color: rgba(213,255,79,.3); }
+.tutor-memory-actions, .tutor-dialog footer { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.tutor-dialog footer { margin-top: 16px; }
+.tutor-memory-form { border-top: 1px solid var(--line); padding-top: 16px; }
+.tutor-memory-form h3 { margin-top: 0; font-size: 16px; }
+.tutor-memory-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.tutor-hint { color: var(--muted); font-size: 12px; }
+.tutor-error { color: #ffb3a8; white-space: pre-wrap; }
+.tutor-dialog button:disabled { opacity: .5; cursor: wait; }
+.tutor-message-meta { display: block; margin-top: 10px; font: 11px var(--sans); color: var(--muted); }
+.tutor-prompt-preview { margin-top: 8px; max-height: 190px; overflow: auto; white-space: pre-wrap; font: 12px/1.5 var(--sans); background: var(--surface); padding: 10px; border-radius: 8px; }
+#tutorLastContext { margin-top: 6px; }
+#assistantPanel .assistant-messages { min-height: 80px; }
+@media (max-width: 480px) { .tutor-dialog { padding: 18px; } .tutor-memory-pair { grid-template-columns: 1fr; gap: 0; } }
