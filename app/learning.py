@@ -8,7 +8,10 @@ from urllib.parse import quote_plus
 
 import httpx
 import json
-import yt_dlp
+try:  # yt-dlp opsional: tanpa library ini pencarian video YouTube dimatikan, fitur lain tetap jalan.
+    import yt_dlp
+except ImportError:  # pragma: no cover
+    yt_dlp = None
 from pathlib import Path
 
 
@@ -470,6 +473,8 @@ def search_youtube_learning_videos(
     channels = trusted_channels_for_topic(topic)
 
     def search_channel(channel: dict[str, Any]) -> tuple[dict[str, Any], list[dict[str, Any]], str]:
+        if yt_dlp is None:
+            return channel, [], "yt-dlp tidak terpasang: pencarian video dimatikan"
         url = f"https://www.youtube.com/channel/{channel['channel_id']}/search?query={quote_plus(focus)}"
         try:
             with yt_dlp.YoutubeDL({**options, "extract_flat": True}) as channel_client:
@@ -488,6 +493,8 @@ def search_youtube_learning_videos(
 
     def run_general_search() -> None:
         """Pencarian YouTube umum (cadangan bila channel pilihan belum cukup)."""
+        if yt_dlp is None:
+            return
         with yt_dlp.YoutubeDL(options) as client:
             for query in queries:
                 try:
