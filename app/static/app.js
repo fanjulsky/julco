@@ -296,7 +296,7 @@ async function loadAll() {
   try {
     [state.health, state.profile, state.dashboard, state.subjects, state.topics, state.due, state.assistantHistory, state.desktopStatus, state.videoStatus] = await Promise.all([
       api("/api/health"), api("/api/profile"), api("/api/dashboard"), api("/api/subjects"), api("/api/topics"), api("/api/reviews/due"),
-      api("/api/assistant/history"), api("/api/desktop/status"), api("/api/video/status"),
+      api("/api/assistant/history"), api("/api/desktop/status").catch(() => null), api("/api/video/status"),
     ]);
     state.dataLoading = false;
     if (dataRecoveryTimer) window.clearTimeout(dataRecoveryTimer);
